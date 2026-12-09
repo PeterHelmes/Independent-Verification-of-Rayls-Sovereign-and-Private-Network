@@ -1,0 +1,23 @@
+=== COMMAND LOG ===
+Verified command register includes CMD-001 through CMD-006.
+
+=== JSON-RPC CAPTURE TEMPLATE ===
+Verified metadata, request, response and interpretation sections.
+
+=== COMMAND ARCHIVE README ===
+Verified raw command output preservation requirements.
+
+=== SESSION LOG ===
+Verified initial Codespace baseline, repository decision, environment, Git state and working decisions.
+
+=== FILE SIZES ===
+  64 evidence/command-log.md
+  29 evidence/raw/json-rpc/CAPTURE-TEMPLATE.md
+  37 evidence/session-log.md
+ 130 total
+
+=== GIT STATUS ===
+?? evidence/
+?? experiments/
+?? reports/
+?? research/

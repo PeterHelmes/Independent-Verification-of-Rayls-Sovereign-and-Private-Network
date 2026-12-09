@@ -1,0 +1,11 @@
+=== GIT USER CONFIGURATION ===
+PeterHelmes
+valuesm.ith100@gmail.com
+
+=== REMOTE CONFIRMATION ===
+https://github.com/PeterHelmes/Independent-Verification-of-Rayls-Sovereign-and-Private-Network
+
+=== CURRENT BRANCH ===
+main
+
+=== WORKING TREE ===

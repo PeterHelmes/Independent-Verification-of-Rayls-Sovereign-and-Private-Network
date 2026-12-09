@@ -1,0 +1,31 @@
+=== JSON-RPC REGISTER ===
+Register exists and contains capture requirements, evidence separation rules,
+five experiment capture locations and a register instruction.
+
+=== JSON-RPC RAW DIRECTORIES ===
+evidence/raw/json-rpc
+evidence/raw/json-rpc/experiment-01
+evidence/raw/json-rpc/experiment-02
+evidence/raw/json-rpc/experiment-03
+evidence/raw/json-rpc/experiment-04
+evidence/raw/json-rpc/experiment-05
+
+=== DOCUMENTATION FILES ===
+evidence/command-log.md
+evidence/json-rpc-register.md
+evidence/raw/README.md
+evidence/session-log.md
+experiments/01-evm-execution.md
+experiments/02-participant-visibility.md
+experiments/03-participant-permissioning.md
+experiments/04-cross-institution-messaging.md
+experiments/05-private-enygma-dvp.md
+reports/final-findings.md
+research/environment.md
+research/scope-and-methodology.md
+
+=== GIT STATUS ===
+?? evidence/
+?? experiments/
+?? reports/
+?? research/

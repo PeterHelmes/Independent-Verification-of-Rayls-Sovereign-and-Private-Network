@@ -1,0 +1,33 @@
+=== RAYLS SOVEREIGN RESEARCH: ENVIRONMENT CHECK ===
+
+[DIRECTORY]
+/workspaces/Independent-Verification-of-Rayls-Sovereign-and-Private-Network
+
+[GIT]
+main
+
+[OPERATING SYSTEM]
+Linux 6.8.0-1070-azure x86_64
+NAME="Ubuntu"
+VERSION="24.04.5 LTS (Noble Numbat)"
+
+[AVAILABLE TOOLS]
+git: git version 2.56.0
+docker: Docker version 29.9.2-2, build a82e528901260c8df6073311379eac65f92db204
+node: v24.22.2
+npm: 11.19.1
+go: go version go1.27.3 linux/amd64
+cast: NOT INSTALLED
+rayls: NOT INSTALLED
+
+[DOCKER COMPOSE]
+Docker Compose version v5.6.1
+
+[REPOSITORY FILES]
+total 16
+drwxrwxrwx+ 3 codespace root 4096 Dec  9 16:04 .
+drwxrwxrwx+ 5 codespace root 4096 Dec  9 16:04 ..
+drwxrwxrwx+ 8 codespace root 4096 Dec  9 16:09 .git
+-rw-rw-rw-  1 codespace root  352 Dec  9 16:04 README.md
+
+=== INSPECTION COMPLETE ===
