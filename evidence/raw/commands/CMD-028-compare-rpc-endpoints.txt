@@ -1,0 +1,14 @@
+=== RPC PORT 8545 ===
+eth_chainId: "0x3039"
+eth_blockNumber: "0x580"
+eth_accounts: []
+eth_syncing: {"jsonrpc":"2.0","id":1,"result":false}
+=== RPC PORT 8546 ===
+curl: (52) Empty reply from server
+eth_chainId:
+curl: (52) Empty reply from server
+eth_blockNumber:
+curl: (56) Recv failure: Connection reset by peer
+eth_accounts:
+curl: (52) Empty reply from server
+eth_syncing:

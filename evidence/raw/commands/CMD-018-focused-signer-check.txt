@@ -1,0 +1,34 @@
+
+=== DEV COMMAND ===
+Run a one-command local dev chain.
+
+Bootstraps an empty datadir (validator key + single-validator genesis + committee), starts the node with RPC enabled, a gasless local chain-id, and pre-funded well-known dev accounts. For local development only.
+
+Usage: rayls dev [OPTIONS]
+
+Options:
+      --dashboard-port <DASHBOARD_PORT>
+          Port for the embedded dev dashboard (block explorer + chain status UI)
+
+          [default: 8550]
+
+      --no-dashboard
+          Disable the embedded dev dashboard
+
+      --chain <NAMED_RL_NETWORK>
+          Join a named rayls network (for instance test or main net).
+
+          Possible values:
+          - testnet: Testnet
+
+=== KEY GENERATION SUBCOMMANDS ===
+Generate keys and write to file
+Usage: rayls keytool generate [OPTIONS]
+       rayls keytool generate <COMMAND>
+Commands:
+  validator  Generate all validator keys and write them to file
+  observer   Generate all observer (non-validator) keys and write them to file
+          How to get the BLS key passphrase.
+          Note, this variable should be securily managed if used on a validator.
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications

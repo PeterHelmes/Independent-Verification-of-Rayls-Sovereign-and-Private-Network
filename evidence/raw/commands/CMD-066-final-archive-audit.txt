@@ -1,0 +1,29 @@
+Pairs checked: 58
+Incomplete pairs: 0
+Syntax errors: 0
+
+=== PASSphrase LEAK CHECK ===
+evidence/raw/commands/CMD-062-redact-passphrase-outputs.txt
+Review required: literal passphrase remains.
+
+=== IGNORE CHECKS ===
+Compose excluded
+Original backups excluded
+CMD-056 evidence trackable
+
+=== DIFF VALIDATION ===
+Tracked diff whitespace check passed
+
+=== STATUS SUMMARY ===
+?? evidence/raw/commands/CMD-061-sensitive-output-review.sh
+?? evidence/raw/commands/CMD-061-sensitive-output-review.txt
+?? evidence/raw/commands/CMD-062-redact-passphrase-outputs.sh
+?? evidence/raw/commands/CMD-062-redact-passphrase-outputs.txt
+?? evidence/raw/commands/CMD-063-correct-passphrase-redaction.sh
+?? evidence/raw/commands/CMD-063-correct-passphrase-redaction.txt
+?? evidence/raw/commands/CMD-064-redact-compose-output.sh
+?? evidence/raw/commands/CMD-064-redact-compose-output.txt
+?? evidence/raw/commands/CMD-065-tighten-ignore-rules.sh
+?? evidence/raw/commands/CMD-065-tighten-ignore-rules.txt
+?? evidence/raw/commands/CMD-066-final-archive-audit.sh
+?? evidence/raw/commands/CMD-066-final-archive-audit.txt

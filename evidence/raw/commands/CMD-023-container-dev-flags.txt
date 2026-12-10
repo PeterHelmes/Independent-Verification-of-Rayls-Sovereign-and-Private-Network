@@ -1,0 +1,7 @@
+Usage: rayls dev [OPTIONS]
+      --no-dashboard
+      --instance <INSTANCE>
+      --datadir <DATA_DIR>
+      --with-unused-ports
+          Mutually exclusive with `--instance`.
+      --http.port <HTTP_PORT>

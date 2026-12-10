@@ -1,0 +1,184 @@
+
+========== evidence/command-log.md ==========
+# Command and Output Register
+
+This is the chronological register of commands executed during the investigation.
+
+For every command, record:
+- Entry ID and date/time (UTC where available).
+- Purpose and hypothesis.
+- Read-only or modifying classification.
+- Exact command executed.
+- Expected output.
+- Actual output or path to preserved raw output.
+- Interpretation and errors.
+- Result and next action.
+
+Never omit failed commands. Redact secrets before preserving output.
+
+## Initial Baseline Commands
+
+### CMD-001 — Environment inspection
+Purpose: Identify the initial Codespace operating system, installed tools, Git state and repository contents.
+Classification: Read-only.
+Command: Initial environment inspection command supplied and executed on 2026-12-09.
+Output: See `../research/environment.md` for the observed results.
+Result: Completed.
+
+### CMD-002 — Repository and Docker inspection
+Purpose: Verify repository identity, latest commit, README, Docker daemon and running containers.
+Classification: Read-only.
+Command: Repository identity and Docker inspection command supplied and executed on 2026-12-09.
+Output: Origin was `https://github.com/PeterHelmes/Independent-Verification-of-Rayls-Sovereign-and-Private-Network`; latest commit was `8ac603e98d8699b1389d4745f331fdc3567644d`; Docker reported zero containers and zero running containers; working tree was clean.
+Result: Completed.
+
+### CMD-003 — Git identity verification
+Purpose: Verify Git author configuration, repository remote, branch and working tree.
+Classification: Read-only.
+Command: Git user configuration and remote confirmation command supplied and executed on 2026-12-09.
+Output: Git username `PeterHelmes`; configured email `valuesm.ith100@gmail.com`; origin points to the official PeterHelmes repository; branch `main`; working tree clean.
+Result: Completed.
+
+## Subsequent Commands
+Append each new command as CMD-004, CMD-005, and so on.
+
+### CMD-004 — Documentation structure creation
+Purpose: Create the initial research, experiment, evidence and report files.
+Classification: Modifying.
+Date: 2026-12-09.
+Result: All initial files were verified in the repository.
+Raw output: Creation output was not separately archived at execution time.
+Note: The created files were verified by a subsequent filesystem listing.
+
+### CMD-005 — JSON-RPC evidence structure
+Purpose: Establish a JSON-RPC register and per-experiment raw capture directories.
+Classification: Modifying.
+Date: 2026-12-09.
+Result: Register and all five experiment directories verified.
+Raw output: Creation output was not separately archived at execution time.
+Note: The later verification confirmed the register contents and directory names.
+
+### CMD-006 — Documentation and JSON-RPC verification
+Purpose: Verify the RPC register, five raw capture directories, documentation files and Git status.
+Classification: Read-only.
+Date: 2026-12-09.
+Result: Register and directories exist; documentation files are present; files remain untracked.
+Raw output: `raw/commands/CMD-006-documentation-verification.txt`.
+
+### Baseline output provenance note
+The files CMD-001 through CMD-003 contain the terminal outputs pasted by the researcher into this conversation. They are transcript-preserved records, not independently recaptured terminal sessions. CMD-004 and CMD-005 creation output was not preserved verbatim because the pasted terminal text was corrupted/truncated. Their resulting files and directories were subsequently verified. CMD-006 is a verification summary, not a verbatim terminal transcript.
+
+### CMD-007 — Documentation evidence archive
+Purpose: Preserve available baseline terminal outputs and document their provenance.
+Classification: Modifying.
+Date: 2026-12-09.
+Output: `raw/commands/CMD-001-baseline-environment.txt`, `CMD-002-repository-docker-inspection.txt`, `CMD-003-git-identity.txt`, and `CMD-007-documentation-verification.txt`.
+Result: Transcript-provided baseline outputs archived; unavailable creation output explicitly disclosed.
+
+========== evidence/session-log.md ==========
+# Research Session Log
+
+Chronological record of milestones, decisions, errors, corrections and interpretations.
+
+## 2026-12-09 — Session 001: Initial Codespace Baseline
+
+### Repository decision
+The official project repository is:
+https://github.com/PeterHelmes/Independent-Verification-of-Rayls-Sovereign-and-Private-Network
+
+The previous repository under Abasiekemeobot200 is superseded. All current project work must be maintained in the PeterHelmes repository.
+
+### Environment
+Initial Codespace inspection completed successfully.
+Ubuntu 24.04.5 LTS; Docker daemon accessible; no running containers.
+See `../research/environment.md`.
+
+### Git
+Branch: main.
+Initial commit: 8ac603e98d8699b1389d4745f331fdc3567644d.
+Working tree was clean at baseline.
+
+### Decisions
+- Preserve all commands and outputs.
+- Keep raw evidence separate from interpretation.
+- Use one command at a time.
+- Avoid unnecessary installations, deployments and destructive changes.
+- Do not expose secrets.
+
+### Current status
+Initial environment and repository checks completed.
+No Rayls tooling installed.
+No Docker containers started.
+No contracts deployed.
+
+### Next milestone
+Establish the documentation structure and then inspect the official Rayls tooling and setup requirements before making environment changes.
+
+========== evidence/json-rpc-register.md ==========
+# JSON-RPC Evidence Register
+
+## Purpose
+Preserve complete JSON-RPC requests and responses used to independently
+inspect Rayls Sovereign and Private Network behaviour.
+
+## Capture Requirements
+For every material RPC observation, preserve:
+
+1. Experiment ID.
+2. Capture ID.
+3. Timestamp and timezone.
+4. Participant or node identifier.
+5. RPC endpoint identifier (redact credentials and secrets).
+6. Chain ID, where available.
+7. Exact JSON-RPC request.
+8. Exact JSON-RPC response.
+9. HTTP status and relevant headers, where available.
+10. Errors, null results and timeouts.
+11. Interpretation and limitations.
+
+## Evidence Separation
+- Original submission-time captures must be distinguished from later re-queries.
+- Preserve raw responses without silently modifying their contents.
+- Keep interpretation outside the raw evidence files.
+- Never treat a null result as proof of transaction confidentiality.
+- Never treat an RPC error as equivalent to a null result.
+- Record unsupported methods as unsupported observations.
+- Redact secrets before committing evidence.
+
+## Capture Locations
+- Experiment 01: raw/json-rpc/experiment-01/
+- Experiment 02: raw/json-rpc/experiment-02/
+- Experiment 03: raw/json-rpc/experiment-03/
+- Experiment 04: raw/json-rpc/experiment-04/
+- Experiment 05: raw/json-rpc/experiment-05/
+
+## Register
+Append each capture with its ID, method, participant, timestamp,
+filename and interpretation.
+
+========== experiments/01-evm-execution.md ==========
+# Experiment 01 — EVM Execution on Rayls Sovereign
+
+## Objective
+Test EVM-compatible execution in the identified Rayls Sovereign environment.
+
+## Status
+Not started.
+
+## Environment and Preconditions
+To be documented after inspection.
+
+## Method
+To be determined from the verified environment and available interfaces.
+
+## Commands and Outputs
+See `../evidence/command-log.md` and `../evidence/raw/`.
+
+## Observations
+Pending.
+
+## Interpretation
+Pending.
+
+## Limitations
+Pending.

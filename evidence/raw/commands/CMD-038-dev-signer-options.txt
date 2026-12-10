@@ -1,0 +1,75 @@
+Run a one-command local dev chain.
+
+Bootstraps an empty datadir (validator key + single-validator genesis + committee), starts the node with RPC enabled, a gasless local chain-id, and pre-funded well-known dev accounts. For local development only.
+
+Usage: rayls dev [OPTIONS]
+--
+
+      --bls-passphrase-source <RL_PASSPHRASE_SOURCE>
+          How to get the BLS key passphrase.
+
+          The default is to use the env variable RL_BLS_PASSPHRASE
+--
+          [default: /tmp/rayls.ipc]
+
+      --rpc.jwtsecret <HEX>
+          Hex encoded JWT secret to authenticate the regular RPC server(s), see `--http.api` and `--ws.api`.
+
+          This is __not__ used for the authenticated engine-API RPC server, see `--authrpc.jwtsecret`.
+
+      --rpc.max-request-size <RPC_MAX_REQUEST_SIZE>
+--
+          Disable EIP-4844 blob transaction support
+
+      --txpool.max-account-slots <MAX_ACCOUNT_SLOTS>
+          Max number of executable transaction slots guaranteed per account
+
+          [default: 16]
+--
+          - error:   Enables logging for error conditions
+          - warn:    Enables logging for warning conditions
+          - notice:  Enables logging for normal but significant condition
+          - verbose: Enables logging for verbose informational
+          - debug:   Enables logging for debug-level messages
+--
+          Enable v2 storage defaults (static files + `RocksDB` routing).
+
+          When enabled, the node uses optimized storage settings: - Receipts and transaction senders in static files - History indices in `RocksDB` (accounts, storages, transaction hashes) - Account and storage changesets in static files
+
+          This is a genesis-initialization-only setting: changing it after genesis requires a re-sync.
+--
+          Run minimal storage mode with maximum pruning and smaller static files.
+
+          This mode configures the node to use minimal disk space by: - Fully pruning sender recovery, transaction lookup, receipts - Leaving 10,064 blocks for account, storage history and block bodies - Using 10,000 blocks per static file segment
+
+      --prune.block-interval <BLOCK_INTERVAL>
+--
+          Configure receipts log filter. Format: <`address`>:<`prune_mode`>... where <`prune_mode`> can be 'full', 'distance:<`blocks`>', or 'before:<`block_number`>'
+
+      --prune.account-history.full
+          Prunes all account history
+
+      --prune.account-history.distance <BLOCKS>
+          Prune account before the `head-N` block number. In other words, keep last N + 1 blocks
+
+      --prune.account-history.before <BLOCK_NUMBER>
+          Prune account history before the specified block number. The specified block number is not pruned
+
+      --prune.storage-history.full
+--
+          Redundant in a `dev-single-node-setup` build (always in dev mode); accepted for compatibility.
+
+          WARNING: for local development and demos only — NOT FOR PRODUCTION USE. Refuses to start if the configured chain-id matches a known production network (mainnet = 487). Pair with a single-validator genesis generated locally via `keytool generate validator` and `genesis`.
+
+Logging:
+--
+          Possible values:
+          - json:     Represents JSON formatting for logs. This format outputs log records as JSON objects, making it suitable for structured logging
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications
+          - terminal: Represents terminal-friendly formatting for logs
+
+--
+          Possible values:
+          - json:     Represents JSON formatting for logs. This format outputs log records as JSON objects, making it suitable for structured logging
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications
+          - terminal: Represents terminal-friendly formatting for logs

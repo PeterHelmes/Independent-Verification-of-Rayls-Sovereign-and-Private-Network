@@ -1,0 +1,1124 @@
+
+=== STAGED SUMMARY ===
+ .gitignore                                         |   35 +
+ evidence/command-log.md                            |   94 ++
+ evidence/json-rpc-register.md                      |   18 +
+ evidence/raw/commands/CMD-008-install-rayls-cli.sh |   19 +
+ .../raw/commands/CMD-008-install-rayls-cli.txt     |   25 +
+ evidence/raw/commands/CMD-009-rayls-cli-help.sh    |    9 +
+ evidence/raw/commands/CMD-009-rayls-cli-help.txt   |   65 +
+ .../raw/commands/CMD-010-init-sovereign-node.sh    |    3 +
+ .../raw/commands/CMD-010-init-sovereign-node.txt   |  122 ++
+ .../raw/commands/CMD-011-node-health-and-rpc.sh    |   26 +
+ .../raw/commands/CMD-011-node-health-and-rpc.txt   |   34 +
+ .../raw/commands/CMD-012-transaction-readiness.sh  |   19 +
+ .../raw/commands/CMD-012-transaction-readiness.txt |   16 +
+ .../CMD-013-candidate-account-inspection.sh        |   19 +
+ .../CMD-013-candidate-account-inspection.txt       |   12 +
+ .../commands/CMD-014-local-node-configuration.sh   |   26 +
+ .../commands/CMD-014-local-node-configuration.txt  |   40 +
+ .../CMD-015-compose-signing-configuration.sh       |   15 +
+ .../CMD-015-compose-signing-configuration.txt      |   20 +
+ .../CMD-016-dev-account-keytool-inspection.sh      |   12 +
+ .../CMD-016-dev-account-keytool-inspection.txt     |  278 ++++
+ .../CMD-017-dev-and-key-generation-help.sh         |   12 +
+ .../CMD-017-dev-and-key-generation-help.txt        | 1405 ++++++++++++++++++++
+ .../raw/commands/CMD-018-focused-signer-check.sh   |   12 +
+ .../raw/commands/CMD-018-focused-signer-check.txt  |   34 +
+ .../raw/commands/CMD-019-dev-runtime-options.sh    |    6 +
+ .../raw/commands/CMD-019-dev-runtime-options.txt   |   69 +
+ .../raw/commands/CMD-020-dev-instance-syntax.sh    |    3 +
+ .../raw/commands/CMD-020-dev-instance-syntax.txt   |    0
+ .../raw/commands/CMD-021-verify-instance-option.sh |    6 +
+ .../commands/CMD-021-verify-instance-option.txt    |   11 +
+ .../raw/commands/CMD-022-dev-chain-runtime.log     |   11 +
+ .../commands/CMD-022-start-isolated-dev-chain.sh   |   22 +
+ .../commands/CMD-022-start-isolated-dev-chain.txt  |   16 +
+ .../raw/commands/CMD-023-container-dev-flags.sh    |    5 +
+ .../raw/commands/CMD-023-container-dev-flags.txt   |    7 +
+ evidence/raw/commands/CMD-024-docker-network.sh    |    3 +
+ evidence/raw/commands/CMD-024-docker-network.txt   |    2 +
+ evidence/raw/commands/CMD-025-start-dev-node.sh    |   25 +
+ evidence/raw/commands/CMD-025-start-dev-node.txt   |   11 +
+ .../commands/CMD-026-fix-dev-volume-permissions.sh |   14 +
+ .../CMD-026-fix-dev-volume-permissions.txt         |    2 +
+ evidence/raw/commands/CMD-027-retry-dev-node.sh    |   23 +
+ evidence/raw/commands/CMD-027-retry-dev-node.txt   |   16 +
+ .../raw/commands/CMD-028-compare-rpc-endpoints.sh  |   13 +
+ .../raw/commands/CMD-028-compare-rpc-endpoints.txt |   14 +
+ evidence/raw/commands/CMD-029-dev-rpc-diagnosis.sh |   12 +
+ .../raw/commands/CMD-029-dev-rpc-diagnosis.txt     |   18 +
+ .../commands/CMD-030-dev-process-and-listeners.sh  |   15 +
+ .../commands/CMD-030-dev-process-and-listeners.txt |   17 +
+ evidence/raw/commands/CMD-031-dev-rpc-flags.sh     |    4 +
+ evidence/raw/commands/CMD-031-dev-rpc-flags.txt    |  222 ++++
+ evidence/raw/commands/CMD-032-http-bind-options.sh |    4 +
+ .../raw/commands/CMD-032-http-bind-options.txt     |   14 +
+ .../raw/commands/CMD-033-enable-dev-http-rpc.sh    |   27 +
+ .../raw/commands/CMD-033-enable-dev-http-rpc.txt   |   14 +
+ .../commands/CMD-034-correct-rpc-port-mapping.sh   |   27 +
+ .../commands/CMD-034-correct-rpc-port-mapping.txt  |   15 +
+ evidence/raw/commands/CMD-035-verify-both-rpc.sh   |   11 +
+ evidence/raw/commands/CMD-035-verify-both-rpc.txt  |    8 +
+ .../raw/commands/CMD-036-dev-account-balance.sh    |   11 +
+ .../raw/commands/CMD-036-dev-account-balance.txt   |    3 +
+ .../raw/commands/CMD-037-dev-account-log-check.sh  |    4 +
+ .../raw/commands/CMD-037-dev-account-log-check.txt |    1 +
+ .../raw/commands/CMD-038-dev-signer-options.sh     |    4 +
+ .../raw/commands/CMD-038-dev-signer-options.txt    |   76 ++
+ .../raw/commands/CMD-039-verify-dev-accounts.sh    |   27 +
+ .../raw/commands/CMD-039-verify-dev-accounts.txt   |   17 +
+ evidence/raw/commands/CMD-040-install-foundry.sh   |    5 +
+ evidence/raw/commands/CMD-040-install-foundry.txt  |   15 +
+ .../commands/CMD-041-install-foundry-toolchain.sh  |    5 +
+ .../commands/CMD-041-install-foundry-toolchain.txt |   46 +
+ .../raw/commands/CMD-042-derive-dev-account.sh     |    6 +
+ .../raw/commands/CMD-042-derive-dev-account.txt    |    2 +
+ .../commands/CMD-043-live-signer-verification.sh   |   12 +
+ .../commands/CMD-043-live-signer-verification.txt  |    4 +
+ .../raw/commands/CMD-044-submit-native-transfer.sh |   15 +
+ .../commands/CMD-044-submit-native-transfer.txt    |    2 +
+ .../raw/commands/CMD-045-verify-native-transfer.sh |   24 +
+ .../commands/CMD-045-verify-native-transfer.txt    |   26 +
+ .../commands/CMD-046-direct-transaction-query.sh   |    8 +
+ .../commands/CMD-046-direct-transaction-query.txt  |   12 +
+ .../commands/CMD-047-resume-persistence-check.sh   |   23 +
+ .../commands/CMD-047-resume-persistence-check.txt  |  107 ++
+ .../raw/commands/CMD-048-compose-safety-check.sh   |   14 +
+ .../raw/commands/CMD-048-compose-safety-check.txt  |   28 +
+ .../raw/commands/CMD-049-documentation-review.sh   |   12 +
+ .../raw/commands/CMD-049-documentation-review.txt  |   55 +
+ .../raw/commands/CMD-050-read-current-records.sh   |   10 +
+ .../raw/commands/CMD-050-read-current-records.txt  |  184 +++
+ .../commands/CMD-051-evidence-integrity-check.sh   |   26 +
+ .../commands/CMD-051-evidence-integrity-check.txt  |  200 +++
+ .../commands/CMD-052-corrected-evidence-audit.sh   |   16 +
+ .../commands/CMD-052-corrected-evidence-audit.txt  |    3 +
+ .../CMD-053-update-experiment-01-records.sh        |  192 +++
+ .../CMD-053-update-experiment-01-records.txt       |    2 +
+ .../CMD-054-review-documentation-update.sh         |   12 +
+ .../CMD-054-review-documentation-update.txt        |   61 +
+ .../commands/CMD-055-compose-and-ignore-review.sh  |   13 +
+ .../commands/CMD-055-compose-and-ignore-review.txt |   26 +
+ .../raw/commands/CMD-056-compose-secret-review.sh  |   14 +
+ .../raw/commands/CMD-056-compose-secret-review.txt |   12 +
+ evidence/raw/commands/CMD-057-add-gitignore.sh     |   33 +
+ evidence/raw/commands/CMD-057-add-gitignore.txt    |    9 +
+ .../commands/CMD-058-verify-ignore-integrity.sh    |   12 +
+ .../commands/CMD-058-verify-ignore-integrity.txt   |   50 +
+ .../raw/commands/CMD-059-preserve-evidence-logs.sh |   12 +
+ .../commands/CMD-059-preserve-evidence-logs.txt    |   12 +
+ .../raw/commands/CMD-060-final-prestage-audit.sh   |   28 +
+ .../raw/commands/CMD-060-final-prestage-audit.txt  |   22 +
+ .../commands/CMD-061-sensitive-output-review.sh    |   33 +
+ .../commands/CMD-061-sensitive-output-review.txt   |   17 +
+ .../commands/CMD-062-redact-passphrase-outputs.sh  |   48 +
+ .../commands/CMD-062-redact-passphrase-outputs.txt |   11 +
+ .../CMD-063-correct-passphrase-redaction.sh        |   41 +
+ .../CMD-063-correct-passphrase-redaction.txt       |    8 +
+ .../raw/commands/CMD-064-redact-compose-output.sh  |   19 +
+ .../raw/commands/CMD-064-redact-compose-output.txt |    2 +
+ .../raw/commands/CMD-065-tighten-ignore-rules.sh   |   32 +
+ .../raw/commands/CMD-065-tighten-ignore-rules.txt  |   10 +
+ .../raw/commands/CMD-066-final-archive-audit.sh    |   40 +
+ .../raw/commands/CMD-066-final-archive-audit.txt   |   29 +
+ .../CMD-067-locate-redaction-diagnostic.sh         |   16 +
+ .../CMD-067-locate-redaction-diagnostic.txt        |    5 +
+ .../commands/CMD-068-redact-diagnostic-output.sh   |   18 +
+ .../commands/CMD-068-redact-diagnostic-output.txt  |    2 +
+ .../raw/commands/CMD-069-final-prestage-check.sh   |   36 +
+ .../raw/commands/CMD-069-final-prestage-check.txt  |   25 +
+ .../raw/commands/CMD-070-review-staging-scope.sh   |   16 +
+ .../raw/commands/CMD-070-review-staging-scope.txt  |   89 ++
+ .../commands/CMD-071-update-evidence-registers.sh  |   36 +
+ .../commands/CMD-071-update-evidence-registers.txt |    1 +
+ .../raw/commands/CMD-072-review-final-git-scope.sh |   22 +
+ .../commands/CMD-072-review-final-git-scope.txt    |   18 +
+ .../commands/CMD-073-audit-staging-candidates.sh   |   52 +
+ .../commands/CMD-073-audit-staging-candidates.txt  |   20 +
+ .../commands/CMD-074-classify-sensitive-matches.sh |   30 +
+ .../CMD-074-classify-sensitive-matches.txt         |   17 +
+ .../commands/CMD-075-inspect-assignment-context.sh |   25 +
+ .../CMD-075-inspect-assignment-context.txt         |   28 +
+ .../CMD-076-redact-command-script-values.sh        |   24 +
+ .../CMD-076-redact-command-script-values.txt       |    1 +
+ .../CMD-077-verify-redaction-and-archive.sh        |   68 +
+ .../CMD-077-verify-redaction-and-archive.txt       |   15 +
+ .../CMD-078-final-register-and-status-check.sh     |   33 +
+ .../CMD-078-final-register-and-status-check.txt    |   63 +
+ .../commands/CMD-079-record-final-audit-history.sh |   31 +
+ .../CMD-079-record-final-audit-history.txt         |    1 +
+ .../raw/commands/CMD-080-final-candidate-audit.sh  |   27 +
+ .../raw/commands/CMD-080-final-candidate-audit.txt |  165 +++
+ .../commands/CMD-081-sanitize-inspection-script.sh |   33 +
+ .../CMD-081-sanitize-inspection-script.txt         |    1 +
+ .../CMD-082-verify-final-sensitive-scan.sh         |   42 +
+ .../CMD-082-verify-final-sensitive-scan.txt        |    9 +
+ .../CMD-083-record-final-sensitive-audit.sh        |   24 +
+ .../CMD-083-record-final-sensitive-audit.txt       |    1 +
+ .../raw/commands/CMD-084-review-final-records.sh   |   20 +
+ .../raw/commands/CMD-084-review-final-records.txt  |   85 ++
+ .../raw/commands/CMD-085-final-archive-audit.sh    |   53 +
+ .../raw/commands/CMD-085-final-archive-audit.txt   |   18 +
+ .../raw/commands/CMD-086-classify-final-matches.sh |   22 +
+ .../commands/CMD-086-classify-final-matches.txt    |   36 +
+ .../commands/CMD-087-verify-assignment-values.sh   |   30 +
+ .../commands/CMD-087-verify-assignment-values.txt  |   44 +
+ .../raw/commands/CMD-088-corrected-value-check.sh  |   34 +
+ .../raw/commands/CMD-088-corrected-value-check.txt |   20 +
+ .../commands/CMD-089-safe-match-classification.sh  |   26 +
+ .../commands/CMD-089-safe-match-classification.txt |   94 ++
+ .../commands/CMD-090-classify-value-categories.sh  |   38 +
+ .../commands/CMD-090-classify-value-categories.txt |   99 ++
+ .../CMD-091-check-original-config-outputs.sh       |   34 +
+ .../CMD-091-check-original-config-outputs.txt      |    3 +
+ .../raw/commands/CMD-092-inspect-value-shapes.sh   |   37 +
+ .../raw/commands/CMD-092-inspect-value-shapes.txt  |    5 +
+ .../CMD-093-redact-original-config-outputs.sh      |   26 +
+ .../CMD-093-redact-original-config-outputs.txt     |    4 +
+ .../CMD-094-verify-original-config-redactions.sh   |   28 +
+ .../CMD-094-verify-original-config-redactions.txt  |    5 +
+ evidence/raw/commands/CMD-095-final-git-review.sh  |   16 +
+ evidence/raw/commands/CMD-095-final-git-review.txt |  377 ++++++
+ .../raw/commands/CMD-096-review-runtime-log.sh     |   21 +
+ .../raw/commands/CMD-096-review-runtime-log.txt    |    5 +
+ .../commands/CMD-097-stage-reviewed-evidence.sh    |   20 +
+ .../commands/CMD-097-stage-reviewed-evidence.txt   |    0
+ evidence/session-log.md                            |   35 +
+ experiments/01-evm-execution.md                    |   72 +-
+ 186 files changed, 7153 insertions(+), 8 deletions(-)
+
+=== STAGED FILE COUNT ===
+186
+
+=== STAGED WHITESPACE CHECK ===
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:15: trailing whitespace.
++______            _
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:16: trailing whitespace.
++| ___ \          | |
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:17: trailing whitespace.
++| |_/ /__ _ _   _| |___
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:18: trailing whitespace.
++|    // _` | | | | / __|
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:19: trailing whitespace.
++| |\ \ (_| | |_| | \__ \
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:20: trailing whitespace.
++\_| \_\__,_|\__, |_|___/
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:21: trailing whitespace.
++             __/ |
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:22: trailing whitespace.
++            |___/
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:4: trailing whitespace.
++______            _
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:5: trailing whitespace.
++| ___ \          | |
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:6: trailing whitespace.
++| |_/ /__ _ _   _| |___
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:7: trailing whitespace.
++|    // _` | | | | / __|
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:8: trailing whitespace.
++| |\ \ (_| | |_| | \__ \
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:9: trailing whitespace.
++\_| \_\__,_|\__, |_|___/
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:10: trailing whitespace.
++             __/ |
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:11: trailing whitespace.
++            |___/
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:42: trailing whitespace.
++______            _
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:43: trailing whitespace.
++| ___ \          | |
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:44: trailing whitespace.
++| |_/ /__ _ _   _| |___
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:45: trailing whitespace.
++|    // _` | | | | / __|
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:46: trailing whitespace.
++| |\ \ (_| | |_| | \__ \
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:47: trailing whitespace.
++\_| \_\__,_|\__, |_|___/
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:48: trailing whitespace.
++             __/ |
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:49: trailing whitespace.
++            |___/
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:65: new blank line at EOF.
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:2: trailing whitespace.
++______            _
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:3: trailing whitespace.
++| ___ \          | |
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:4: trailing whitespace.
++| |_/ /__ _ _   _| |___
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:5: trailing whitespace.
++|    // _` | | | | / __|
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:6: trailing whitespace.
++| |\ \ (_| | |_| | \__ \
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:7: trailing whitespace.
++\_| \_\__,_|\__, |_|___/
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:8: trailing whitespace.
++             __/ |
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:9: trailing whitespace.
++            |___/
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:17: trailing whitespace.
++ Image public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest Pulling
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:83: trailing whitespace.
++ Image public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest Pulled
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:87: trailing whitespace.
++ Network independent-verification-of-rayls-sovereign-and-private-network_default Creating
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:88: trailing whitespace.
++ Network independent-verification-of-rayls-sovereign-and-private-network_default Creating
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:89: trailing whitespace.
++ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Creating
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:90: trailing whitespace.
++ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Creating
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:91: trailing whitespace.
++ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Created
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:92: trailing whitespace.
++ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Created
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:93: trailing whitespace.
++ Network independent-verification-of-rayls-sovereign-and-private-network_default Created
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:94: trailing whitespace.
++ Network independent-verification-of-rayls-sovereign-and-private-network_default Created
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:95: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Creating
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:96: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Created
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:97: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Creating
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:98: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Created
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:99: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Starting
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:100: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Started
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:101: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Waiting
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:102: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Exited
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:103: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Starting
+evidence/raw/commands/CMD-010-init-sovereign-node.txt:104: trailing whitespace.
++ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Started
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:4: trailing whitespace.
++______            _
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:5: trailing whitespace.
++| ___ \          | |
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:6: trailing whitespace.
++| |_/ /__ _ _   _| |___
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:7: trailing whitespace.
++|    // _` | | | | / __|
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:8: trailing whitespace.
++| |\ \ (_| | |_| | \__ \
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:9: trailing whitespace.
++\_| \_\__,_|\__, |_|___/
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:10: trailing whitespace.
++             __/ |
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt:11: trailing whitespace.
++            |___/
+evidence/raw/commands/CMD-014-local-node-configuration.txt:4: trailing whitespace.
++______            _
+evidence/raw/commands/CMD-014-local-node-configuration.txt:5: trailing whitespace.
++| ___ \          | |
+evidence/raw/commands/CMD-014-local-node-configuration.txt:6: trailing whitespace.
++| |_/ /__ _ _   _| |___
+evidence/raw/commands/CMD-014-local-node-configuration.txt:7: trailing whitespace.
++|    // _` | | | | / __|
+evidence/raw/commands/CMD-014-local-node-configuration.txt:8: trailing whitespace.
++| |\ \ (_| | |_| | \__ \
+evidence/raw/commands/CMD-014-local-node-configuration.txt:9: trailing whitespace.
++\_| \_\__,_|\__, |_|___/
+evidence/raw/commands/CMD-014-local-node-configuration.txt:10: trailing whitespace.
++             __/ |
+evidence/raw/commands/CMD-014-local-node-configuration.txt:11: trailing whitespace.
++            |___/
+evidence/raw/commands/CMD-014-local-node-configuration.txt:18: trailing whitespace.
++Mounts: volume /home/nonroot/data
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:52: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:60: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:65: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:67: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:86: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:91: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:101: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:106: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:111: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:116: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:121: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:126: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:134: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:144: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:150: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:175: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:183: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:188: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:190: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:206: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:211: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:221: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:226: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:231: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:236: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:241: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:246: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:254: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:264: trailing whitespace.
++
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:270: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:16: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:24: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:29: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:31: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:47: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:52: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:62: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:67: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:72: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:77: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:82: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:87: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:95: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:105: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:111: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:131: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:146: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:154: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:159: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:161: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:163: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:168: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:170: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:180: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:189: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:198: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:203: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:211: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:222: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:227: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:235: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:243: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:248: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:253: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:258: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:264: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:269: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:274: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:276: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:281: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:286: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:291: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:296: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:301: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:306: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:311: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:316: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:322: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:327: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:332: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:337: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:342: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:348: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:353: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:358: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:363: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:372: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:377: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:382: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:387: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:392: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:397: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:402: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:407: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:418: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:423: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:428: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:436: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:444: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:449: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:454: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:468: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:473: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:478: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:483: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:488: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:499: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:518: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:523: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:525: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:530: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:532: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:534: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:552: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:554: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:556: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:565: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:640: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:658: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:660: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:662: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:664: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:669: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:677: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:682: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:684: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:695: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:700: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:710: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:715: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:720: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:725: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:730: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:735: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:743: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:753: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:759: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:784: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:786: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:788: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:796: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:804: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:809: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:814: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:816: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:827: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:836: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:841: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:849: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:860: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:865: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:873: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:881: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:886: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:891: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:896: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:902: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:907: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:912: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:914: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:919: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:924: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:929: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:934: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:939: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:944: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:949: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:954: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:960: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:965: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:970: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:975: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:980: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:986: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:991: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:996: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1001: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1010: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1015: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1020: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1025: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1030: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1035: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1040: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1045: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1056: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1061: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1066: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1074: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1082: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1087: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1092: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1106: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1111: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1116: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1121: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1126: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1137: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1156: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1161: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1163: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1168: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1170: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1172: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1190: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1192: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1194: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1203: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1278: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1296: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1298: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1300: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1302: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1307: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1315: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1320: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1322: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1333: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1338: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1348: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1353: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1358: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1363: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1368: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1373: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1381: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1391: trailing whitespace.
++
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt:1397: trailing whitespace.
++
+evidence/raw/commands/CMD-018-focused-signer-check.txt:12: trailing whitespace.
++
+evidence/raw/commands/CMD-022-dev-chain-runtime.log:11: new blank line at EOF.
+evidence/raw/commands/CMD-022-start-isolated-dev-chain.txt:16: new blank line at EOF.
+evidence/raw/commands/CMD-024-docker-network.txt:2: new blank line at EOF.
+evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt:8: trailing whitespace.
++eth_chainId:
+evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt:10: trailing whitespace.
++eth_blockNumber:
+evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt:12: trailing whitespace.
++eth_accounts:
+evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt:14: trailing whitespace.
++eth_syncing:
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:10: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:14: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:16: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:18: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:23: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:33: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:37: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:46: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:51: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:59: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:70: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:75: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:83: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:95: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:100: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:105: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:111: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:116: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:121: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:127: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:132: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:137: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:142: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:147: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:152: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:157: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:162: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:168: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:173: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:178: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:183: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:188: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:198: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:200: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:204: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:206: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:213: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:215: trailing whitespace.
++
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt:219: trailing whitespace.
++
+evidence/raw/commands/CMD-032-http-bind-options.txt:6: trailing whitespace.
++
+evidence/raw/commands/CMD-032-http-bind-options.txt:11: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:10: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:17: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:26: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:36: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:38: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:42: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:61: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:70: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:76: trailing whitespace.
++
+evidence/raw/commands/CMD-038-dev-signer-options.txt:76: new blank line at EOF.
+evidence/raw/commands/CMD-040-install-foundry.txt:8: trailing whitespace.
++foundryup-init:
+evidence/raw/commands/CMD-040-install-foundry.txt:10: trailing whitespace.
++foundryup-init:
+evidence/raw/commands/CMD-040-install-foundry.txt:12: trailing whitespace.
++foundryup-init:
+evidence/raw/commands/CMD-040-install-foundry.txt:14: trailing whitespace.
++foundryup-init:
+evidence/raw/commands/CMD-047-resume-persistence-check.txt:100: trailing whitespace.
++______            _
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:3: trailing whitespace.
++130:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:4: trailing whitespace.
++131:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:19: trailing whitespace.
++146:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:24: trailing whitespace.
++45:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:27: trailing whitespace.
++48:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:30: trailing whitespace.
++51:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:33: trailing whitespace.
++54:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:36: trailing whitespace.
++57:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:37: trailing whitespace.
++58:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:40: trailing whitespace.
++61:
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt:46: trailing whitespace.
++71:
+exit: 2
+
+=== WORKING TREE STATUS ===
+A  .gitignore
+M  evidence/command-log.md
+M  evidence/json-rpc-register.md
+A  evidence/raw/commands/CMD-008-install-rayls-cli.sh
+A  evidence/raw/commands/CMD-008-install-rayls-cli.txt
+A  evidence/raw/commands/CMD-009-rayls-cli-help.sh
+A  evidence/raw/commands/CMD-009-rayls-cli-help.txt
+A  evidence/raw/commands/CMD-010-init-sovereign-node.sh
+A  evidence/raw/commands/CMD-010-init-sovereign-node.txt
+A  evidence/raw/commands/CMD-011-node-health-and-rpc.sh
+A  evidence/raw/commands/CMD-011-node-health-and-rpc.txt
+A  evidence/raw/commands/CMD-012-transaction-readiness.sh
+A  evidence/raw/commands/CMD-012-transaction-readiness.txt
+A  evidence/raw/commands/CMD-013-candidate-account-inspection.sh
+A  evidence/raw/commands/CMD-013-candidate-account-inspection.txt
+A  evidence/raw/commands/CMD-014-local-node-configuration.sh
+A  evidence/raw/commands/CMD-014-local-node-configuration.txt
+A  evidence/raw/commands/CMD-015-compose-signing-configuration.sh
+A  evidence/raw/commands/CMD-015-compose-signing-configuration.txt
+A  evidence/raw/commands/CMD-016-dev-account-keytool-inspection.sh
+A  evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt
+A  evidence/raw/commands/CMD-017-dev-and-key-generation-help.sh
+A  evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt
+A  evidence/raw/commands/CMD-018-focused-signer-check.sh
+A  evidence/raw/commands/CMD-018-focused-signer-check.txt
+A  evidence/raw/commands/CMD-019-dev-runtime-options.sh
+A  evidence/raw/commands/CMD-019-dev-runtime-options.txt
+A  evidence/raw/commands/CMD-020-dev-instance-syntax.sh
+A  evidence/raw/commands/CMD-020-dev-instance-syntax.txt
+A  evidence/raw/commands/CMD-021-verify-instance-option.sh
+A  evidence/raw/commands/CMD-021-verify-instance-option.txt
+A  evidence/raw/commands/CMD-022-dev-chain-runtime.log
+A  evidence/raw/commands/CMD-022-start-isolated-dev-chain.sh
+A  evidence/raw/commands/CMD-022-start-isolated-dev-chain.txt
+A  evidence/raw/commands/CMD-023-container-dev-flags.sh
+A  evidence/raw/commands/CMD-023-container-dev-flags.txt
+A  evidence/raw/commands/CMD-024-docker-network.sh
+A  evidence/raw/commands/CMD-024-docker-network.txt
+A  evidence/raw/commands/CMD-025-start-dev-node.sh
+A  evidence/raw/commands/CMD-025-start-dev-node.txt
+A  evidence/raw/commands/CMD-026-fix-dev-volume-permissions.sh
+A  evidence/raw/commands/CMD-026-fix-dev-volume-permissions.txt
+A  evidence/raw/commands/CMD-027-retry-dev-node.sh
+A  evidence/raw/commands/CMD-027-retry-dev-node.txt
+A  evidence/raw/commands/CMD-028-compare-rpc-endpoints.sh
+A  evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt
+A  evidence/raw/commands/CMD-029-dev-rpc-diagnosis.sh
+A  evidence/raw/commands/CMD-029-dev-rpc-diagnosis.txt
+A  evidence/raw/commands/CMD-030-dev-process-and-listeners.sh
+A  evidence/raw/commands/CMD-030-dev-process-and-listeners.txt
+A  evidence/raw/commands/CMD-031-dev-rpc-flags.sh
+A  evidence/raw/commands/CMD-031-dev-rpc-flags.txt
+A  evidence/raw/commands/CMD-032-http-bind-options.sh
+A  evidence/raw/commands/CMD-032-http-bind-options.txt
+A  evidence/raw/commands/CMD-033-enable-dev-http-rpc.sh
+A  evidence/raw/commands/CMD-033-enable-dev-http-rpc.txt
+A  evidence/raw/commands/CMD-034-correct-rpc-port-mapping.sh
+A  evidence/raw/commands/CMD-034-correct-rpc-port-mapping.txt
+A  evidence/raw/commands/CMD-035-verify-both-rpc.sh
+A  evidence/raw/commands/CMD-035-verify-both-rpc.txt
+A  evidence/raw/commands/CMD-036-dev-account-balance.sh
+A  evidence/raw/commands/CMD-036-dev-account-balance.txt
+A  evidence/raw/commands/CMD-037-dev-account-log-check.sh
+A  evidence/raw/commands/CMD-037-dev-account-log-check.txt
+A  evidence/raw/commands/CMD-038-dev-signer-options.sh
+A  evidence/raw/commands/CMD-038-dev-signer-options.txt
+A  evidence/raw/commands/CMD-039-verify-dev-accounts.sh
+A  evidence/raw/commands/CMD-039-verify-dev-accounts.txt
+A  evidence/raw/commands/CMD-040-install-foundry.sh
+A  evidence/raw/commands/CMD-040-install-foundry.txt
+A  evidence/raw/commands/CMD-041-install-foundry-toolchain.sh
+A  evidence/raw/commands/CMD-041-install-foundry-toolchain.txt
+A  evidence/raw/commands/CMD-042-derive-dev-account.sh
+A  evidence/raw/commands/CMD-042-derive-dev-account.txt
+A  evidence/raw/commands/CMD-043-live-signer-verification.sh
+A  evidence/raw/commands/CMD-043-live-signer-verification.txt
+A  evidence/raw/commands/CMD-044-submit-native-transfer.sh
+A  evidence/raw/commands/CMD-044-submit-native-transfer.txt
+A  evidence/raw/commands/CMD-045-verify-native-transfer.sh
+A  evidence/raw/commands/CMD-045-verify-native-transfer.txt
+A  evidence/raw/commands/CMD-046-direct-transaction-query.sh
+A  evidence/raw/commands/CMD-046-direct-transaction-query.txt
+A  evidence/raw/commands/CMD-047-resume-persistence-check.sh
+A  evidence/raw/commands/CMD-047-resume-persistence-check.txt
+A  evidence/raw/commands/CMD-048-compose-safety-check.sh
+A  evidence/raw/commands/CMD-048-compose-safety-check.txt
+A  evidence/raw/commands/CMD-049-documentation-review.sh
+A  evidence/raw/commands/CMD-049-documentation-review.txt
+A  evidence/raw/commands/CMD-050-read-current-records.sh
+A  evidence/raw/commands/CMD-050-read-current-records.txt
+A  evidence/raw/commands/CMD-051-evidence-integrity-check.sh
+A  evidence/raw/commands/CMD-051-evidence-integrity-check.txt
+A  evidence/raw/commands/CMD-052-corrected-evidence-audit.sh
+A  evidence/raw/commands/CMD-052-corrected-evidence-audit.txt
+A  evidence/raw/commands/CMD-053-update-experiment-01-records.sh
+A  evidence/raw/commands/CMD-053-update-experiment-01-records.txt
+A  evidence/raw/commands/CMD-054-review-documentation-update.sh
+A  evidence/raw/commands/CMD-054-review-documentation-update.txt
+A  evidence/raw/commands/CMD-055-compose-and-ignore-review.sh
+A  evidence/raw/commands/CMD-055-compose-and-ignore-review.txt
+A  evidence/raw/commands/CMD-056-compose-secret-review.sh
+A  evidence/raw/commands/CMD-056-compose-secret-review.txt
+A  evidence/raw/commands/CMD-057-add-gitignore.sh
+A  evidence/raw/commands/CMD-057-add-gitignore.txt
+A  evidence/raw/commands/CMD-058-verify-ignore-integrity.sh
+A  evidence/raw/commands/CMD-058-verify-ignore-integrity.txt
+A  evidence/raw/commands/CMD-059-preserve-evidence-logs.sh
+A  evidence/raw/commands/CMD-059-preserve-evidence-logs.txt
+A  evidence/raw/commands/CMD-060-final-prestage-audit.sh
+A  evidence/raw/commands/CMD-060-final-prestage-audit.txt
+A  evidence/raw/commands/CMD-061-sensitive-output-review.sh
+A  evidence/raw/commands/CMD-061-sensitive-output-review.txt
+A  evidence/raw/commands/CMD-062-redact-passphrase-outputs.sh
+A  evidence/raw/commands/CMD-062-redact-passphrase-outputs.txt
+A  evidence/raw/commands/CMD-063-correct-passphrase-redaction.sh
+A  evidence/raw/commands/CMD-063-correct-passphrase-redaction.txt
+A  evidence/raw/commands/CMD-064-redact-compose-output.sh
+A  evidence/raw/commands/CMD-064-redact-compose-output.txt
+A  evidence/raw/commands/CMD-065-tighten-ignore-rules.sh
+A  evidence/raw/commands/CMD-065-tighten-ignore-rules.txt
+A  evidence/raw/commands/CMD-066-final-archive-audit.sh
+A  evidence/raw/commands/CMD-066-final-archive-audit.txt
+A  evidence/raw/commands/CMD-067-locate-redaction-diagnostic.sh
+A  evidence/raw/commands/CMD-067-locate-redaction-diagnostic.txt
+A  evidence/raw/commands/CMD-068-redact-diagnostic-output.sh
+A  evidence/raw/commands/CMD-068-redact-diagnostic-output.txt
+A  evidence/raw/commands/CMD-069-final-prestage-check.sh
+A  evidence/raw/commands/CMD-069-final-prestage-check.txt
+A  evidence/raw/commands/CMD-070-review-staging-scope.sh
+A  evidence/raw/commands/CMD-070-review-staging-scope.txt
+A  evidence/raw/commands/CMD-071-update-evidence-registers.sh
+A  evidence/raw/commands/CMD-071-update-evidence-registers.txt
+A  evidence/raw/commands/CMD-072-review-final-git-scope.sh
+A  evidence/raw/commands/CMD-072-review-final-git-scope.txt
+A  evidence/raw/commands/CMD-073-audit-staging-candidates.sh
+A  evidence/raw/commands/CMD-073-audit-staging-candidates.txt
+A  evidence/raw/commands/CMD-074-classify-sensitive-matches.sh
+A  evidence/raw/commands/CMD-074-classify-sensitive-matches.txt
+A  evidence/raw/commands/CMD-075-inspect-assignment-context.sh
+A  evidence/raw/commands/CMD-075-inspect-assignment-context.txt
+A  evidence/raw/commands/CMD-076-redact-command-script-values.sh
+A  evidence/raw/commands/CMD-076-redact-command-script-values.txt
+A  evidence/raw/commands/CMD-077-verify-redaction-and-archive.sh
+A  evidence/raw/commands/CMD-077-verify-redaction-and-archive.txt
+A  evidence/raw/commands/CMD-078-final-register-and-status-check.sh
+A  evidence/raw/commands/CMD-078-final-register-and-status-check.txt
+A  evidence/raw/commands/CMD-079-record-final-audit-history.sh
+A  evidence/raw/commands/CMD-079-record-final-audit-history.txt
+A  evidence/raw/commands/CMD-080-final-candidate-audit.sh
+A  evidence/raw/commands/CMD-080-final-candidate-audit.txt
+A  evidence/raw/commands/CMD-081-sanitize-inspection-script.sh
+A  evidence/raw/commands/CMD-081-sanitize-inspection-script.txt
+A  evidence/raw/commands/CMD-082-verify-final-sensitive-scan.sh
+A  evidence/raw/commands/CMD-082-verify-final-sensitive-scan.txt
+A  evidence/raw/commands/CMD-083-record-final-sensitive-audit.sh
+A  evidence/raw/commands/CMD-083-record-final-sensitive-audit.txt
+A  evidence/raw/commands/CMD-084-review-final-records.sh
+A  evidence/raw/commands/CMD-084-review-final-records.txt
+A  evidence/raw/commands/CMD-085-final-archive-audit.sh
+A  evidence/raw/commands/CMD-085-final-archive-audit.txt
+A  evidence/raw/commands/CMD-086-classify-final-matches.sh
+A  evidence/raw/commands/CMD-086-classify-final-matches.txt
+A  evidence/raw/commands/CMD-087-verify-assignment-values.sh
+A  evidence/raw/commands/CMD-087-verify-assignment-values.txt
+A  evidence/raw/commands/CMD-088-corrected-value-check.sh
+A  evidence/raw/commands/CMD-088-corrected-value-check.txt
+A  evidence/raw/commands/CMD-089-safe-match-classification.sh
+A  evidence/raw/commands/CMD-089-safe-match-classification.txt
+A  evidence/raw/commands/CMD-090-classify-value-categories.sh
+A  evidence/raw/commands/CMD-090-classify-value-categories.txt
+A  evidence/raw/commands/CMD-091-check-original-config-outputs.sh
+A  evidence/raw/commands/CMD-091-check-original-config-outputs.txt
+A  evidence/raw/commands/CMD-092-inspect-value-shapes.sh
+A  evidence/raw/commands/CMD-092-inspect-value-shapes.txt
+A  evidence/raw/commands/CMD-093-redact-original-config-outputs.sh
+A  evidence/raw/commands/CMD-093-redact-original-config-outputs.txt
+A  evidence/raw/commands/CMD-094-verify-original-config-redactions.sh
+A  evidence/raw/commands/CMD-094-verify-original-config-redactions.txt
+A  evidence/raw/commands/CMD-095-final-git-review.sh
+A  evidence/raw/commands/CMD-095-final-git-review.txt
+A  evidence/raw/commands/CMD-096-review-runtime-log.sh
+A  evidence/raw/commands/CMD-096-review-runtime-log.txt
+A  evidence/raw/commands/CMD-097-stage-reviewed-evidence.sh
+AM evidence/raw/commands/CMD-097-stage-reviewed-evidence.txt
+M  evidence/session-log.md
+M  experiments/01-evm-execution.md

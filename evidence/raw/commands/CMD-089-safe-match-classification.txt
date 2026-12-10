@@ -1,0 +1,94 @@
+CMD-016-dev-account-keytool-inspection.txt:28: REQUIRES REVIEW
+  - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-025-start-dev-node.sh:12: PLACEHOLDER
+  -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-027-retry-dev-node.sh:11: PLACEHOLDER
+  -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-033-enable-dev-http-rpc.sh:13: PLACEHOLDER
+  -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-034-correct-rpc-port-mapping.sh:13: PLACEHOLDER
+  -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-048-compose-safety-check.txt:6: REQUIRES REVIEW
+  29:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-048-compose-safety-check.txt:14: REQUIRES REVIEW
+  55:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-056-compose-secret-review.txt:2: REQUIRES REVIEW
+  RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-056-compose-secret-review.txt:7: REQUIRES REVIEW
+  RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-062-redact-passphrase-outputs.sh:28: REQUIRES REVIEW
+  redacted.append("RL_BLS_PASSPHRASE=[VALUE HIDDEN] + ending)
+CMD-062-redact-passphrase-outputs.sh:41: REQUIRES REVIEW
+  if grep -n 'RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-062-redact-passphrase-outputs.txt:6: REQUIRES REVIEW
+  evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:28:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-062-redact-passphrase-outputs.txt:7: REQUIRES REVIEW
+  evidence/raw/commands/CMD-048-compose-safety-check.txt:6:29:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-062-redact-passphrase-outputs.txt:8: REQUIRES REVIEW
+  evidence/raw/commands/CMD-048-compose-safety-check.txt:14:55:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-062-redact-passphrase-outputs.txt:9: REQUIRES REVIEW
+  evidence/raw/commands/CMD-056-compose-secret-review.txt:2:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-062-redact-passphrase-outputs.txt:10: REQUIRES REVIEW
+  evidence/raw/commands/CMD-056-compose-secret-review.txt:7:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-067-locate-redaction-diagnostic.txt:1: REQUIRES REVIEW
+  line 6: evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:28:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-067-locate-redaction-diagnostic.txt:2: REQUIRES REVIEW
+  line 7: evidence/raw/commands/CMD-048-compose-safety-check.txt:6:29:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-067-locate-redaction-diagnostic.txt:3: REQUIRES REVIEW
+  line 8: evidence/raw/commands/CMD-048-compose-safety-check.txt:14:55:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-067-locate-redaction-diagnostic.txt:4: REQUIRES REVIEW
+  line 9: evidence/raw/commands/CMD-056-compose-secret-review.txt:2:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-067-locate-redaction-diagnostic.txt:5: REQUIRES REVIEW
+  line 10: evidence/raw/commands/CMD-056-compose-secret-review.txt:7:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-075-inspect-assignment-context.sh:13: PLACEHOLDER
+  replacement = "RL_BLS_PASSPHRASE=[VALUE HIDDEN]"
+CMD-075-inspect-assignment-context.txt:5: PLACEHOLDER
+  12:   -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-075-inspect-assignment-context.txt:12: PLACEHOLDER
+  11:   -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-075-inspect-assignment-context.txt:19: PLACEHOLDER
+  13:   -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-075-inspect-assignment-context.txt:26: PLACEHOLDER
+  13:   -e RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-076-redact-command-script-values.sh:13: PLACEHOLDER
+  replacement = 'RL_BLS_PASSPHRASE=[VALUE HIDDEN]'
+CMD-077-verify-redaction-and-archive.sh:41: PLACEHOLDER
+  print(f"{name}: {'PASS' if 'RL_BLS_PASSPHRASE=[VALUE HIDDEN] in content else 'CHECK'}")
+CMD-081-sanitize-inspection-script.sh:18: PLACEHOLDER
+  replacement = "RL_BLS_PASSPHRASE=[VALUE HIDDEN]"
+CMD-086-classify-final-matches.txt:2: PLACEHOLDER
+  - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:4: PLACEHOLDER
+  29:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:6: PLACEHOLDER
+  55:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:8: PLACEHOLDER
+  RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:10: PLACEHOLDER
+  RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:12: PLACEHOLDER
+  redacted.append("RL_BLS_PASSPHRASE=[VALUE HIDDEN] + ending)
+CMD-086-classify-final-matches.txt:14: PLACEHOLDER
+  if grep -n 'RL_BLS_PASSPHRASE=[VALUE HIDDEN] \
+CMD-086-classify-final-matches.txt:16: PLACEHOLDER
+  evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:28:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:18: PLACEHOLDER
+  evidence/raw/commands/CMD-048-compose-safety-check.txt:6:29:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:20: PLACEHOLDER
+  evidence/raw/commands/CMD-048-compose-safety-check.txt:14:55:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:22: PLACEHOLDER
+  evidence/raw/commands/CMD-056-compose-secret-review.txt:2:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:24: PLACEHOLDER
+  evidence/raw/commands/CMD-056-compose-secret-review.txt:7:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:26: PLACEHOLDER
+  line 6: evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:28:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:28: PLACEHOLDER
+  line 7: evidence/raw/commands/CMD-048-compose-safety-check.txt:6:29:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:30: PLACEHOLDER
+  line 8: evidence/raw/commands/CMD-048-compose-safety-check.txt:14:55:            - RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:32: PLACEHOLDER
+  line 9: evidence/raw/commands/CMD-056-compose-secret-review.txt:2:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:34: PLACEHOLDER
+  line 10: evidence/raw/commands/CMD-056-compose-secret-review.txt:7:RL_BLS_PASSPHRASE=[VALUE HIDDEN]
+CMD-086-classify-final-matches.txt:36: PLACEHOLDER
+  print(f"{name}: {'PASS' if 'RL_BLS_PASSPHRASE=[VALUE HIDDEN] in content else 'CHECK'}")

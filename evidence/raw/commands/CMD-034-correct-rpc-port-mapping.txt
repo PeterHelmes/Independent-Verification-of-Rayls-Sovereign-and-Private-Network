@@ -1,0 +1,15 @@
+rayls-experiment-01-dev
+dc65bb9dcd9f9596c9546cf9ac10cf309e55f0c65b75a88e2707d024693a321d
+
+=== STATUS ===
+rayls-experiment-01-dev Up 5 seconds
+
+=== RECENT LOG ===
+[2m2026-12-09T16:44:26.651670Z[0m [33m WARN[0m max delay interval expired for round 3193 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:44:26.651942Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0mEZhi595eVn4s2mQPRvsDBUNcMwuyfLRkVQFPnHt3bwq6 [3mround[0m[2m=[0m3194
+[2m2026-12-09T16:44:26.653870Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0m8HmcZH8Qb8Y9EXH7cqkWWQVtqSPXWFA9PtgWEzGvmStM [3mround[0m[2m=[0m3195
+[2m2026-12-09T16:44:26.655890Z[0m [32m INFO[0m periodic persist completed [3mpersisted[0m[2m=[0mNumHash { number: 1596, hash: 0x8d799e2e6defb3baf2db92028fe00c6dd72811509e447d75a3c52156f723aeaa } [3melapsed[0m[2m=[0mSome(126.699511ms)
+[2m2026-12-09T16:44:26.656366Z[0m [32m INFO[0m block built [3mblock_num[0m[2m=[0m1597 [3mbatch_digest[0m[2m=[0m0x0000000000000000000000000000000000000000000000000000000000000000 [3mtier[0m[2m=[0m"sparse" [3mlocal_chain_len[0m[2m=[0m0 [3mancestor_ms[0m[2m=[0m0 [3mfinish_ms[0m[2m=[0m0
+[2m2026-12-09T16:44:26.656418Z[0m [32m INFO[0m finalizing output — updating head + notifications [3mfirst[0m[2m=[0mSome(NumHash { number: 1597, hash: 0x0de3ba068a9aca37a510305646ddeb20a42f791c00d507cd0efd06ae3f89019a }) [3mlast[0m[2m=[0mSome(NumHash { number: 1597, hash: 0x0de3ba068a9aca37a510305646ddeb20a42f791c00d507cd0efd06ae3f89019a }) [3mcount[0m[2m=[0m1
+[2m2026-12-09T16:44:26.656438Z[0m [32m INFO[0m canonical head for epoch 0 round 3194: 1597 - 0x0de3ba068a9aca37a510305646ddeb20a42f791c00d507cd0efd06ae3f89019a, txs: 0
+[2m2026-12-09T16:44:26.656466Z[0m [32m INFO[0m output executed [3mcame_from[0m[2m=[0mdetect_epoch_boundary [3moutput_number[0m[2m=[0m1597 [3moutput_ms[0m[2m=[0m0 [3mhead[0m[2m=[0m1597

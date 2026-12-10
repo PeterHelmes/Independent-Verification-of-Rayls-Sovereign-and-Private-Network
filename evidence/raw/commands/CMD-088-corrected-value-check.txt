@@ -1,0 +1,20 @@
+Recognized masked references: 29
+Non-placeholder candidates requiring manual review: 18
+REVIEW: CMD-016-dev-account-keytool-inspection.txt:28
+REVIEW: CMD-048-compose-safety-check.txt:6
+REVIEW: CMD-048-compose-safety-check.txt:14
+REVIEW: CMD-056-compose-secret-review.txt:2
+REVIEW: CMD-056-compose-secret-review.txt:7
+REVIEW: CMD-062-redact-passphrase-outputs.sh:28
+REVIEW: CMD-062-redact-passphrase-outputs.sh:41
+REVIEW: CMD-062-redact-passphrase-outputs.txt:6
+REVIEW: CMD-062-redact-passphrase-outputs.txt:7
+REVIEW: CMD-062-redact-passphrase-outputs.txt:8
+REVIEW: CMD-062-redact-passphrase-outputs.txt:9
+REVIEW: CMD-062-redact-passphrase-outputs.txt:10
+REVIEW: CMD-067-locate-redaction-diagnostic.txt:1
+REVIEW: CMD-067-locate-redaction-diagnostic.txt:2
+REVIEW: CMD-067-locate-redaction-diagnostic.txt:3
+REVIEW: CMD-067-locate-redaction-diagnostic.txt:4
+REVIEW: CMD-067-locate-redaction-diagnostic.txt:5
+REVIEW: CMD-077-verify-redaction-and-archive.sh:41

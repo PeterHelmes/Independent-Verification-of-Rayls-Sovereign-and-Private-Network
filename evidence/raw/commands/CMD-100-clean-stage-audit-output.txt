@@ -1,0 +1,22 @@
+CMD-097 output whitespace normalized.
+CACHED CHECK EXIT: 2
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:15: trailing whitespace.
++______            _      
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:16: trailing whitespace.
++| ___ \          | |     
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:17: trailing whitespace.
++| |_/ /__ _ _   _| |___  
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:18: trailing whitespace.
++|    // _` | | | | / __| 
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:19: trailing whitespace.
++| |\ \ (_| | |_| | \__ \ 
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:20: trailing whitespace.
++\_| \_\__,_|\__, |_|___/ 
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:21: trailing whitespace.
++             __/ |       
+evidence/raw/commands/CMD-008-install-rayls-cli.txt:22: trailing whitespace.
++            |___/        
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:4: trailing whitespace.
++______            _      
+evidence/raw/commands/CMD-009-rayls-cli-help.txt:5: trailing whitespace.
++| ___ \          | |     

@@ -1,0 +1,278 @@
+
+=== GENERATED DEVELOPMENT ACCOUNT INITIALIZATION ===
+            - RAYLS_NETWORK=local
+            - PRIMARY_LISTENER_MULTIADDR=/ip4/0.0.0.0/udp/49590/quic-v1
+            - WORKER_LISTENER_MULTIADDR=/ip4/0.0.0.0/udp/49595/quic-v1
+        restart: unless-stopped
+        user: 1101:1101
+    privacy-node-a-init:
+        image: public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+        volumes:
+            - privacy-node-a-data:/home/nonroot/data
+        entrypoint:
+            - bash
+            - -c
+            - |-
+              set -euo pipefail
+              DD="$${RL_DATADIR:-/home/nonroot/data}"
+              if [ -f "$$DD/.dev-bootstrap-complete" ]; then echo "[axyl-init] already initialized; skipping"; exit 0; fi
+              echo "[axyl-init] chain-id=$$RL_CHAIN_ID funded=$$RL_DEV_FUNDED_ACCOUNT datadir=$$DD"
+              rayls keytool generate validator --datadir "$$DD" --address "$$RL_DEV_FUNDED_ACCOUNT"
+              mkdir -p "$$DD/genesis/validators"
+              cp "$$DD/node-info.yaml" "$$DD/genesis/validators/validator.yaml"
+              rayls genesis --datadir "$$DD" --chain-id "$$RL_CHAIN_ID" --base-fee 0 --min-base-fee 0 --dev-funded-account "$$RL_DEV_FUNDED_ACCOUNT" --max-header-delay-ms 1000 --min-header-delay-ms 500 --epoch-duration-in-secs 60
+              touch "$$DD/.dev-bootstrap-complete"
+              chown -R 1101:1101 "$$DD"
+              echo "[axyl-init] ceremony complete"
+        environment:
+            - RL_BLS_PASSPHRASE=[REDACTED]
+            - RL_DATADIR=/home/nonroot/data
+            - RL_CHAIN_ID=12345
+            - RL_DEV_FUNDED_ACCOUNT=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+            - RL_EXTERNAL_PRIMARY_ADDR=/ip4/127.0.0.1/udp/49590/quic-v1
+            - RL_EXTERNAL_WORKER_ADDRS=/ip4/127.0.0.1/udp/49595/quic-v1
+        user: root
+volumes:
+
+=== NODE RAYLS COMMAND HELP ===
+Rayls Network
+
+Usage: rayls [OPTIONS] <COMMAND>
+
+Commands:
+  genesis  Genesis ceremony for starting the network
+  keytool  Key management. Generate or read keys for node management
+  node     Start the node
+  dev      Run a one-command local dev chain
+  help     Print this message or the help of the given subcommand(s)
+
+Options:
+      --bls-passphrase-source <RL_PASSPHRASE_SOURCE>
+          How to get the BLS key passphrase.
+          
+          The default is to use the env variable RL_BLS_PASSPHRASE
+          Note, this variable should be securily managed if used on a validator.
+
+          Possible values:
+          - env:   Get the passphrase from then environment variable RL_BLS_PASSPHRASE
+          - stdin: Read the passphrase from stdin.  Will read the first line of stdin or until EOF
+          - ask:   Ask the user on startup, only works if running in foreground on a TTY
+          
+          [default: env]
+
+      --datadir <DATA_DIR>
+          The path to the data dir for all rayls-network files and subdirectories.
+          
+          Defaults to the OS-specific data directory:
+          
+          - Linux: `$XDG_DATA_HOME/rayls-network/` or `$HOME/.local/share/rayls-network/`
+          - Windows: `{FOLDERID_RoamingAppData}/rayls-network/`
+          - macOS: `$HOME/Library/Application Support/rayls-network/`
+
+  -h, --help
+          Print help (see a summary with '-h')
+
+  -V, --version
+          Print version
+
+Logging:
+      --log.stdout.format <FORMAT>
+          The format to use for logs written to stdout
+
+          Possible values:
+          - json:     Represents JSON formatting for logs. This format outputs log records as JSON objects, making it suitable for structured logging
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications
+          - terminal: Represents terminal-friendly formatting for logs
+          
+          [default: terminal]
+
+      --log.stdout.filter <FILTER>
+          The filter to use for logs written to stdout
+          
+          [default: ""]
+
+      --log.file.format <FORMAT>
+          The format to use for logs written to the log file
+
+          Possible values:
+          - json:     Represents JSON formatting for logs. This format outputs log records as JSON objects, making it suitable for structured logging
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications
+          - terminal: Represents terminal-friendly formatting for logs
+          
+          [default: terminal]
+
+      --log.file.filter <FILTER>
+          The filter to use for logs written to the log file
+          
+          [default: debug]
+
+      --log.file.directory <PATH>
+          The path to put log files in
+          
+          [default: /home/nonroot/.cache/reth/logs]
+
+      --log.file.name <NAME>
+          The prefix name of the log files
+          
+          [default: reth.log]
+
+      --log.file.max-size <SIZE>
+          The maximum size (in MB) of one log file
+          
+          [default: 200]
+
+      --log.file.max-files <COUNT>
+          The maximum amount of log files that will be stored. If set to 0, background file logging is disabled
+          
+          [default: 5]
+
+      --log.journald
+          Write logs to journald
+
+      --log.journald.filter <FILTER>
+          The filter to use for logs written to journald
+          
+          [default: error]
+
+      --color <COLOR>
+          Sets whether or not the formatter emits ANSI terminal escape codes for colors and other text formatting
+
+          Possible values:
+          - always: Colors on
+          - auto:   Auto-detect
+          - never:  Colors off
+          
+          [default: always]
+
+Display:
+  -v, --verbosity...
+          Set the minimum log level.
+          
+          -v      Errors
+          -vv     Warnings
+          -vvv    Info
+          -vvvv   Debug
+          -vvvvv  Traces (warning: very verbose!)
+
+  -q, --quiet
+          Silence all log output
+
+=== KEYTOOL COMMAND HELP ===
+Key management. Generate or read keys for node management
+
+Usage: rayls keytool [OPTIONS]
+       rayls keytool <COMMAND>
+
+Commands:
+  generate           Generate keys and write to file
+  stake-calldata     Generate stake calldata for staking transaction
+  rotate-passphrase  Re-encrypt the BLS keystore under a new passphrase (node identity unchanged)
+  help               Print this message or the help of the given subcommand(s)
+
+Options:
+      --bls-passphrase-source <RL_PASSPHRASE_SOURCE>
+          How to get the BLS key passphrase.
+          
+          The default is to use the env variable RL_BLS_PASSPHRASE
+          Note, this variable should be securily managed if used on a validator.
+
+          Possible values:
+          - env:   Get the passphrase from then environment variable RL_BLS_PASSPHRASE
+          - stdin: Read the passphrase from stdin.  Will read the first line of stdin or until EOF
+          - ask:   Ask the user on startup, only works if running in foreground on a TTY
+          
+          [default: env]
+
+      --datadir <DATA_DIR>
+          The path to the data dir for all rayls-network files and subdirectories.
+          
+          Defaults to the OS-specific data directory:
+          
+          - Linux: `$XDG_DATA_HOME/rayls-network/` or `$HOME/.local/share/rayls-network/`
+          - Windows: `{FOLDERID_RoamingAppData}/rayls-network/`
+          - macOS: `$HOME/Library/Application Support/rayls-network/`
+
+  -h, --help
+          Print help (see a summary with '-h')
+
+Logging:
+      --log.stdout.format <FORMAT>
+          The format to use for logs written to stdout
+
+          Possible values:
+          - json:     Represents JSON formatting for logs. This format outputs log records as JSON objects, making it suitable for structured logging
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications
+          - terminal: Represents terminal-friendly formatting for logs
+          
+          [default: terminal]
+
+      --log.stdout.filter <FILTER>
+          The filter to use for logs written to stdout
+          
+          [default: ""]
+
+      --log.file.format <FORMAT>
+          The format to use for logs written to the log file
+
+          Possible values:
+          - json:     Represents JSON formatting for logs. This format outputs log records as JSON objects, making it suitable for structured logging
+          - log-fmt:  Represents logfmt (key=value) formatting for logs. This format is concise and human-readable, typically used in command-line applications
+          - terminal: Represents terminal-friendly formatting for logs
+          
+          [default: terminal]
+
+      --log.file.filter <FILTER>
+          The filter to use for logs written to the log file
+          
+          [default: debug]
+
+      --log.file.directory <PATH>
+          The path to put log files in
+          
+          [default: /home/nonroot/.cache/reth/logs]
+
+      --log.file.name <NAME>
+          The prefix name of the log files
+          
+          [default: reth.log]
+
+      --log.file.max-size <SIZE>
+          The maximum size (in MB) of one log file
+          
+          [default: 200]
+
+      --log.file.max-files <COUNT>
+          The maximum amount of log files that will be stored. If set to 0, background file logging is disabled
+          
+          [default: 5]
+
+      --log.journald
+          Write logs to journald
+
+      --log.journald.filter <FILTER>
+          The filter to use for logs written to journald
+          
+          [default: error]
+
+      --color <COLOR>
+          Sets whether or not the formatter emits ANSI terminal escape codes for colors and other text formatting
+
+          Possible values:
+          - always: Colors on
+          - auto:   Auto-detect
+          - never:  Colors off
+          
+          [default: always]
+
+Display:
+  -v, --verbosity...
+          Set the minimum log level.
+          
+          -v      Errors
+          -vv     Warnings
+          -vvv    Info
+          -vvvv   Debug
+          -vvvvv  Traces (warning: very verbose!)
+
+  -q, --quiet
+          Silence all log output

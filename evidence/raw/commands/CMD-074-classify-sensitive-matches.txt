@@ -1,0 +1,17 @@
+
+CMD-025-start-dev-node.sh
+  line 12: literal token in executable line — review required
+
+CMD-027-retry-dev-node.sh
+  line 11: literal token in executable line — review required
+
+CMD-033-enable-dev-http-rpc.sh
+  line 13: literal token in executable line — review required
+
+CMD-034-correct-rpc-port-mapping.sh
+  line 13: literal token in executable line — review required
+
+CMD-062-redact-passphrase-outputs.sh
+  line 16: variable/reference only
+  line 28: variable/reference only
+  line 41: variable/reference only

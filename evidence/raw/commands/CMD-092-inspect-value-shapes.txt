@@ -1,0 +1,5 @@
+CMD-016-dev-account-keytool-inspection.txt:28: LITERAL VALUE — REVIEW; value_length=10
+CMD-048-compose-safety-check.txt:6: LITERAL VALUE — REVIEW; value_length=10
+CMD-048-compose-safety-check.txt:14: LITERAL VALUE — REVIEW; value_length=10
+CMD-056-compose-secret-review.txt:2: LITERAL VALUE — REVIEW; value_length=10
+CMD-056-compose-secret-review.txt:7: LITERAL VALUE — REVIEW; value_length=10

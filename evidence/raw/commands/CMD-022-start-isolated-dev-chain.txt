@@ -1,0 +1,15 @@
+
+=== START RAYLS DEV INSTANCE 1 ===
+Process: exited; inspect runtime log
+
+=== INITIAL LOG ===
+Error: unknown flag: --instance
+Usage:
+  rayls dev [component...] [flags]
+
+Flags:
+  -h, --help          help for dev
+      --off           Switch the given components back to their pinned from-source builds
+      --repo string   Git URL to clone from (e.g. your fork); single component only
+      --src string    Path to an existing checkout to use; single component only
+      --status        Show which components are in dev mode

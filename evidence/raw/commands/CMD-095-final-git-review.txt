@@ -1,0 +1,377 @@
+=== GIT STATUS ===
+ M evidence/command-log.md
+ M evidence/json-rpc-register.md
+ M evidence/session-log.md
+ M experiments/01-evm-execution.md
+?? .gitignore
+?? evidence/raw/commands/CMD-008-install-rayls-cli.sh
+?? evidence/raw/commands/CMD-008-install-rayls-cli.txt
+?? evidence/raw/commands/CMD-009-rayls-cli-help.sh
+?? evidence/raw/commands/CMD-009-rayls-cli-help.txt
+?? evidence/raw/commands/CMD-010-init-sovereign-node.sh
+?? evidence/raw/commands/CMD-010-init-sovereign-node.txt
+?? evidence/raw/commands/CMD-011-node-health-and-rpc.sh
+?? evidence/raw/commands/CMD-011-node-health-and-rpc.txt
+?? evidence/raw/commands/CMD-012-transaction-readiness.sh
+?? evidence/raw/commands/CMD-012-transaction-readiness.txt
+?? evidence/raw/commands/CMD-013-candidate-account-inspection.sh
+?? evidence/raw/commands/CMD-013-candidate-account-inspection.txt
+?? evidence/raw/commands/CMD-014-local-node-configuration.sh
+?? evidence/raw/commands/CMD-014-local-node-configuration.txt
+?? evidence/raw/commands/CMD-015-compose-signing-configuration.sh
+?? evidence/raw/commands/CMD-015-compose-signing-configuration.txt
+?? evidence/raw/commands/CMD-016-dev-account-keytool-inspection.sh
+?? evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt
+?? evidence/raw/commands/CMD-017-dev-and-key-generation-help.sh
+?? evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt
+?? evidence/raw/commands/CMD-018-focused-signer-check.sh
+?? evidence/raw/commands/CMD-018-focused-signer-check.txt
+?? evidence/raw/commands/CMD-019-dev-runtime-options.sh
+?? evidence/raw/commands/CMD-019-dev-runtime-options.txt
+?? evidence/raw/commands/CMD-020-dev-instance-syntax.sh
+?? evidence/raw/commands/CMD-020-dev-instance-syntax.txt
+?? evidence/raw/commands/CMD-021-verify-instance-option.sh
+?? evidence/raw/commands/CMD-021-verify-instance-option.txt
+?? evidence/raw/commands/CMD-022-dev-chain-runtime.log
+?? evidence/raw/commands/CMD-022-start-isolated-dev-chain.sh
+?? evidence/raw/commands/CMD-022-start-isolated-dev-chain.txt
+?? evidence/raw/commands/CMD-023-container-dev-flags.sh
+?? evidence/raw/commands/CMD-023-container-dev-flags.txt
+?? evidence/raw/commands/CMD-024-docker-network.sh
+?? evidence/raw/commands/CMD-024-docker-network.txt
+?? evidence/raw/commands/CMD-025-start-dev-node.sh
+?? evidence/raw/commands/CMD-025-start-dev-node.txt
+?? evidence/raw/commands/CMD-026-fix-dev-volume-permissions.sh
+?? evidence/raw/commands/CMD-026-fix-dev-volume-permissions.txt
+?? evidence/raw/commands/CMD-027-retry-dev-node.sh
+?? evidence/raw/commands/CMD-027-retry-dev-node.txt
+?? evidence/raw/commands/CMD-028-compare-rpc-endpoints.sh
+?? evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt
+?? evidence/raw/commands/CMD-029-dev-rpc-diagnosis.sh
+?? evidence/raw/commands/CMD-029-dev-rpc-diagnosis.txt
+?? evidence/raw/commands/CMD-030-dev-process-and-listeners.sh
+?? evidence/raw/commands/CMD-030-dev-process-and-listeners.txt
+?? evidence/raw/commands/CMD-031-dev-rpc-flags.sh
+?? evidence/raw/commands/CMD-031-dev-rpc-flags.txt
+?? evidence/raw/commands/CMD-032-http-bind-options.sh
+?? evidence/raw/commands/CMD-032-http-bind-options.txt
+?? evidence/raw/commands/CMD-033-enable-dev-http-rpc.sh
+?? evidence/raw/commands/CMD-033-enable-dev-http-rpc.txt
+?? evidence/raw/commands/CMD-034-correct-rpc-port-mapping.sh
+?? evidence/raw/commands/CMD-034-correct-rpc-port-mapping.txt
+?? evidence/raw/commands/CMD-035-verify-both-rpc.sh
+?? evidence/raw/commands/CMD-035-verify-both-rpc.txt
+?? evidence/raw/commands/CMD-036-dev-account-balance.sh
+?? evidence/raw/commands/CMD-036-dev-account-balance.txt
+?? evidence/raw/commands/CMD-037-dev-account-log-check.sh
+?? evidence/raw/commands/CMD-037-dev-account-log-check.txt
+?? evidence/raw/commands/CMD-038-dev-signer-options.sh
+?? evidence/raw/commands/CMD-038-dev-signer-options.txt
+?? evidence/raw/commands/CMD-039-verify-dev-accounts.sh
+?? evidence/raw/commands/CMD-039-verify-dev-accounts.txt
+?? evidence/raw/commands/CMD-040-install-foundry.sh
+?? evidence/raw/commands/CMD-040-install-foundry.txt
+?? evidence/raw/commands/CMD-041-install-foundry-toolchain.sh
+?? evidence/raw/commands/CMD-041-install-foundry-toolchain.txt
+?? evidence/raw/commands/CMD-042-derive-dev-account.sh
+?? evidence/raw/commands/CMD-042-derive-dev-account.txt
+?? evidence/raw/commands/CMD-043-live-signer-verification.sh
+?? evidence/raw/commands/CMD-043-live-signer-verification.txt
+?? evidence/raw/commands/CMD-044-submit-native-transfer.sh
+?? evidence/raw/commands/CMD-044-submit-native-transfer.txt
+?? evidence/raw/commands/CMD-045-verify-native-transfer.sh
+?? evidence/raw/commands/CMD-045-verify-native-transfer.txt
+?? evidence/raw/commands/CMD-046-direct-transaction-query.sh
+?? evidence/raw/commands/CMD-046-direct-transaction-query.txt
+?? evidence/raw/commands/CMD-047-resume-persistence-check.sh
+?? evidence/raw/commands/CMD-047-resume-persistence-check.txt
+?? evidence/raw/commands/CMD-048-compose-safety-check.sh
+?? evidence/raw/commands/CMD-048-compose-safety-check.txt
+?? evidence/raw/commands/CMD-049-documentation-review.sh
+?? evidence/raw/commands/CMD-049-documentation-review.txt
+?? evidence/raw/commands/CMD-050-read-current-records.sh
+?? evidence/raw/commands/CMD-050-read-current-records.txt
+?? evidence/raw/commands/CMD-051-evidence-integrity-check.sh
+?? evidence/raw/commands/CMD-051-evidence-integrity-check.txt
+?? evidence/raw/commands/CMD-052-corrected-evidence-audit.sh
+?? evidence/raw/commands/CMD-052-corrected-evidence-audit.txt
+?? evidence/raw/commands/CMD-053-update-experiment-01-records.sh
+?? evidence/raw/commands/CMD-053-update-experiment-01-records.txt
+?? evidence/raw/commands/CMD-054-review-documentation-update.sh
+?? evidence/raw/commands/CMD-054-review-documentation-update.txt
+?? evidence/raw/commands/CMD-055-compose-and-ignore-review.sh
+?? evidence/raw/commands/CMD-055-compose-and-ignore-review.txt
+?? evidence/raw/commands/CMD-056-compose-secret-review.sh
+?? evidence/raw/commands/CMD-056-compose-secret-review.txt
+?? evidence/raw/commands/CMD-057-add-gitignore.sh
+?? evidence/raw/commands/CMD-057-add-gitignore.txt
+?? evidence/raw/commands/CMD-058-verify-ignore-integrity.sh
+?? evidence/raw/commands/CMD-058-verify-ignore-integrity.txt
+?? evidence/raw/commands/CMD-059-preserve-evidence-logs.sh
+?? evidence/raw/commands/CMD-059-preserve-evidence-logs.txt
+?? evidence/raw/commands/CMD-060-final-prestage-audit.sh
+?? evidence/raw/commands/CMD-060-final-prestage-audit.txt
+?? evidence/raw/commands/CMD-061-sensitive-output-review.sh
+?? evidence/raw/commands/CMD-061-sensitive-output-review.txt
+?? evidence/raw/commands/CMD-062-redact-passphrase-outputs.sh
+?? evidence/raw/commands/CMD-062-redact-passphrase-outputs.txt
+?? evidence/raw/commands/CMD-063-correct-passphrase-redaction.sh
+?? evidence/raw/commands/CMD-063-correct-passphrase-redaction.txt
+?? evidence/raw/commands/CMD-064-redact-compose-output.sh
+?? evidence/raw/commands/CMD-064-redact-compose-output.txt
+?? evidence/raw/commands/CMD-065-tighten-ignore-rules.sh
+?? evidence/raw/commands/CMD-065-tighten-ignore-rules.txt
+?? evidence/raw/commands/CMD-066-final-archive-audit.sh
+?? evidence/raw/commands/CMD-066-final-archive-audit.txt
+?? evidence/raw/commands/CMD-067-locate-redaction-diagnostic.sh
+?? evidence/raw/commands/CMD-067-locate-redaction-diagnostic.txt
+?? evidence/raw/commands/CMD-068-redact-diagnostic-output.sh
+?? evidence/raw/commands/CMD-068-redact-diagnostic-output.txt
+?? evidence/raw/commands/CMD-069-final-prestage-check.sh
+?? evidence/raw/commands/CMD-069-final-prestage-check.txt
+?? evidence/raw/commands/CMD-070-review-staging-scope.sh
+?? evidence/raw/commands/CMD-070-review-staging-scope.txt
+?? evidence/raw/commands/CMD-071-update-evidence-registers.sh
+?? evidence/raw/commands/CMD-071-update-evidence-registers.txt
+?? evidence/raw/commands/CMD-072-review-final-git-scope.sh
+?? evidence/raw/commands/CMD-072-review-final-git-scope.txt
+?? evidence/raw/commands/CMD-073-audit-staging-candidates.sh
+?? evidence/raw/commands/CMD-073-audit-staging-candidates.txt
+?? evidence/raw/commands/CMD-074-classify-sensitive-matches.sh
+?? evidence/raw/commands/CMD-074-classify-sensitive-matches.txt
+?? evidence/raw/commands/CMD-075-inspect-assignment-context.sh
+?? evidence/raw/commands/CMD-075-inspect-assignment-context.txt
+?? evidence/raw/commands/CMD-076-redact-command-script-values.sh
+?? evidence/raw/commands/CMD-076-redact-command-script-values.txt
+?? evidence/raw/commands/CMD-077-verify-redaction-and-archive.sh
+?? evidence/raw/commands/CMD-077-verify-redaction-and-archive.txt
+?? evidence/raw/commands/CMD-078-final-register-and-status-check.sh
+?? evidence/raw/commands/CMD-078-final-register-and-status-check.txt
+?? evidence/raw/commands/CMD-079-record-final-audit-history.sh
+?? evidence/raw/commands/CMD-079-record-final-audit-history.txt
+?? evidence/raw/commands/CMD-080-final-candidate-audit.sh
+?? evidence/raw/commands/CMD-080-final-candidate-audit.txt
+?? evidence/raw/commands/CMD-081-sanitize-inspection-script.sh
+?? evidence/raw/commands/CMD-081-sanitize-inspection-script.txt
+?? evidence/raw/commands/CMD-082-verify-final-sensitive-scan.sh
+?? evidence/raw/commands/CMD-082-verify-final-sensitive-scan.txt
+?? evidence/raw/commands/CMD-083-record-final-sensitive-audit.sh
+?? evidence/raw/commands/CMD-083-record-final-sensitive-audit.txt
+?? evidence/raw/commands/CMD-084-review-final-records.sh
+?? evidence/raw/commands/CMD-084-review-final-records.txt
+?? evidence/raw/commands/CMD-085-final-archive-audit.sh
+?? evidence/raw/commands/CMD-085-final-archive-audit.txt
+?? evidence/raw/commands/CMD-086-classify-final-matches.sh
+?? evidence/raw/commands/CMD-086-classify-final-matches.txt
+?? evidence/raw/commands/CMD-087-verify-assignment-values.sh
+?? evidence/raw/commands/CMD-087-verify-assignment-values.txt
+?? evidence/raw/commands/CMD-088-corrected-value-check.sh
+?? evidence/raw/commands/CMD-088-corrected-value-check.txt
+?? evidence/raw/commands/CMD-089-safe-match-classification.sh
+?? evidence/raw/commands/CMD-089-safe-match-classification.txt
+?? evidence/raw/commands/CMD-090-classify-value-categories.sh
+?? evidence/raw/commands/CMD-090-classify-value-categories.txt
+?? evidence/raw/commands/CMD-091-check-original-config-outputs.sh
+?? evidence/raw/commands/CMD-091-check-original-config-outputs.txt
+?? evidence/raw/commands/CMD-092-inspect-value-shapes.sh
+?? evidence/raw/commands/CMD-092-inspect-value-shapes.txt
+?? evidence/raw/commands/CMD-093-redact-original-config-outputs.sh
+?? evidence/raw/commands/CMD-093-redact-original-config-outputs.txt
+?? evidence/raw/commands/CMD-094-verify-original-config-redactions.sh
+?? evidence/raw/commands/CMD-094-verify-original-config-redactions.txt
+?? evidence/raw/commands/CMD-095-final-git-review.sh
+?? evidence/raw/commands/CMD-095-final-git-review.txt
+
+=== TRACKED DIFF SUMMARY ===
+ evidence/command-log.md         | 94 +++++++++++++++++++++++++++++++++++++++++
+ evidence/json-rpc-register.md   | 18 ++++++++
+ evidence/session-log.md         | 35 +++++++++++++++
+ experiments/01-evm-execution.md | 72 +++++++++++++++++++++++++++----
+ 4 files changed, 211 insertions(+), 8 deletions(-)
+
+=== UNTRACKED NON-IGNORED FILES ===
+.gitignore
+evidence/raw/commands/CMD-008-install-rayls-cli.sh
+evidence/raw/commands/CMD-008-install-rayls-cli.txt
+evidence/raw/commands/CMD-009-rayls-cli-help.sh
+evidence/raw/commands/CMD-009-rayls-cli-help.txt
+evidence/raw/commands/CMD-010-init-sovereign-node.sh
+evidence/raw/commands/CMD-010-init-sovereign-node.txt
+evidence/raw/commands/CMD-011-node-health-and-rpc.sh
+evidence/raw/commands/CMD-011-node-health-and-rpc.txt
+evidence/raw/commands/CMD-012-transaction-readiness.sh
+evidence/raw/commands/CMD-012-transaction-readiness.txt
+evidence/raw/commands/CMD-013-candidate-account-inspection.sh
+evidence/raw/commands/CMD-013-candidate-account-inspection.txt
+evidence/raw/commands/CMD-014-local-node-configuration.sh
+evidence/raw/commands/CMD-014-local-node-configuration.txt
+evidence/raw/commands/CMD-015-compose-signing-configuration.sh
+evidence/raw/commands/CMD-015-compose-signing-configuration.txt
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.sh
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.sh
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt
+evidence/raw/commands/CMD-018-focused-signer-check.sh
+evidence/raw/commands/CMD-018-focused-signer-check.txt
+evidence/raw/commands/CMD-019-dev-runtime-options.sh
+evidence/raw/commands/CMD-019-dev-runtime-options.txt
+evidence/raw/commands/CMD-020-dev-instance-syntax.sh
+evidence/raw/commands/CMD-020-dev-instance-syntax.txt
+evidence/raw/commands/CMD-021-verify-instance-option.sh
+evidence/raw/commands/CMD-021-verify-instance-option.txt
+evidence/raw/commands/CMD-022-dev-chain-runtime.log
+evidence/raw/commands/CMD-022-start-isolated-dev-chain.sh
+evidence/raw/commands/CMD-022-start-isolated-dev-chain.txt
+evidence/raw/commands/CMD-023-container-dev-flags.sh
+evidence/raw/commands/CMD-023-container-dev-flags.txt
+evidence/raw/commands/CMD-024-docker-network.sh
+evidence/raw/commands/CMD-024-docker-network.txt
+evidence/raw/commands/CMD-025-start-dev-node.sh
+evidence/raw/commands/CMD-025-start-dev-node.txt
+evidence/raw/commands/CMD-026-fix-dev-volume-permissions.sh
+evidence/raw/commands/CMD-026-fix-dev-volume-permissions.txt
+evidence/raw/commands/CMD-027-retry-dev-node.sh
+evidence/raw/commands/CMD-027-retry-dev-node.txt
+evidence/raw/commands/CMD-028-compare-rpc-endpoints.sh
+evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt
+evidence/raw/commands/CMD-029-dev-rpc-diagnosis.sh
+evidence/raw/commands/CMD-029-dev-rpc-diagnosis.txt
+evidence/raw/commands/CMD-030-dev-process-and-listeners.sh
+evidence/raw/commands/CMD-030-dev-process-and-listeners.txt
+evidence/raw/commands/CMD-031-dev-rpc-flags.sh
+evidence/raw/commands/CMD-031-dev-rpc-flags.txt
+evidence/raw/commands/CMD-032-http-bind-options.sh
+evidence/raw/commands/CMD-032-http-bind-options.txt
+evidence/raw/commands/CMD-033-enable-dev-http-rpc.sh
+evidence/raw/commands/CMD-033-enable-dev-http-rpc.txt
+evidence/raw/commands/CMD-034-correct-rpc-port-mapping.sh
+evidence/raw/commands/CMD-034-correct-rpc-port-mapping.txt
+evidence/raw/commands/CMD-035-verify-both-rpc.sh
+evidence/raw/commands/CMD-035-verify-both-rpc.txt
+evidence/raw/commands/CMD-036-dev-account-balance.sh
+evidence/raw/commands/CMD-036-dev-account-balance.txt
+evidence/raw/commands/CMD-037-dev-account-log-check.sh
+evidence/raw/commands/CMD-037-dev-account-log-check.txt
+evidence/raw/commands/CMD-038-dev-signer-options.sh
+evidence/raw/commands/CMD-038-dev-signer-options.txt
+evidence/raw/commands/CMD-039-verify-dev-accounts.sh
+evidence/raw/commands/CMD-039-verify-dev-accounts.txt
+evidence/raw/commands/CMD-040-install-foundry.sh
+evidence/raw/commands/CMD-040-install-foundry.txt
+evidence/raw/commands/CMD-041-install-foundry-toolchain.sh
+evidence/raw/commands/CMD-041-install-foundry-toolchain.txt
+evidence/raw/commands/CMD-042-derive-dev-account.sh
+evidence/raw/commands/CMD-042-derive-dev-account.txt
+evidence/raw/commands/CMD-043-live-signer-verification.sh
+evidence/raw/commands/CMD-043-live-signer-verification.txt
+evidence/raw/commands/CMD-044-submit-native-transfer.sh
+evidence/raw/commands/CMD-044-submit-native-transfer.txt
+evidence/raw/commands/CMD-045-verify-native-transfer.sh
+evidence/raw/commands/CMD-045-verify-native-transfer.txt
+evidence/raw/commands/CMD-046-direct-transaction-query.sh
+evidence/raw/commands/CMD-046-direct-transaction-query.txt
+evidence/raw/commands/CMD-047-resume-persistence-check.sh
+evidence/raw/commands/CMD-047-resume-persistence-check.txt
+evidence/raw/commands/CMD-048-compose-safety-check.sh
+evidence/raw/commands/CMD-048-compose-safety-check.txt
+evidence/raw/commands/CMD-049-documentation-review.sh
+evidence/raw/commands/CMD-049-documentation-review.txt
+evidence/raw/commands/CMD-050-read-current-records.sh
+evidence/raw/commands/CMD-050-read-current-records.txt
+evidence/raw/commands/CMD-051-evidence-integrity-check.sh
+evidence/raw/commands/CMD-051-evidence-integrity-check.txt
+evidence/raw/commands/CMD-052-corrected-evidence-audit.sh
+evidence/raw/commands/CMD-052-corrected-evidence-audit.txt
+evidence/raw/commands/CMD-053-update-experiment-01-records.sh
+evidence/raw/commands/CMD-053-update-experiment-01-records.txt
+evidence/raw/commands/CMD-054-review-documentation-update.sh
+evidence/raw/commands/CMD-054-review-documentation-update.txt
+evidence/raw/commands/CMD-055-compose-and-ignore-review.sh
+evidence/raw/commands/CMD-055-compose-and-ignore-review.txt
+evidence/raw/commands/CMD-056-compose-secret-review.sh
+evidence/raw/commands/CMD-056-compose-secret-review.txt
+evidence/raw/commands/CMD-057-add-gitignore.sh
+evidence/raw/commands/CMD-057-add-gitignore.txt
+evidence/raw/commands/CMD-058-verify-ignore-integrity.sh
+evidence/raw/commands/CMD-058-verify-ignore-integrity.txt
+evidence/raw/commands/CMD-059-preserve-evidence-logs.sh
+evidence/raw/commands/CMD-059-preserve-evidence-logs.txt
+evidence/raw/commands/CMD-060-final-prestage-audit.sh
+evidence/raw/commands/CMD-060-final-prestage-audit.txt
+evidence/raw/commands/CMD-061-sensitive-output-review.sh
+evidence/raw/commands/CMD-061-sensitive-output-review.txt
+evidence/raw/commands/CMD-062-redact-passphrase-outputs.sh
+evidence/raw/commands/CMD-062-redact-passphrase-outputs.txt
+evidence/raw/commands/CMD-063-correct-passphrase-redaction.sh
+evidence/raw/commands/CMD-063-correct-passphrase-redaction.txt
+evidence/raw/commands/CMD-064-redact-compose-output.sh
+evidence/raw/commands/CMD-064-redact-compose-output.txt
+evidence/raw/commands/CMD-065-tighten-ignore-rules.sh
+evidence/raw/commands/CMD-065-tighten-ignore-rules.txt
+evidence/raw/commands/CMD-066-final-archive-audit.sh
+evidence/raw/commands/CMD-066-final-archive-audit.txt
+evidence/raw/commands/CMD-067-locate-redaction-diagnostic.sh
+evidence/raw/commands/CMD-067-locate-redaction-diagnostic.txt
+evidence/raw/commands/CMD-068-redact-diagnostic-output.sh
+evidence/raw/commands/CMD-068-redact-diagnostic-output.txt
+evidence/raw/commands/CMD-069-final-prestage-check.sh
+evidence/raw/commands/CMD-069-final-prestage-check.txt
+evidence/raw/commands/CMD-070-review-staging-scope.sh
+evidence/raw/commands/CMD-070-review-staging-scope.txt
+evidence/raw/commands/CMD-071-update-evidence-registers.sh
+evidence/raw/commands/CMD-071-update-evidence-registers.txt
+evidence/raw/commands/CMD-072-review-final-git-scope.sh
+evidence/raw/commands/CMD-072-review-final-git-scope.txt
+evidence/raw/commands/CMD-073-audit-staging-candidates.sh
+evidence/raw/commands/CMD-073-audit-staging-candidates.txt
+evidence/raw/commands/CMD-074-classify-sensitive-matches.sh
+evidence/raw/commands/CMD-074-classify-sensitive-matches.txt
+evidence/raw/commands/CMD-075-inspect-assignment-context.sh
+evidence/raw/commands/CMD-075-inspect-assignment-context.txt
+evidence/raw/commands/CMD-076-redact-command-script-values.sh
+evidence/raw/commands/CMD-076-redact-command-script-values.txt
+evidence/raw/commands/CMD-077-verify-redaction-and-archive.sh
+evidence/raw/commands/CMD-077-verify-redaction-and-archive.txt
+evidence/raw/commands/CMD-078-final-register-and-status-check.sh
+evidence/raw/commands/CMD-078-final-register-and-status-check.txt
+evidence/raw/commands/CMD-079-record-final-audit-history.sh
+evidence/raw/commands/CMD-079-record-final-audit-history.txt
+evidence/raw/commands/CMD-080-final-candidate-audit.sh
+evidence/raw/commands/CMD-080-final-candidate-audit.txt
+evidence/raw/commands/CMD-081-sanitize-inspection-script.sh
+evidence/raw/commands/CMD-081-sanitize-inspection-script.txt
+evidence/raw/commands/CMD-082-verify-final-sensitive-scan.sh
+evidence/raw/commands/CMD-082-verify-final-sensitive-scan.txt
+evidence/raw/commands/CMD-083-record-final-sensitive-audit.sh
+evidence/raw/commands/CMD-083-record-final-sensitive-audit.txt
+evidence/raw/commands/CMD-084-review-final-records.sh
+evidence/raw/commands/CMD-084-review-final-records.txt
+evidence/raw/commands/CMD-085-final-archive-audit.sh
+evidence/raw/commands/CMD-085-final-archive-audit.txt
+evidence/raw/commands/CMD-086-classify-final-matches.sh
+evidence/raw/commands/CMD-086-classify-final-matches.txt
+evidence/raw/commands/CMD-087-verify-assignment-values.sh
+evidence/raw/commands/CMD-087-verify-assignment-values.txt
+evidence/raw/commands/CMD-088-corrected-value-check.sh
+evidence/raw/commands/CMD-088-corrected-value-check.txt
+evidence/raw/commands/CMD-089-safe-match-classification.sh
+evidence/raw/commands/CMD-089-safe-match-classification.txt
+evidence/raw/commands/CMD-090-classify-value-categories.sh
+evidence/raw/commands/CMD-090-classify-value-categories.txt
+evidence/raw/commands/CMD-091-check-original-config-outputs.sh
+evidence/raw/commands/CMD-091-check-original-config-outputs.txt
+evidence/raw/commands/CMD-092-inspect-value-shapes.sh
+evidence/raw/commands/CMD-092-inspect-value-shapes.txt
+evidence/raw/commands/CMD-093-redact-original-config-outputs.sh
+evidence/raw/commands/CMD-093-redact-original-config-outputs.txt
+evidence/raw/commands/CMD-094-verify-original-config-redactions.sh
+evidence/raw/commands/CMD-094-verify-original-config-redactions.txt
+evidence/raw/commands/CMD-095-final-git-review.sh
+evidence/raw/commands/CMD-095-final-git-review.txt
+
+=== WHITESPACE CHECK ===
+git diff --check exit: 0
+
+=== REQUIRED LOCAL EXCLUSIONS ===
+docker-compose.yaml
+.local-evidence/CMD-062-originals

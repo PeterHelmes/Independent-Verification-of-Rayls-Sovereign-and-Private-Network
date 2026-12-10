@@ -1,0 +1,35 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime data
+data/
+datadir/
+node-data/
+*.log
+
+# JavaScript dependencies
+node_modules/
+
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Local tooling
+.DS_Store
+
+# Preserve archived investigation logs
+!evidence/raw/commands/*.log
+
+# Local-only unredacted evidence backups
+.local-evidence/
+.secrets/
+secrets/
+credentials.json
+credentials.yaml
+credentials.yml
+docker-compose.yaml

@@ -1,0 +1,50 @@
+=== SAVED GITIGNORE ===
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*secret*
+*credentials*
+
+# Local runtime data
+data/
+datadir/
+node-data/
+*.log
+
+# JavaScript dependencies
+node_modules/
+
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Local tooling
+.DS_Store
+
+=== CMD-057 SCRIPT END ===
+# Local tooling
+.DS_Store
+RULES
+
+printf '%s\n' "Created .gitignore."
+git check-ignore -v .env .env.local node_modules/ out/ cache/
+printf '\n%s\n' "Evidence archive remains unignored:"
+git check-ignore evidence/raw/commands/CMD-056-compose-secret-review.txt || true
+
+=== CMD-057 OUTPUT ===
+Created .gitignore.
+.gitignore:2:.env	.env
+.gitignore:3:.env.*	.env.local
+.gitignore:17:node_modules/	node_modules/
+.gitignore:20:out/	out/
+.gitignore:21:cache/	cache/
+
+Evidence archive remains unignored:
+evidence/raw/commands/CMD-056-compose-secret-review.txt
+
+=== CMD-058 SCRIPT SYNTAX ===
+CMD-057 syntax OK

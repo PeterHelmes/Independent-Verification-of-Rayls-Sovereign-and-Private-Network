@@ -1,0 +1,9 @@
+=== CMD-075 SYNTAX ===
+PASS
+
+=== COMMAND ARCHIVE ASSIGNMENT SCAN ===
+Matches: 0
+
+=== ALL COMMAND SCRIPT SYNTAX ===
+Scripts checked: 75
+Syntax errors: 0

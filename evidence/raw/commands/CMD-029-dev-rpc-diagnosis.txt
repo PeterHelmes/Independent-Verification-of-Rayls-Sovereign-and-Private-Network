@@ -1,0 +1,18 @@
+=== DOCKER PORTS ===
+8546/tcp -> 127.0.0.1:8546
+
+=== LISTENING SOCKETS ===
+
+=== RPC-RELATED LOGS ===
+[2m2026-12-09T16:41:27.165560Z[0m [33m WARN[0m max delay interval expired for round 1347 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:27.293337Z[0m [33m WARN[0m max delay interval expired for round 1349 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:27.421108Z[0m [33m WARN[0m max delay interval expired for round 1351 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:27.551408Z[0m [33m WARN[0m max delay interval expired for round 1353 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:27.680048Z[0m [33m WARN[0m max delay interval expired for round 1355 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:27.810397Z[0m [33m WARN[0m max delay interval expired for round 1357 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:27.941323Z[0m [33m WARN[0m max delay interval expired for round 1359 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:28.068974Z[0m [33m WARN[0m max delay interval expired for round 1361 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:28.197403Z[0m [33m WARN[0m max delay interval expired for round 1363 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:28.325227Z[0m [33m WARN[0m max delay interval expired for round 1365 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:28.454469Z[0m [33m WARN[0m max delay interval expired for round 1367 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:41:28.582454Z[0m [33m WARN[0m max delay interval expired for round 1369 [3minterval[0m[2m=[0m250ms

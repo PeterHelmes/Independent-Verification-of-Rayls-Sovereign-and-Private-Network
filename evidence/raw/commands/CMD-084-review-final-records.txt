@@ -1,0 +1,85 @@
+=== GITIGNORE ===
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local runtime data
+data/
+datadir/
+node-data/
+*.log
+
+# JavaScript dependencies
+node_modules/
+
+# Foundry build output
+out/
+cache/
+broadcast/
+
+# Local tooling
+.DS_Store
+
+# Preserve archived investigation logs
+!evidence/raw/commands/*.log
+
+# Local-only unredacted evidence backups
+.local-evidence/
+.secrets/
+secrets/
+credentials.json
+credentials.yaml
+credentials.yml
+docker-compose.yaml
+
+=== CMD-083 OUTPUT ===
+Updated evidence registers through CMD-082.
+
+=== COMMAND LOG END ===
+- CMD-071 updated the command and session registers through CMD-070.
+- CMD-072 reviewed the working-tree scope: four modified tracked files, 131 command archive files at that point, and confirmed that the generated Compose file and local backup directory were ignored.
+- CMD-073 audited staging candidates and identified four command scripts containing a literal local BLS passphrase assignment. It also identified historical archive pairing exceptions and an additional CMD-022 runtime log.
+- CMD-074 classified the four script matches as executable environment-variable assignments; matches in CMD-062 were references used by redaction logic.
+- CMD-075 inspected the affected command contexts without exposing the passphrase.
+- CMD-076 replaced the four literal values with a redaction placeholder in the archived scripts.
+- CMD-077 found no matching literal assignment in the scanned command scripts and text outputs, verified the four redacted scripts, confirmed complete CMD-008 through CMD-076 script/output pairs, and reported zero Bash syntax errors across 70 scripts.
+- CMD-078 reviewed the command and session register endings, Experiment 01 limitations, Git status and whitespace integrity.
+
+These checks are scoped to the files and patterns described in the individual audit commands. They do not constitute a comprehensive secrets audit of the entire repository.
+
+
+### Final sensitive-pattern audit
+- CMD-080 reviewed the working-tree candidates and ignored local files. Its scan identified two literal-token references in CMD-075's inspection script.
+- CMD-081 rewrote CMD-075 to construct the search token from separate string fragments.
+- CMD-082 verified CMD-075 syntax, found zero matching literal assignments in the scanned command archive scripts and text outputs, and reported zero syntax errors across 75 archived shell scripts.
+
+The CMD-080 through CMD-082 checks are limited to their documented command archive scope and matching pattern. They do not constitute a comprehensive repository-wide secrets audit.
+
+=== SESSION LOG END ===
+### Evidence preservation and closeout
+Commands CMD-053 through CMD-070 updated and reviewed the Experiment 01 records, checked evidence-pair integrity, added version-control exclusions, and redacted local BLS passphrase assignments from archived outputs. Original unredacted copies are retained locally under `.local-evidence/`, which is excluded from Git. The generated `docker-compose.yaml` is also excluded because it contains local development configuration.
+
+CMD-069 reported 61 complete script/output pairs for CMD-008 through CMD-068, zero incomplete pairs, zero Bash syntax errors, and no literal BLS passphrase in archived text outputs. CMD-070 reviewed the documentation before staging. These checks do not constitute a full secrets audit of every file; staged content must still be reviewed before commit.
+
+
+### Final pre-staging review
+CMD-071 through CMD-078 completed the evidence-register update, Git scope review, sensitive-assignment identification and redaction, and archive integrity checks. Four archived Docker command scripts were sanitized by replacing the local BLS passphrase assignment value with a placeholder. CMD-077 reported no matching literal assignment in the scanned command scripts and text outputs, complete script/output pairs for CMD-008 through CMD-076, and zero Bash syntax errors across 70 scripts. CMD-078 confirmed the register endings and Experiment 01 limitations were intact and `git diff --check` passed.
+
+The audit is limited to its documented file scope and patterns. The repository has not yet been staged or committed; staged content still requires a final review.
+
+
+### Final sensitive-pattern audit
+CMD-080 through CMD-082 completed the final command-archive review. CMD-075 was rewritten to avoid embedding the complete sensitive assignment token. CMD-082 reported zero matches for the scanned assignment pattern and zero Bash syntax errors across 75 archived scripts. This remains a scoped check, not a comprehensive repository-wide secrets audit. Staging and commit review remain outstanding.
+
+=== WHITESPACE CHECK ===
+git diff --check exit: 0
+
+=== TRACKED CHANGE SUMMARY ===
+ evidence/command-log.md         | 94 +++++++++++++++++++++++++++++++++++++++++
+ evidence/json-rpc-register.md   | 18 ++++++++
+ evidence/session-log.md         | 35 +++++++++++++++
+ experiments/01-evm-execution.md | 72 +++++++++++++++++++++++++++----
+ 4 files changed, 211 insertions(+), 8 deletions(-)

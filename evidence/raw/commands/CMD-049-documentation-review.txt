@@ -1,0 +1,55 @@
+
+=== evidence/command-log.md ===
+74 evidence/command-log.md
+1:# Command and Output Register
+17:## Initial Baseline Commands
+19:### CMD-001 — Environment inspection
+26:### CMD-002 — Repository and Docker inspection
+33:### CMD-003 — Git identity verification
+40:## Subsequent Commands
+43:### CMD-004 — Documentation structure creation
+51:### CMD-005 — JSON-RPC evidence structure
+59:### CMD-006 — Documentation and JSON-RPC verification
+66:### Baseline output provenance note
+69:### CMD-007 — Documentation evidence archive
+
+=== evidence/session-log.md ===
+37 evidence/session-log.md
+1:# Research Session Log
+5:## 2026-12-09 — Session 001: Initial Codespace Baseline
+7:### Repository decision
+13:### Environment
+18:### Git
+23:### Decisions
+30:### Current status
+36:### Next milestone
+
+=== evidence/json-rpc-register.md ===
+40 evidence/json-rpc-register.md
+1:# JSON-RPC Evidence Register
+3:## Purpose
+7:## Capture Requirements
+22:## Evidence Separation
+31:## Capture Locations
+38:## Register
+
+=== experiments/01-evm-execution.md ===
+25 experiments/01-evm-execution.md
+1:# Experiment 01 — EVM Execution on Rayls Sovereign
+3:## Objective
+6:## Status
+9:## Environment and Preconditions
+12:## Method
+15:## Commands and Outputs
+18:## Observations
+21:## Interpretation
+24:## Limitations
+
+=== reports/final-findings.md ===
+16 reports/final-findings.md
+1:# Final Research Findings
+3:## Executive Summary
+6:## Experiment Findings
+9:## Evidence Register
+12:## Limitations
+15:## Conclusion

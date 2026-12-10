@@ -1,0 +1,12 @@
+=== IGNORE RULES ===
+cache/
+broadcast/
+
+# Local tooling
+.DS_Store
+
+# Preserve archived investigation logs
+!evidence/raw/commands/*.log
+
+=== CMD-022 LOG IGNORE STATUS ===
+.gitignore:28:!evidence/raw/commands/*.log	evidence/raw/commands/CMD-022-dev-chain-runtime.log

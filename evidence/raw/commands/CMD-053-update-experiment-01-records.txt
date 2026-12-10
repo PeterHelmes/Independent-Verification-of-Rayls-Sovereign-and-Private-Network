@@ -1,0 +1,2 @@
+Updated: command log, session log, JSON-RPC register, Experiment 01.
+No transactions submitted; no contracts deployed; no Docker state changed.

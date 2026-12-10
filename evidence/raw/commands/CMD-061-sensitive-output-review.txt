@@ -1,0 +1,17 @@
+
+CMD-016-dev-account-keytool-inspection.txt
+PASSPHRASE=<VALUE MASKED>
+
+CMD-017-dev-and-key-generation-help.txt
+No assignment detected; matches may be help text.
+
+CMD-038-dev-signer-options.txt
+No assignment detected; matches may be help text.
+
+CMD-048-compose-safety-check.txt
+PASSPHRASE=<VALUE MASKED>
+PASSPHRASE=<VALUE MASKED>
+
+CMD-056-compose-secret-review.txt
+PASSPHRASE=<VALUE MASKED>
+PASSPHRASE=<VALUE MASKED>

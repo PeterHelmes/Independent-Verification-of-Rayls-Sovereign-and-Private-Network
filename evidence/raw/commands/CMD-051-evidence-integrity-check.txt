@@ -1,0 +1,200 @@
+=== ACTUAL GIT HISTORY ===
+d1cc649 2026-12-09T16:24:16Z Add independent verification research baseline
+8ac603e 2026-12-09T08:04:01-08:00 Initial commit
+
+=== COMMAND RECORD COMPLETENESS ===
+CMD-08 sh files: 0
+CMD-08 txt files: 0
+CMD-09 sh files: 0
+CMD-09 txt files: 0
+CMD-10 sh files: 0
+CMD-10 txt files: 0
+CMD-11 sh files: 0
+CMD-11 txt files: 0
+CMD-12 sh files: 0
+CMD-12 txt files: 0
+CMD-13 sh files: 0
+CMD-13 txt files: 0
+CMD-14 sh files: 0
+CMD-14 txt files: 0
+CMD-15 sh files: 0
+CMD-15 txt files: 0
+CMD-16 sh files: 0
+CMD-16 txt files: 0
+CMD-17 sh files: 0
+CMD-17 txt files: 0
+CMD-18 sh files: 0
+CMD-18 txt files: 0
+CMD-19 sh files: 0
+CMD-19 txt files: 0
+CMD-20 sh files: 0
+CMD-20 txt files: 0
+CMD-21 sh files: 0
+CMD-21 txt files: 0
+CMD-22 sh files: 0
+CMD-22 txt files: 0
+CMD-23 sh files: 0
+CMD-23 txt files: 0
+CMD-24 sh files: 0
+CMD-24 txt files: 0
+CMD-25 sh files: 0
+CMD-25 txt files: 0
+CMD-26 sh files: 0
+CMD-26 txt files: 0
+CMD-27 sh files: 0
+CMD-27 txt files: 0
+CMD-28 sh files: 0
+CMD-28 txt files: 0
+CMD-29 sh files: 0
+CMD-29 txt files: 0
+CMD-30 sh files: 0
+CMD-30 txt files: 0
+CMD-31 sh files: 0
+CMD-31 txt files: 0
+CMD-32 sh files: 0
+CMD-32 txt files: 0
+CMD-33 sh files: 0
+CMD-33 txt files: 0
+CMD-34 sh files: 0
+CMD-34 txt files: 0
+CMD-35 sh files: 0
+CMD-35 txt files: 0
+CMD-36 sh files: 0
+CMD-36 txt files: 0
+CMD-37 sh files: 0
+CMD-37 txt files: 0
+CMD-38 sh files: 0
+CMD-38 txt files: 0
+CMD-39 sh files: 0
+CMD-39 txt files: 0
+CMD-40 sh files: 0
+CMD-40 txt files: 0
+CMD-41 sh files: 0
+CMD-41 txt files: 0
+CMD-42 sh files: 0
+CMD-42 txt files: 0
+CMD-43 sh files: 0
+CMD-43 txt files: 0
+CMD-44 sh files: 0
+CMD-44 txt files: 0
+CMD-45 sh files: 0
+CMD-45 txt files: 0
+CMD-46 sh files: 0
+CMD-46 txt files: 0
+CMD-47 sh files: 0
+CMD-47 txt files: 0
+CMD-48 sh files: 0
+CMD-48 txt files: 0
+CMD-49 sh files: 0
+CMD-49 txt files: 0
+CMD-50 sh files: 0
+CMD-50 txt files: 0
+Command scripts: 44
+Command outputs: 49
+
+=== TRANSFER EVIDENCE ===
+{"result":"0x7e1","error":null}
+Chain ID: 2017
+{"type":"0x2","status":"0x1","cumulativeGasUsed":"0x5208","logs":[{"address":"0x0000000000000000000000000000000000000400","topics":["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef","0x00000000000000000000000070997970c51812dc3a010c7d01b50e0d17dc79c8","0x0000000000000000000000003c44cdddb6a900fa2b585dd299e03d12fa4293bc"],"data":"0x0000000000000000000000000000000000000000000000000000000000000001","blockHash":"0x92625e0e479bb6f2f2136c23c29fccf90ae00c182b52b8da88ba9659271036dc","blockNumber":"0x228f","blockTimestamp":"0x6b198993","transactionHash":"0xdc8b2e0d48ae6db0d4e6df2dd1fb433abd0af6346e6bb11eea0f9b563a2069ab","transactionIndex":"0x0","logIndex":"0x0","removed":false}],"logsBloom":"0x00000000000000000002000000000000000000000000000000000000000000000000000000000000000400000000000000000000000000000000000000100000000000000000000000000008000000000000000000000000000800000000000000000800000000000000000000000000000800000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000800000000000000000000000000000000000000000000000000000001000000000000000000000000000000","transactionHash":"0xdc8b2e0d48ae6db0d4e6df2dd1fb433abd0af6346e6bb11eea0f9b563a2069ab","transactionIndex":"0x0","blockHash":"0x92625e0e479bb6f2f2136c23c29fccf90ae00c182b52b8da88ba9659271036dc","blockNumber":"0x228f","gasUsed":"0x5208","effectiveGasPrice":"0x1","from":"0x70997970c51812dc3a010c7d01b50e0d17dc79c8","to":"0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc","contractAddress":null}
+  "transactionHash": "0xdc8b2e0d48ae6db0d4e6df2dd1fb433abd0af6346e6bb11eea0f9b563a2069ab",
+  "blockNumber": "0x228f",
+  "blockHash": "0x92625e0e479bb6f2f2136c23c29fccf90ae00c182b52b8da88ba9659271036dc",
+  "gasUsed": "0x5208",
+Balance: 999999999999999999978999
+Balance: 1000000000000000000000001
+  "hash": "0xdc8b2e0d48ae6db0d4e6df2dd1fb433abd0af6346e6bb11eea0f9b563a2069ab",
+  "blockNumber": "0x228f",
+  "blockHash": "0x92625e0e479bb6f2f2136c23c29fccf90ae00c182b52b8da88ba9659271036dc",
+  "gas": "0x5208",
+
+=== WORKING TREE ===
+?? docker-compose.yaml
+?? evidence/raw/commands/CMD-008-install-rayls-cli.sh
+?? evidence/raw/commands/CMD-008-install-rayls-cli.txt
+?? evidence/raw/commands/CMD-009-rayls-cli-help.sh
+?? evidence/raw/commands/CMD-009-rayls-cli-help.txt
+?? evidence/raw/commands/CMD-010-init-sovereign-node.sh
+?? evidence/raw/commands/CMD-010-init-sovereign-node.txt
+?? evidence/raw/commands/CMD-011-node-health-and-rpc.sh
+?? evidence/raw/commands/CMD-011-node-health-and-rpc.txt
+?? evidence/raw/commands/CMD-012-transaction-readiness.sh
+?? evidence/raw/commands/CMD-012-transaction-readiness.txt
+?? evidence/raw/commands/CMD-013-candidate-account-inspection.sh
+?? evidence/raw/commands/CMD-013-candidate-account-inspection.txt
+?? evidence/raw/commands/CMD-014-local-node-configuration.sh
+?? evidence/raw/commands/CMD-014-local-node-configuration.txt
+?? evidence/raw/commands/CMD-015-compose-signing-configuration.sh
+?? evidence/raw/commands/CMD-015-compose-signing-configuration.txt
+?? evidence/raw/commands/CMD-016-dev-account-keytool-inspection.sh
+?? evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt
+?? evidence/raw/commands/CMD-017-dev-and-key-generation-help.sh
+?? evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt
+?? evidence/raw/commands/CMD-018-focused-signer-check.sh
+?? evidence/raw/commands/CMD-018-focused-signer-check.txt
+?? evidence/raw/commands/CMD-019-dev-runtime-options.sh
+?? evidence/raw/commands/CMD-019-dev-runtime-options.txt
+?? evidence/raw/commands/CMD-020-dev-instance-syntax.sh
+?? evidence/raw/commands/CMD-020-dev-instance-syntax.txt
+?? evidence/raw/commands/CMD-021-verify-instance-option.sh
+?? evidence/raw/commands/CMD-021-verify-instance-option.txt
+?? evidence/raw/commands/CMD-022-dev-chain-runtime.log
+?? evidence/raw/commands/CMD-022-start-isolated-dev-chain.sh
+?? evidence/raw/commands/CMD-022-start-isolated-dev-chain.txt
+?? evidence/raw/commands/CMD-023-container-dev-flags.sh
+?? evidence/raw/commands/CMD-023-container-dev-flags.txt
+?? evidence/raw/commands/CMD-024-docker-network.sh
+?? evidence/raw/commands/CMD-024-docker-network.txt
+?? evidence/raw/commands/CMD-025-start-dev-node.sh
+?? evidence/raw/commands/CMD-025-start-dev-node.txt
+?? evidence/raw/commands/CMD-026-fix-dev-volume-permissions.sh
+?? evidence/raw/commands/CMD-026-fix-dev-volume-permissions.txt
+?? evidence/raw/commands/CMD-027-retry-dev-node.sh
+?? evidence/raw/commands/CMD-027-retry-dev-node.txt
+?? evidence/raw/commands/CMD-028-compare-rpc-endpoints.sh
+?? evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt
+?? evidence/raw/commands/CMD-029-dev-rpc-diagnosis.sh
+?? evidence/raw/commands/CMD-029-dev-rpc-diagnosis.txt
+?? evidence/raw/commands/CMD-030-dev-process-and-listeners.sh
+?? evidence/raw/commands/CMD-030-dev-process-and-listeners.txt
+?? evidence/raw/commands/CMD-031-dev-rpc-flags.sh
+?? evidence/raw/commands/CMD-031-dev-rpc-flags.txt
+?? evidence/raw/commands/CMD-032-http-bind-options.sh
+?? evidence/raw/commands/CMD-032-http-bind-options.txt
+?? evidence/raw/commands/CMD-033-enable-dev-http-rpc.sh
+?? evidence/raw/commands/CMD-033-enable-dev-http-rpc.txt
+?? evidence/raw/commands/CMD-034-correct-rpc-port-mapping.sh
+?? evidence/raw/commands/CMD-034-correct-rpc-port-mapping.txt
+?? evidence/raw/commands/CMD-035-verify-both-rpc.sh
+?? evidence/raw/commands/CMD-035-verify-both-rpc.txt
+?? evidence/raw/commands/CMD-036-dev-account-balance.sh
+?? evidence/raw/commands/CMD-036-dev-account-balance.txt
+?? evidence/raw/commands/CMD-037-dev-account-log-check.sh
+?? evidence/raw/commands/CMD-037-dev-account-log-check.txt
+?? evidence/raw/commands/CMD-038-dev-signer-options.sh
+?? evidence/raw/commands/CMD-038-dev-signer-options.txt
+?? evidence/raw/commands/CMD-039-verify-dev-accounts.sh
+?? evidence/raw/commands/CMD-039-verify-dev-accounts.txt
+?? evidence/raw/commands/CMD-040-install-foundry.sh
+?? evidence/raw/commands/CMD-040-install-foundry.txt
+?? evidence/raw/commands/CMD-041-install-foundry-toolchain.sh
+?? evidence/raw/commands/CMD-041-install-foundry-toolchain.txt
+?? evidence/raw/commands/CMD-042-derive-dev-account.sh
+?? evidence/raw/commands/CMD-042-derive-dev-account.txt
+?? evidence/raw/commands/CMD-043-live-signer-verification.sh
+?? evidence/raw/commands/CMD-043-live-signer-verification.txt
+?? evidence/raw/commands/CMD-044-submit-native-transfer.sh
+?? evidence/raw/commands/CMD-044-submit-native-transfer.txt
+?? evidence/raw/commands/CMD-045-verify-native-transfer.sh
+?? evidence/raw/commands/CMD-045-verify-native-transfer.txt
+?? evidence/raw/commands/CMD-046-direct-transaction-query.sh
+?? evidence/raw/commands/CMD-046-direct-transaction-query.txt
+?? evidence/raw/commands/CMD-047-resume-persistence-check.sh
+?? evidence/raw/commands/CMD-047-resume-persistence-check.txt
+?? evidence/raw/commands/CMD-048-compose-safety-check.sh
+?? evidence/raw/commands/CMD-048-compose-safety-check.txt
+?? evidence/raw/commands/CMD-049-documentation-review.sh
+?? evidence/raw/commands/CMD-049-documentation-review.txt
+?? evidence/raw/commands/CMD-050-read-current-records.sh
+?? evidence/raw/commands/CMD-050-read-current-records.txt
+?? evidence/raw/commands/CMD-051-evidence-integrity-check.sh
+?? evidence/raw/commands/CMD-051-evidence-integrity-check.txt

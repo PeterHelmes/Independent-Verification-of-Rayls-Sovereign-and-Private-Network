@@ -1,0 +1,5 @@
+CMD-016-dev-account-keytool-inspection.txt: assignments=1 redacted=1 status=PASS
+CMD-048-compose-safety-check.txt: assignments=2 redacted=2 status=PASS
+CMD-056-compose-secret-review.txt: assignments=2 redacted=2 status=PASS
+TOTAL REDACTED: 5
+FINAL STATUS: PASS

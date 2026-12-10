@@ -1,0 +1,25 @@
+
+=== RAYLS CLI INSTALLATION ===
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 11.5M  100 11.5M    0     0  43.7M      0 --:--:-- --:--:-- --:--:-- 43.9M
+
+=== BINARY IDENTIFICATION ===
+/home/codespace/.local/bin/rayls: ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, Go BuildID=FxvIotigN2KqP4uRRZ5j/dm1Fvz1_0Oh2Guqp4F4M/fEIBxhR7WirlPseNJyss/GtWWf3O9QSCklsUiWuh7, BuildID[sha1]=d29802a3ed05fd6482ca8cafb0e8b551c101b612, with debug_info, not stripped
+
+=== LOCAL SHA256 FINGERPRINT ===
+92603a8b490d40dc81486361488e7519e8b3ad71df1aebc0dab414a71576bb18  /home/codespace/.local/bin/rayls
+
+=== CLI VERSION ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Rayls CLI v2.1.0
+Commit: b6d190c
+Built: 2026-08-21T15:21:49Z

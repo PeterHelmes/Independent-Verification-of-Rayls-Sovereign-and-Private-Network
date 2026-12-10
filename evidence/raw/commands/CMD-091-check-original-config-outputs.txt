@@ -1,0 +1,3 @@
+CMD-016-dev-account-keytool-inspection.txt: OTHER VALUE — REVIEW
+CMD-048-compose-safety-check.txt: OTHER VALUE — REVIEW, OTHER VALUE — REVIEW
+CMD-056-compose-secret-review.txt: OTHER VALUE — REVIEW, OTHER VALUE — REVIEW

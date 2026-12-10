@@ -1,0 +1,18 @@
+=== MODIFIED TRACKED FILES ===
+ evidence/command-log.md         | 73 +++++++++++++++++++++++++++++++++++++++++
+ evidence/json-rpc-register.md   | 18 ++++++++++
+ evidence/session-log.md         | 25 ++++++++++++++
+ experiments/01-evm-execution.md | 72 +++++++++++++++++++++++++++++++++++-----
+ 4 files changed, 180 insertions(+), 8 deletions(-)
+
+=== UNTRACKED FILE COUNTS ===
+Other untracked: .gitignore
+Command archive files: 131
+Modified tracked files: 4
+
+=== IGNORE STATUS ===
+docker-compose.yaml
+.local-evidence/CMD-062-originals/CMD-048-compose-safety-check.txt
+
+=== WHITESPACE CHECK ===
+PASS

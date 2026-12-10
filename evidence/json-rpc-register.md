@@ -38,3 +38,21 @@ For every material RPC observation, preserve:
 ## Register
 Append each capture with its ID, method, participant, timestamp,
 filename and interpretation.
+
+## Experiment 01 — Current RPC observations
+
+The command transcripts in `raw/commands/` preserve the relevant CLI and JSON-RPC-derived outputs. They are not a substitute for a separately structured, timestamped raw JSON-RPC capture bundle.
+
+| Observation | Environment | Result | Evidence |
+|---|---|---|---|
+| Chain ID | Initial Axyl node | `0x3039` (12345) | CMD-011, CMD-035 |
+| Chain ID | Separate dev node | `0x7e1` (2017) | CMD-035, CMD-043 |
+| Transaction receipt | Chain 2017 | Status `0x1`, block `0x228f`, gas `0x5208` | CMD-044, CMD-045 |
+| Transaction lookup | Chain 2017 | Transaction returned with value `0x1` | CMD-046 |
+| Post-transaction state | Chain 2017 | Sender nonce 1; recipient balance increased by 1 raw unit | CMD-045 |
+
+Transaction hash: `0xdc8b2e0d48ae6db0d4e6df2dd1fb433abd0af6346e6bb11eea0f9b563a2069ab`.
+
+Block hash: `0x92625e0e479bb6f2f2136c23c29fccf90ae00c182b52b8da88ba9659271036dc`.
+
+These observations concern the local development instance only. A separate raw JSON-RPC capture with request, response, timestamp and endpoint identifier should be added if a formal capture bundle is required. No RPC credentials or private endpoint URLs should be committed.

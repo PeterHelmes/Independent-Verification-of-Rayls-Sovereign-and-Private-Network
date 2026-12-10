@@ -1,0 +1,11 @@
+ec95ed8291e1d2646e716d5055f1df35ec8b1d88366a17aff3880dfb4c94950f
+
+=== CONTAINER STATUS ===
+
+=== INITIAL LOG ===
+[2m2026-12-09T16:38:28.890532Z[0m [32m INFO[0m [1mexecute[0m[2m:[0m rayls-network 1.2.2 (d2f372990fb102c7d0725925b4b36087bd3c87f2) starting
+[2m2026-12-09T16:38:28.890668Z[0m [32m INFO[0m [1mexecute[0m[2m:[0m empty datadir — bootstrapping single-validator dev chain [3mdatadir[0m[2m=[0m/home/nonroot/data
+Error: Permission denied (os error 13)
+
+Location:
+    crates/infrastructure/network-cli/src/keytool/mod.rs:43:9

@@ -1,0 +1,122 @@
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Generating docker-compose.yaml for a single privacy node (Axyl)...
+✓ docker-compose.yaml generated successfully
+
+Checking Docker environment...
+✓ Using Docker Compose V2
+
+Pulling container images sequentially (this may take a few minutes)...
+ Image public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest Pulling 
+ 3eb55b437388 Pulling fs layer 0B
+ 80295d645236 Pulling fs layer 0B
+ 22563b6dd8d2 Pulling fs layer 0B
+ 597c6c618d36 Pulling fs layer 0B
+ 80295d645236 Downloading 1.049MB
+ 3eb55b437388 Downloading 1.049MB
+ 80295d645236 Downloading 2.529MB
+ 3eb55b437388 Downloading 3.146MB
+ 80295d645236 Download complete 0B
+ 3eb55b437388 Downloading 8.389MB
+ 597c6c618d36 Downloading 3.146MB
+ 3eb55b437388 Downloading 10.49MB
+ 597c6c618d36 Downloading 6.291MB
+ 3eb55b437388 Downloading 14.68MB
+ 22563b6dd8d2 Download complete 0B
+ 597c6c618d36 Downloading 9.437MB
+ 597c6c618d36 Downloading 13.63MB
+ 3eb55b437388 Downloading 18.87MB
+ 3eb55b437388 Downloading 22.02MB
+ 597c6c618d36 Downloading 18.87MB
+ 0cace7a2cef8 Download complete 0B
+ 3eb55b437388 Downloading 25.17MB
+ 597c6c618d36 Downloading 23.07MB
+ 597c6c618d36 Downloading 27.26MB
+ 3eb55b437388 Downloading 29.36MB
+ 3eb55b437388 Downloading 33.43MB
+ 597c6c618d36 Downloading 28.23MB
+ 3eb55b437388 Downloading 33.43MB
+ 597c6c618d36 Downloading 28.23MB
+ 3eb55b437388 Downloading 33.43MB
+ 597c6c618d36 Downloading 28.23MB
+ 597c6c618d36 Downloading 28.23MB
+ 3eb55b437388 Downloading 33.43MB
+ 3eb55b437388 Downloading 33.43MB
+ 597c6c618d36 Downloading 28.23MB
+ 597c6c618d36 Downloading 28.23MB
+ 3eb55b437388 Downloading 33.43MB
+ 3eb55b437388 Downloading 33.43MB
+ 597c6c618d36 Downloading 28.23MB
+ 597c6c618d36 Downloading 28.23MB
+ 3eb55b437388 Downloading 33.43MB
+ 3eb55b437388 Download complete 0B
+ 597c6c618d36 Download complete 0B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 597c6c618d36 Extracting 1B
+ 80295d645236 Extracting 1B
+ 597c6c618d36 Pull complete 0B
+ 80295d645236 Pull complete 0B
+ 22563b6dd8d2 Pull complete 0B
+ 3eb55b437388 Extracting 1B
+ 3eb55b437388 Extracting 1B
+ 3eb55b437388 Extracting 1B
+ 3eb55b437388 Extracting 1B
+ 3eb55b437388 Extracting 1B
+ 3eb55b437388 Extracting 1B
+ 3eb55b437388 Pull complete 0B
+ Image public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest Pulled 
+✓ All images pulled successfully
+
+Starting services...
+ Network independent-verification-of-rayls-sovereign-and-private-network_default Creating 
+ Network independent-verification-of-rayls-sovereign-and-private-network_default Creating 
+ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Creating 
+ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Creating 
+ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Created 
+ Volume independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Created 
+ Network independent-verification-of-rayls-sovereign-and-private-network_default Created 
+ Network independent-verification-of-rayls-sovereign-and-private-network_default Created 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Creating 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Created 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Creating 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Created 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Starting 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Started 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Waiting 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1 Exited 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Starting 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Started 
+
+✓ Privacy node started!
+
+Access Endpoints:
+-----------------
+- Privacy Node RPC: http://localhost:8545
+
+Useful commands:
+----------------
+  rayls ps   # Show service status
+  rayls logs -f   # Follow logs from all services
+  rayls logs -f <service>   # Follow logs from one service (e.g. kos-a)
+  rayls verify contracts   # Run the contracts E2E test suite
+
+  rayls stop   # Stop services (data is preserved)
+  rayls start   # Start services again (honors dependency ordering; reuses the deployed contracts)
+  rayls down   # Remove containers/networks, keep volumes (data preserved)
+  rayls down -v   # Remove everything including volumes (wipes all data; needed to redeploy contracts)

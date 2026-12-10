@@ -1,0 +1,107 @@
+=== REPOSITORY ===
+/workspaces/Independent-Verification-of-Rayls-Sovereign-and-Private-Network
+main
+?? docker-compose.yaml
+?? evidence/raw/commands/CMD-008-install-rayls-cli.sh
+?? evidence/raw/commands/CMD-008-install-rayls-cli.txt
+?? evidence/raw/commands/CMD-009-rayls-cli-help.sh
+?? evidence/raw/commands/CMD-009-rayls-cli-help.txt
+?? evidence/raw/commands/CMD-010-init-sovereign-node.sh
+?? evidence/raw/commands/CMD-010-init-sovereign-node.txt
+?? evidence/raw/commands/CMD-011-node-health-and-rpc.sh
+?? evidence/raw/commands/CMD-011-node-health-and-rpc.txt
+?? evidence/raw/commands/CMD-012-transaction-readiness.sh
+?? evidence/raw/commands/CMD-012-transaction-readiness.txt
+?? evidence/raw/commands/CMD-013-candidate-account-inspection.sh
+?? evidence/raw/commands/CMD-013-candidate-account-inspection.txt
+?? evidence/raw/commands/CMD-014-local-node-configuration.sh
+?? evidence/raw/commands/CMD-014-local-node-configuration.txt
+?? evidence/raw/commands/CMD-015-compose-signing-configuration.sh
+?? evidence/raw/commands/CMD-015-compose-signing-configuration.txt
+?? evidence/raw/commands/CMD-016-dev-account-keytool-inspection.sh
+?? evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt
+?? evidence/raw/commands/CMD-017-dev-and-key-generation-help.sh
+?? evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt
+?? evidence/raw/commands/CMD-018-focused-signer-check.sh
+?? evidence/raw/commands/CMD-018-focused-signer-check.txt
+?? evidence/raw/commands/CMD-019-dev-runtime-options.sh
+?? evidence/raw/commands/CMD-019-dev-runtime-options.txt
+?? evidence/raw/commands/CMD-020-dev-instance-syntax.sh
+?? evidence/raw/commands/CMD-020-dev-instance-syntax.txt
+?? evidence/raw/commands/CMD-021-verify-instance-option.sh
+?? evidence/raw/commands/CMD-021-verify-instance-option.txt
+?? evidence/raw/commands/CMD-022-dev-chain-runtime.log
+?? evidence/raw/commands/CMD-022-start-isolated-dev-chain.sh
+?? evidence/raw/commands/CMD-022-start-isolated-dev-chain.txt
+?? evidence/raw/commands/CMD-023-container-dev-flags.sh
+?? evidence/raw/commands/CMD-023-container-dev-flags.txt
+?? evidence/raw/commands/CMD-024-docker-network.sh
+?? evidence/raw/commands/CMD-024-docker-network.txt
+?? evidence/raw/commands/CMD-025-start-dev-node.sh
+?? evidence/raw/commands/CMD-025-start-dev-node.txt
+?? evidence/raw/commands/CMD-026-fix-dev-volume-permissions.sh
+?? evidence/raw/commands/CMD-026-fix-dev-volume-permissions.txt
+?? evidence/raw/commands/CMD-027-retry-dev-node.sh
+?? evidence/raw/commands/CMD-027-retry-dev-node.txt
+?? evidence/raw/commands/CMD-028-compare-rpc-endpoints.sh
+?? evidence/raw/commands/CMD-028-compare-rpc-endpoints.txt
+?? evidence/raw/commands/CMD-029-dev-rpc-diagnosis.sh
+?? evidence/raw/commands/CMD-029-dev-rpc-diagnosis.txt
+?? evidence/raw/commands/CMD-030-dev-process-and-listeners.sh
+?? evidence/raw/commands/CMD-030-dev-process-and-listeners.txt
+?? evidence/raw/commands/CMD-031-dev-rpc-flags.sh
+?? evidence/raw/commands/CMD-031-dev-rpc-flags.txt
+?? evidence/raw/commands/CMD-032-http-bind-options.sh
+?? evidence/raw/commands/CMD-032-http-bind-options.txt
+?? evidence/raw/commands/CMD-033-enable-dev-http-rpc.sh
+?? evidence/raw/commands/CMD-033-enable-dev-http-rpc.txt
+?? evidence/raw/commands/CMD-034-correct-rpc-port-mapping.sh
+?? evidence/raw/commands/CMD-034-correct-rpc-port-mapping.txt
+?? evidence/raw/commands/CMD-035-verify-both-rpc.sh
+?? evidence/raw/commands/CMD-035-verify-both-rpc.txt
+?? evidence/raw/commands/CMD-036-dev-account-balance.sh
+?? evidence/raw/commands/CMD-036-dev-account-balance.txt
+?? evidence/raw/commands/CMD-037-dev-account-log-check.sh
+?? evidence/raw/commands/CMD-037-dev-account-log-check.txt
+?? evidence/raw/commands/CMD-038-dev-signer-options.sh
+?? evidence/raw/commands/CMD-038-dev-signer-options.txt
+?? evidence/raw/commands/CMD-039-verify-dev-accounts.sh
+?? evidence/raw/commands/CMD-039-verify-dev-accounts.txt
+?? evidence/raw/commands/CMD-040-install-foundry.sh
+?? evidence/raw/commands/CMD-040-install-foundry.txt
+?? evidence/raw/commands/CMD-041-install-foundry-toolchain.sh
+?? evidence/raw/commands/CMD-041-install-foundry-toolchain.txt
+?? evidence/raw/commands/CMD-042-derive-dev-account.sh
+?? evidence/raw/commands/CMD-042-derive-dev-account.txt
+?? evidence/raw/commands/CMD-043-live-signer-verification.sh
+?? evidence/raw/commands/CMD-043-live-signer-verification.txt
+?? evidence/raw/commands/CMD-044-submit-native-transfer.sh
+?? evidence/raw/commands/CMD-044-submit-native-transfer.txt
+?? evidence/raw/commands/CMD-045-verify-native-transfer.sh
+?? evidence/raw/commands/CMD-045-verify-native-transfer.txt
+?? evidence/raw/commands/CMD-046-direct-transaction-query.sh
+?? evidence/raw/commands/CMD-046-direct-transaction-query.txt
+?? evidence/raw/commands/CMD-047-resume-persistence-check.sh
+?? evidence/raw/commands/CMD-047-resume-persistence-check.txt
+
+=== EVIDENCE FILES ===
+CMD-038: present
+CMD-039: present
+CMD-040: present
+CMD-041: present
+CMD-042: present
+CMD-043: present
+CMD-044: present
+CMD-045: present
+CMD-046: present
+
+=== INSTALLED TOOLS ===
+
+______            _
+cast Version: 1.10.1
+
+=== RAYLS CONTAINERS ===
+rayls-experiment-01-dev | Exited (255) 12 minutes ago
+
+=== DEVELOPMENT VOLUME ===
+rayls-experiment-01-dev-data | /var/lib/docker/volumes/rayls-experiment-01-dev-data/_data

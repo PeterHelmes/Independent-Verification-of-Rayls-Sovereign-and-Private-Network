@@ -1,0 +1,28 @@
+
+=== CMD-025-start-dev-node.sh ===
+10:   -p 127.0.0.1:8546:8546 \
+11:   -v rayls-experiment-01-dev-data:/home/nonroot/data \
+12:   -e RL_BLS_PASSPHRASE=[REDACTED] \
+13:   -e RAYLS_NETWORK=local \
+14:   "$IMAGE" \
+
+=== CMD-027-retry-dev-node.sh ===
+9:   -p 127.0.0.1:8546:8546 \
+10:   -v rayls-experiment-01-dev-data:/home/nonroot/data \
+11:   -e RL_BLS_PASSPHRASE=[REDACTED] \
+12:   "$IMAGE" \
+13:   /usr/local/bin/rayls dev \
+
+=== CMD-033-enable-dev-http-rpc.sh ===
+11:   -p 127.0.0.1:8546:8546 \
+12:   -v rayls-experiment-01-dev-data:/home/nonroot/data \
+13:   -e RL_BLS_PASSPHRASE=[REDACTED] \
+14:   "$IMAGE" \
+15:   /usr/local/bin/rayls dev \
+
+=== CMD-034-correct-rpc-port-mapping.sh ===
+11:   -p 127.0.0.1:8546:8545 \
+12:   -v rayls-experiment-01-dev-data:/home/nonroot/data \
+13:   -e RL_BLS_PASSPHRASE=[REDACTED] \
+14:   "$IMAGE" \
+15:   /usr/local/bin/rayls dev \

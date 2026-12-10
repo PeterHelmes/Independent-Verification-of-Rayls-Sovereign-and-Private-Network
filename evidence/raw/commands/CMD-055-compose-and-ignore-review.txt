@@ -1,0 +1,26 @@
+=== COMPOSE CONFIGURATION ===
+3:        image: public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+4:        command: /usr/local/bin/rayls node --datadir /home/nonroot/data --http --http.addr 0.0.0.0 --http.port 8545 --http.api all --full --storage.v2 --txpool.pending-max-count 50000 --txpool.pending-max-size 62144000 --txpool.basefee-max-count 50000 --txpool.basefee-max-size 1048556000 --txpool.queued-max-count 50000 --txpool.queued-max-size 1048556000 --txpool.max-pending-txns 50000 --txpool.max-new-txns 50000 --txpool.max-account-slots 50000 --txpool.gas-limit 999999999999 --txpool.max-tx-gas 999999999999 --txpool.max-tx-input-bytes 999999999999 --txpool.minimal-protocol-fee 0 --gpo.default-suggested-fee 0
+5:        volumes:
+12:        ports:
+36:        image: public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+37:        volumes:
+44:              DD="$${RL_DATADIR:-/home/nonroot/data}"
+62:volumes:
+
+=== IGNORE FILE ===
+No .gitignore exists.
+
+=== TOP-LEVEL UNTRACKED FILES ===
+ M evidence/command-log.md
+ M evidence/json-rpc-register.md
+ M evidence/session-log.md
+ M experiments/01-evm-execution.md
+?? docker-compose.yaml
+?? evidence/raw/commands/CMD-008-install-rayls-cli.sh
+?? evidence/raw/commands/CMD-008-install-rayls-cli.txt
+?? evidence/raw/commands/CMD-009-rayls-cli-help.sh
+?? evidence/raw/commands/CMD-009-rayls-cli-help.txt
+?? evidence/raw/commands/CMD-010-init-sovereign-node.sh
+?? evidence/raw/commands/CMD-010-init-sovereign-node.txt
+?? evidence/raw/commands/CMD-011-node-health-and-rpc.sh

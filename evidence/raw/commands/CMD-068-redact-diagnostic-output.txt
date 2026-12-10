@@ -1,0 +1,2 @@
+Diagnostic lines redacted: 5
+Literal passphrase remains: False

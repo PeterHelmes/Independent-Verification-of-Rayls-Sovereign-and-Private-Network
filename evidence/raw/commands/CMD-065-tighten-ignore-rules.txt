@@ -1,0 +1,10 @@
+Removed broad filename patterns; added specific local-only exclusions.
+
+=== GENERATED CONFIG EXCLUSION ===
+.gitignore:35:docker-compose.yaml	docker-compose.yaml
+
+=== EVIDENCE FILE TRACKABILITY ===
+CMD-056 evidence is not ignored
+
+=== LOCAL BACKUP EXCLUSION ===
+.gitignore:29:.local-evidence/	.local-evidence/CMD-062-originals/CMD-048-compose-safety-check.txt

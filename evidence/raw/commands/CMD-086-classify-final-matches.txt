@@ -1,0 +1,36 @@
+CMD-016-dev-account-keytool-inspection.txt:28: REVIEW: non-placeholder assignment-like match
+  - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-048-compose-safety-check.txt:6: REVIEW: non-placeholder assignment-like match
+  29:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-048-compose-safety-check.txt:14: REVIEW: non-placeholder assignment-like match
+  55:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-056-compose-secret-review.txt:2: REVIEW: non-placeholder assignment-like match
+  RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-056-compose-secret-review.txt:7: REVIEW: non-placeholder assignment-like match
+  RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-062-redact-passphrase-outputs.sh:28: REVIEW: non-placeholder assignment-like match
+  redacted.append("RL_BLS_PASSPHRASE=[VALUE MASKED] + ending)
+CMD-062-redact-passphrase-outputs.sh:41: REVIEW: non-placeholder assignment-like match
+  if grep -n 'RL_BLS_PASSPHRASE=[VALUE MASKED] \
+CMD-062-redact-passphrase-outputs.txt:6: REVIEW: non-placeholder assignment-like match
+  evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:28:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-062-redact-passphrase-outputs.txt:7: REVIEW: non-placeholder assignment-like match
+  evidence/raw/commands/CMD-048-compose-safety-check.txt:6:29:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-062-redact-passphrase-outputs.txt:8: REVIEW: non-placeholder assignment-like match
+  evidence/raw/commands/CMD-048-compose-safety-check.txt:14:55:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-062-redact-passphrase-outputs.txt:9: REVIEW: non-placeholder assignment-like match
+  evidence/raw/commands/CMD-056-compose-secret-review.txt:2:RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-062-redact-passphrase-outputs.txt:10: REVIEW: non-placeholder assignment-like match
+  evidence/raw/commands/CMD-056-compose-secret-review.txt:7:RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-067-locate-redaction-diagnostic.txt:1: REVIEW: non-placeholder assignment-like match
+  line 6: evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:28:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-067-locate-redaction-diagnostic.txt:2: REVIEW: non-placeholder assignment-like match
+  line 7: evidence/raw/commands/CMD-048-compose-safety-check.txt:6:29:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-067-locate-redaction-diagnostic.txt:3: REVIEW: non-placeholder assignment-like match
+  line 8: evidence/raw/commands/CMD-048-compose-safety-check.txt:14:55:            - RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-067-locate-redaction-diagnostic.txt:4: REVIEW: non-placeholder assignment-like match
+  line 9: evidence/raw/commands/CMD-056-compose-secret-review.txt:2:RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-067-locate-redaction-diagnostic.txt:5: REVIEW: non-placeholder assignment-like match
+  line 10: evidence/raw/commands/CMD-056-compose-secret-review.txt:7:RL_BLS_PASSPHRASE=[VALUE MASKED]
+CMD-077-verify-redaction-and-archive.sh:41: REVIEW: non-placeholder assignment-like match
+  print(f"{name}: {'PASS' if 'RL_BLS_PASSPHRASE=[VALUE MASKED] in content else 'CHECK'}")

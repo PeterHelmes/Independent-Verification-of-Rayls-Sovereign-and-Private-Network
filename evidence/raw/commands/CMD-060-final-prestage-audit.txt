@@ -1,0 +1,22 @@
+Pairs checked: 52
+Incomplete pairs: 0
+
+=== ARCHIVED LOG TRACKING ===
+Archived log is not ignored
+
+=== SENSITIVE VARIABLE OCCURRENCES ===
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt: 7
+evidence/raw/commands/CMD-017-dev-and-key-generation-help.txt: 9
+evidence/raw/commands/CMD-038-dev-signer-options.txt: 2
+evidence/raw/commands/CMD-048-compose-safety-check.txt: 2
+evidence/raw/commands/CMD-056-compose-secret-review.txt: 2
+
+=== WORKING TREE SUMMARY ===
+?? evidence/raw/commands/CMD-057-add-gitignore.sh
+?? evidence/raw/commands/CMD-057-add-gitignore.txt
+?? evidence/raw/commands/CMD-058-verify-ignore-integrity.sh
+?? evidence/raw/commands/CMD-058-verify-ignore-integrity.txt
+?? evidence/raw/commands/CMD-059-preserve-evidence-logs.sh
+?? evidence/raw/commands/CMD-059-preserve-evidence-logs.txt
+?? evidence/raw/commands/CMD-060-final-prestage-audit.sh
+?? evidence/raw/commands/CMD-060-final-prestage-audit.txt

@@ -1,0 +1,20 @@
+Command archive files: 138
+Command IDs represented: 71
+PAIR COUNT 001: 1 file(s): CMD-001-baseline-environment.txt
+PAIR COUNT 002: 1 file(s): CMD-002-repository-docker-inspection.txt
+PAIR COUNT 003: 1 file(s): CMD-003-git-identity.txt
+PAIR COUNT 006: 1 file(s): CMD-006-documentation-verification.txt
+PAIR COUNT 007: 1 file(s): CMD-007-documentation-verification.txt
+PAIR COUNT 022: 3 file(s): CMD-022-dev-chain-runtime.log, CMD-022-start-isolated-dev-chain.sh, CMD-022-start-isolated-dev-chain.txt
+Unexpected command IDs (expected 008-073):
+  001: CMD-001-baseline-environment.txt
+  002: CMD-002-repository-docker-inspection.txt
+  003: CMD-003-git-identity.txt
+  006: CMD-006-documentation-verification.txt
+  007: CMD-007-documentation-verification.txt
+Sensitive-pattern scan (filename and category only):
+  CMD-025-start-dev-node.sh:12: unredacted_BLS_assignment
+  CMD-027-retry-dev-node.sh:11: unredacted_BLS_assignment
+  CMD-033-enable-dev-http-rpc.sh:13: unredacted_BLS_assignment
+  CMD-034-correct-rpc-port-mapping.sh:13: unredacted_BLS_assignment
+  CMD-062-redact-passphrase-outputs.sh:41: unredacted_BLS_assignment

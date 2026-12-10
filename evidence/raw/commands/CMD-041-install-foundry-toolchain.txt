@@ -1,0 +1,46 @@
+
+.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx
+
+ ╔═╗ ╔═╗ ╦ ╦ ╔╗╔ ╔╦╗ ╦═╗ ╦ ╦         Portable and modular toolkit
+ ╠╣  ║ ║ ║ ║ ║║║  ║║ ╠╦╝ ╚╦╝    for Ethereum Application Development
+ ╚   ╚═╝ ╚═╝ ╝╚╝ ═╩╝ ╩╚═  ╩                 written in Rust.
+
+.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx
+
+Repo       : https://github.com/foundry-rs/foundry
+Book       : https://book.getfoundry.sh/
+Chat       : https://t.me/foundry_rs/
+Support    : https://t.me/foundry_support/
+Contribute : https://github.com/foundry-rs/foundry/blob/HEAD/CONTRIBUTING.md
+
+.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx.xOx
+
+foundryup: fetching latest release tag from foundry-rs/foundry...
+foundryup: resolved release tag: v1.10.1
+foundryup: installing foundry (version v1.10.1, tag v1.10.1)
+foundryup: checking if forge, cast, anvil, chisel, solar for v1.10.1 version are already installed
+foundryup: found attestation for v1.10.1 version, downloading attestation artifact, checking...
+foundryup: Sigstore bundle verified ✓
+foundryup: version v1.10.1 is not installed, downloading binaries
+foundryup: downloading foundry_v1.10.1_linux_amd64.tar.gz
+foundryup: foundry_v1.10.1_linux_amd64.tar.gz verified ✓
+foundryup: verifying downloaded binaries against the attestation file
+foundryup: forge verified ✓
+foundryup: cast verified ✓
+foundryup: anvil verified ✓
+foundryup: chisel verified ✓
+foundryup: solar verified ✓
+foundryup: downloading manpages
+foundryup: use - forge 1.10.1 (7c15a1dd0c 2026-11-26T19:16:30.033872644Z)
+foundryup: use - cast 1.10.1 (7c15a1dd0c 2026-11-26T19:16:30.033872644Z)
+foundryup: use - anvil 1.10.1 (7c15a1dd0c 2026-11-26T19:16:30.033872644Z)
+foundryup: use - chisel 1.10.1 (7c15a1dd0c 2026-11-26T19:16:30.033872644Z)
+foundryup: use - solar 0.3.1+commit.a849fe3d
+foundryup: done!
+foundryup: foundryup is up to date.
+
+=== CAST VERSION ===
+cast Version: 1.10.1
+Commit SHA: 7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378
+Build Timestamp: 2026-11-26T19:16:30.033872644Z (1795720590)
+Build Profile: build

@@ -1,0 +1,11 @@
+CMD-016-dev-account-keytool-inspection.txt: redacted 0 assignment(s); original preserved locally
+CMD-048-compose-safety-check.txt: redacted 0 assignment(s); original preserved locally
+CMD-056-compose-secret-review.txt: redacted 2 assignment(s); original preserved locally
+
+=== REDACTION CHECK ===
+evidence/raw/commands/CMD-016-dev-account-keytool-inspection.txt:28:            - RL_BLS_PASSPHRASE=<REDACTED>
+evidence/raw/commands/CMD-048-compose-safety-check.txt:6:29:            - RL_BLS_PASSPHRASE=<REDACTED>
+evidence/raw/commands/CMD-048-compose-safety-check.txt:14:55:            - RL_BLS_PASSPHRASE=<REDACTED>
+evidence/raw/commands/CMD-056-compose-secret-review.txt:2:RL_BLS_PASSPHRASE=<REDACTED>
+evidence/raw/commands/CMD-056-compose-secret-review.txt:7:RL_BLS_PASSPHRASE=<REDACTED>
+Review required: possible unredacted assignment remains.

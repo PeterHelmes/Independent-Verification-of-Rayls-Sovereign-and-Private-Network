@@ -1,0 +1,13 @@
+Normalized whitespace: CMD-017-dev-and-key-generation-help.txt
+Normalized whitespace: CMD-018-focused-signer-check.txt
+Normalized whitespace: CMD-022-dev-chain-runtime.log
+Normalized whitespace: CMD-022-start-isolated-dev-chain.txt
+Normalized whitespace: CMD-024-docker-network.txt
+Normalized whitespace: CMD-028-compare-rpc-endpoints.txt
+Normalized whitespace: CMD-031-dev-rpc-flags.txt
+Normalized whitespace: CMD-032-http-bind-options.txt
+Normalized whitespace: CMD-038-dev-signer-options.txt
+Normalized whitespace: CMD-040-install-foundry.txt
+Normalized whitespace: CMD-047-resume-persistence-check.txt
+Normalized whitespace: CMD-078-final-register-and-status-check.txt
+FILES NORMALIZED: 12

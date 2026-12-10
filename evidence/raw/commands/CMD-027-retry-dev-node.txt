@@ -1,0 +1,16 @@
+b9d679aa3d94eaa47564c5e6d65ff889a9a82b4adc8862c293a1423d09d2aa9c
+
+=== STATUS ===
+rayls-experiment-01-dev Up 8 seconds
+
+=== LOG ===
+[2m2026-12-09T16:39:55.591294Z[0m [32m INFO[0m finalizing output — updating head + notifications [3mfirst[0m[2m=[0mSome(NumHash { number: 52, hash: 0x344cb64945935a56815a9f6ff3d9f2e94ea36a1c6eb349c25ce6f2a9e151815c }) [3mlast[0m[2m=[0mSome(NumHash { number: 52, hash: 0x344cb64945935a56815a9f6ff3d9f2e94ea36a1c6eb349c25ce6f2a9e151815c }) [3mcount[0m[2m=[0m1
+[2m2026-12-09T16:39:55.591380Z[0m [32m INFO[0m canonical head for epoch 0 round 104: 52 - 0x344cb64945935a56815a9f6ff3d9f2e94ea36a1c6eb349c25ce6f2a9e151815c, txs: 0
+[2m2026-12-09T16:39:55.591446Z[0m [32m INFO[0m output executed [3mcame_from[0m[2m=[0mdetect_epoch_boundary [3moutput_number[0m[2m=[0m52 [3moutput_ms[0m[2m=[0m0 [3mhead[0m[2m=[0m52
+[2m2026-12-09T16:39:55.714814Z[0m [33m WARN[0m max delay interval expired for round 105 [3minterval[0m[2m=[0m250ms
+[2m2026-12-09T16:39:55.715022Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0m59ZdyUvPTghfbTUwMwzhkAazkYRMaH3PNMHXcNXS4Tgm [3mround[0m[2m=[0m106
+[2m2026-12-09T16:39:55.716675Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0mFnF99SwWRbzxui8jaCj8d5BNRBECqmUgbUBXGPXnb6CQ [3mround[0m[2m=[0m107
+[2m2026-12-09T16:39:55.718885Z[0m [32m INFO[0m block built [3mblock_num[0m[2m=[0m53 [3mbatch_digest[0m[2m=[0m0x0000000000000000000000000000000000000000000000000000000000000000 [3mtier[0m[2m=[0m"sparse" [3mlocal_chain_len[0m[2m=[0m0 [3mancestor_ms[0m[2m=[0m0 [3mfinish_ms[0m[2m=[0m0
+[2m2026-12-09T16:39:55.719009Z[0m [32m INFO[0m finalizing output — updating head + notifications [3mfirst[0m[2m=[0mSome(NumHash { number: 53, hash: 0xeade6cb246dd84d581de0c7e46448816863041a86517ab89205d551d1c7b7df0 }) [3mlast[0m[2m=[0mSome(NumHash { number: 53, hash: 0xeade6cb246dd84d581de0c7e46448816863041a86517ab89205d551d1c7b7df0 }) [3mcount[0m[2m=[0m1
+[2m2026-12-09T16:39:55.719053Z[0m [32m INFO[0m canonical head for epoch 0 round 106: 53 - 0xeade6cb246dd84d581de0c7e46448816863041a86517ab89205d551d1c7b7df0, txs: 0
+[2m2026-12-09T16:39:55.719085Z[0m [32m INFO[0m output executed [3mcame_from[0m[2m=[0mdetect_epoch_boundary [3moutput_number[0m[2m=[0m53 [3moutput_ms[0m[2m=[0m0 [3mhead[0m[2m=[0m53

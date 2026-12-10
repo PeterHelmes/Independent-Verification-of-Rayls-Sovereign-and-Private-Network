@@ -1,0 +1,5 @@
+File size: 433 bytes
+Line count: 11
+credential-like assignments: 0 match(es)
+RPC URL with embedded credentials: 0 match(es)
+environment-file references: 0 match(es)

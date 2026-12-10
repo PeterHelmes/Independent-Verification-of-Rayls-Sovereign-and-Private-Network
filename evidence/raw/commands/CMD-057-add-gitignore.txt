@@ -1,0 +1,9 @@
+Created .gitignore.
+.gitignore:2:.env	.env
+.gitignore:3:.env.*	.env.local
+.gitignore:17:node_modules/	node_modules/
+.gitignore:20:out/	out/
+.gitignore:21:cache/	cache/
+
+Evidence archive remains unignored:
+evidence/raw/commands/CMD-056-compose-secret-review.txt

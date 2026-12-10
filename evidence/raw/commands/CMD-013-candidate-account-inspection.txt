@@ -1,0 +1,12 @@
+
+=== JSON-RPC: eth_getBalance ===
+{"jsonrpc":"2.0","id":1,"result":"0x33b2e3c9fd0803ce8000000"}
+HTTP_STATUS=200
+
+=== JSON-RPC: eth_getTransactionCount ===
+{"jsonrpc":"2.0","id":1,"result":"0x5"}
+HTTP_STATUS=200
+
+=== JSON-RPC: eth_getCode ===
+{"jsonrpc":"2.0","id":1,"result":"0x"}
+HTTP_STATUS=200

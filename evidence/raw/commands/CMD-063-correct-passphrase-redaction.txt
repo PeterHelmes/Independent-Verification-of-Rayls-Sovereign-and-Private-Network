@@ -1,0 +1,8 @@
+CMD-016-dev-account-keytool-inspection.txt: redacted 1 assignment(s)
+CMD-048-compose-safety-check.txt: redacted 0 assignment(s)
+CMD-056-compose-secret-review.txt: redacted 2 assignment(s)
+
+=== VALUE LEAK CHECK ===
+CMD-016-dev-account-keytool-inspection.txt: no literal passphrase found
+CMD-048-compose-safety-check.txt: VALUE FOUND
+CMD-056-compose-secret-review.txt: no literal passphrase found

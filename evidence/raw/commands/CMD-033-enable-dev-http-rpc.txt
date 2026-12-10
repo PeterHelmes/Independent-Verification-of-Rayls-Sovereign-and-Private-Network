@@ -1,0 +1,14 @@
+rayls-experiment-01-dev
+92b2e66f53074ec8c4e6d1a09c6f41d30e2444598595ef7c9bcbf48f53ba52f6
+
+=== STATUS ===
+
+=== RECENT LOG ===
+[2m2026-12-09T16:43:40.106255Z[0m [32m INFO[0m Ending MemDB metrics thread
+Error: RPC failed: address 0.0.0.0:8546 (HTTP-RPC server) is already in use (os error 98). Choose a different port using --http.port
+
+Caused by:
+    address 0.0.0.0:8546 (HTTP-RPC server) is already in use (os error 98). Choose a different port using --http.port
+
+Location:
+    /usr/src/rayls-network/crates/middleware/orchestrator/src/engine/node_inner.rs:232:26

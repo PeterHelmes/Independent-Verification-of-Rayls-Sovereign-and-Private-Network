@@ -1,0 +1,1 @@
+[2m2026-12-09T16:44:21.702927Z[0m [33m WARN[0m [1mexecute[0m[2m:[0m DEV MODE (1-validator network), chain-id 2017 — NOT FOR PRODUCTION.

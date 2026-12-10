@@ -1,0 +1,14 @@
+      --http
+          Enable the HTTP-RPC server
+
+      --http.addr <HTTP_ADDR>
+          Http server address to listen on
+
+          [default: 127.0.0.1]
+
+      --http.port <HTTP_PORT>
+          Http server port to listen on
+
+          [default: 8545]
+
+      --http.disable-compression

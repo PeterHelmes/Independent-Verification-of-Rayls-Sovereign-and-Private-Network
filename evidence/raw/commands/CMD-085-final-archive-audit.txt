@@ -1,0 +1,18 @@
+Command archive text files scanned: 162
+Unredacted assignment-pattern matches: 7
+MATCH: CMD-016-dev-account-keytool-inspection.txt
+MATCH: CMD-048-compose-safety-check.txt
+MATCH: CMD-056-compose-secret-review.txt
+MATCH: CMD-062-redact-passphrase-outputs.sh
+MATCH: CMD-062-redact-passphrase-outputs.txt
+MATCH: CMD-067-locate-redaction-diagnostic.txt
+MATCH: CMD-077-verify-redaction-and-archive.sh
+Archived shell scripts checked: 78
+Bash syntax errors: 0
+
+=== LOCAL FILE EXCLUSIONS ===
+.gitignore:35:docker-compose.yaml	docker-compose.yaml
+.gitignore:29:.local-evidence/	.local-evidence/CMD-062-originals
+
+=== WHITESPACE CHECK ===
+git diff --check exit: 0

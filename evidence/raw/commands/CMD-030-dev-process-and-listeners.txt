@@ -1,0 +1,17 @@
+=== PROCESS ===
+PID                 COMMAND
+23038               /usr/local/bin/rayls dev --instance 1 --datadir /home/nonroot/data --no-dashboard --http.port 8546
+
+=== LISTENING TCP PORTS ===
+
+=== RPC STARTUP / ERRORS ===
+[2m2026-12-09T16:41:36.508542Z[0m [32m INFO[0m output executed [3mcame_from[0m[2m=[0mdetect_epoch_boundary [3moutput_number[0m[2m=[0m736 [3moutput_ms[0m[2m=[0m0 [3mhead[0m[2m=[0m736
+[2m2026-12-09T16:41:37.785481Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0mBWfdgvux2xqMJ5nTBCqsA6MvooE4oZchPRWFVdCPxctH [3mround[0m[2m=[0m1491
+[2m2026-12-09T16:41:44.558540Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0m6zxqXkE73u1DamctYSgfiJP4RKBShEgBCJucEzTmbv2h [3mround[0m[2m=[0m1580
+[2m2026-12-09T16:41:47.638544Z[0m [32m INFO[0m finalizing output — updating head + notifications [3mfirst[0m[2m=[0mSome(NumHash { number: 811, hash: 0x1ac00f0bb7bfd0e7b0d492f5dfa700d9221c532ece81e43a4731ee406427e01a }) [3mlast[0m[2m=[0mSome(NumHash { number: 811, hash: 0x1ac00f0bb7bfd0e7b0d492f5dfa700d9221c532ece81e43a4731ee406427e01a }) [3mcount[0m[2m=[0m1
+[2m2026-12-09T16:41:51.854811Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0m2PjrFzL2s7mBnHhwVVsct5FQZfp2Fx8rS3VZFyUMfbYE [3mround[0m[2m=[0m1681
+[2m2026-12-09T16:41:53.391680Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0mCFFswhtTPK11LmJwsJXXhkJAHZ9j4ynoVPjJ1FdcjCMG [3mround[0m[2m=[0m1701
+[2m2026-12-09T16:41:55.307916Z[0m [32m INFO[0m finalizing output — updating head + notifications [3mfirst[0m[2m=[0mSome(NumHash { number: 862, hash: 0xb23a6427c3ed82585740d64b16bce4763f5acd0cdb948a238854587bdc42592e }) [3mlast[0m[2m=[0mSome(NumHash { number: 862, hash: 0xb23a6427c3ed82585740d64b16bce4763f5acd0cdb948a238854587bdc42592e }) [3mcount[0m[2m=[0m1
+[2m2026-12-09T16:41:55.307948Z[0m [32m INFO[0m canonical head for epoch 0 round 1724: 862 - 0xb23a6427c3ed82585740d64b16bce4763f5acd0cdb948a238854587bdc42592e, txs: 0
+[2m2026-12-09T16:42:01.068541Z[0m [32m INFO[0m spawning proposal task [3mauth[0m[2m=[0mAD7PmTfmmVyjSfVUQfabduCQramAq2M8fYmx5NBj9V5o [3mdigest[0m[2m=[0mDgTCGyqx8JZaGBQ4HzXa1ChXNKG5RNpFg3NyfGzxmUtD [3mround[0m[2m=[0m1805
+[2m2026-12-09T16:42:01.198540Z[0m [32m INFO[0m output executed [3mcame_from[0m[2m=[0mdetect_epoch_boundary [3moutput_number[0m[2m=[0m903 [3moutput_ms[0m[2m=[0m0 [3mhead[0m[2m=[0m903

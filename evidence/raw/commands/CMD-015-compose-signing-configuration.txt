@@ -1,0 +1,20 @@
+
+=== COMPOSE SERVICE AND IMAGE ===
+1:services:
+3:        image: public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+36:        image: public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+
+=== RPC AND SIGNING CONFIGURATION REFERENCES ===
+4:        command: /usr/local/bin/rayls node --datadir /home/nonroot/data --http --http.addr 0.0.0.0 --http.port 8545 --http.api all --full --storage.v2 --txpool.pending-max-count 50000 --txpool.pending-max-size 62144000 --txpool.basefee-max-count 50000 --txpool.basefee-max-size 1048556000 --txpool.queued-max-count 50000 --txpool.queued-max-size 1048556000 --txpool.max-pending-txns 50000 --txpool.max-new-txns 50000 --txpool.max-account-slots 50000 --txpool.gas-limit 999999999999 --txpool.max-tx-gas 999999999999 --txpool.max-tx-input-bytes 999999999999 --txpool.minimal-protocol-fee 0 --gpo.default-suggested-fee 0
+13:            - 127.0.0.1:8545:8545
+19:                - echo > /dev/tcp/127.0.0.1/8545
+46:              echo "[axyl-init] chain-id=$$RL_CHAIN_ID funded=$$RL_DEV_FUNDED_ACCOUNT datadir=$$DD"
+47:              rayls keytool generate validator --datadir "$$DD" --address "$$RL_DEV_FUNDED_ACCOUNT"
+48:              mkdir -p "$$DD/genesis/validators"
+49:              cp "$$DD/node-info.yaml" "$$DD/genesis/validators/validator.yaml"
+50:              rayls genesis --datadir "$$DD" --chain-id "$$RL_CHAIN_ID" --base-fee 0 --min-base-fee 0 --dev-funded-account "$$RL_DEV_FUNDED_ACCOUNT" --max-header-delay-ms 1000 --min-header-delay-ms 500 --epoch-duration-in-secs 60
+57:            - RL_CHAIN_ID=12345
+58:            - RL_DEV_FUNDED_ACCOUNT=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+
+=== COMPOSE CONFIGURATION VALIDATION ===
+Compose configuration is valid.

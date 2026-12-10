@@ -1,0 +1,25 @@
+Pairs checked: 61
+Incomplete: 0
+Syntax errors: 0
+
+=== PASSPHRASE LEAK SCAN ===
+PASS: no literal value in archived outputs
+
+=== DIFF CHECK ===
+PASS
+
+=== EXCLUSIONS ===
+Compose excluded
+Original backups excluded
+
+=== STATUS ===
+?? evidence/raw/commands/CMD-065-tighten-ignore-rules.sh
+?? evidence/raw/commands/CMD-065-tighten-ignore-rules.txt
+?? evidence/raw/commands/CMD-066-final-archive-audit.sh
+?? evidence/raw/commands/CMD-066-final-archive-audit.txt
+?? evidence/raw/commands/CMD-067-locate-redaction-diagnostic.sh
+?? evidence/raw/commands/CMD-067-locate-redaction-diagnostic.txt
+?? evidence/raw/commands/CMD-068-redact-diagnostic-output.sh
+?? evidence/raw/commands/CMD-068-redact-diagnostic-output.txt
+?? evidence/raw/commands/CMD-069-final-prestage-check.sh
+?? evidence/raw/commands/CMD-069-final-prestage-check.txt
