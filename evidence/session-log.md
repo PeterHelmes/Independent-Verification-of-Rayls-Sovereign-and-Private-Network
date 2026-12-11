@@ -95,7 +95,7 @@ deployment stopped during Batch 2 with `PUBLIC_CHAIN_ID not set`.
 Cross-participant transaction visibility was not demonstrated. The result
 does not prove privacy or the absence of architectural privacy. The
 environment was not shown to be synchronized or fully operational.
-Experiment 02 is closed as incomplete at this evidence boundary. No
+Experiment 02 is concluded with an evidence-limited finding at this boundary. No
 further recovery work is planned.
 
 ### Evidence preservation

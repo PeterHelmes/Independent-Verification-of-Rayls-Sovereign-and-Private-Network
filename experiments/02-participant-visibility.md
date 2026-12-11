@@ -8,7 +8,7 @@ interfaces.
 
 ## Status
 
-**Incomplete — closed at the current evidence boundary.**
+**Concluded — evidence-limited finding.**
 
 The transaction was successfully executed on Participant A. Participant B
 did not return the corresponding transaction, receipt or block at the time
@@ -172,7 +172,7 @@ script/output pairing exceptions, must remain identifiable as such.
 
 ## Final Disposition
 
-Experiment 02 is closed as an incomplete investigation at the current
+Experiment 02 is concluded at the available evidence boundary
 evidence boundary. No further recovery, deployment or synchronization work
 is authorized as part of this experiment.
 

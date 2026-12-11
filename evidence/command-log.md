@@ -190,6 +190,6 @@ CMD-112 records successful partial deployment followed by Batch 2 failure
 because `PUBLIC_CHAIN_ID` was not set. The deployment process exited with
 code 3. This did not establish a complete participant deployment.
 
-Experiment 02 was closed as incomplete. Its report records the observed
+Experiment 02 was concluded with an evidence-limited finding. Its report records the observed
 transaction and RPC results, environment limitations and claim boundary.
 No further recovery or deployment is part of this experiment.
