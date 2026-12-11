@@ -1,0 +1,80 @@
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+ Container rayls-experiment-02-postgres-1 Running 
+ Container rayls-experiment-02-nats-1 Running 
+ Container rayls-experiment-02-proofs-api-1 Running 
+ Container rayls-experiment-02-privacy-node-b-1 Running 
+ Container rayls-experiment-02-private-network-hub-1 Running 
+ Container rayls-experiment-02-certs-init-1 Starting 
+ Container rayls-experiment-02-privacy-node-a-init-1 Starting 
+ Container rayls-experiment-02-privacy-node-b-init-1 Starting 
+ Container rayls-experiment-02-certs-init-1 Started 
+ Container rayls-experiment-02-certs-init-1 Waiting 
+ Container rayls-experiment-02-privacy-node-a-init-1 Started 
+ Container rayls-experiment-02-privacy-node-a-init-1 Waiting 
+ Container rayls-experiment-02-privacy-node-b-init-1 Started 
+ Container rayls-experiment-02-privacy-node-b-init-1 Waiting 
+ Container rayls-experiment-02-certs-init-1 Exited 
+ Container rayls-experiment-02-privacy-node-a-init-1 Exited 
+ Container rayls-experiment-02-privacy-node-a-1 Starting 
+ Container rayls-experiment-02-privacy-node-a-1 Started 
+ Container rayls-experiment-02-privacy-node-b-init-1 Exited 
+ Container rayls-experiment-02-privacy-node-b-1 Waiting 
+ Container rayls-experiment-02-private-network-hub-1 Waiting 
+ Container rayls-experiment-02-proofs-api-1 Waiting 
+ Container rayls-experiment-02-privacy-node-a-1 Waiting 
+ Container rayls-experiment-02-proofs-api-1 Healthy 
+ Container rayls-experiment-02-private-network-hub-1 Healthy 
+ Container rayls-experiment-02-privacy-node-b-1 Healthy 
+ Container rayls-experiment-02-privacy-node-a-1 Healthy 
+ Container rayls-experiment-02-contracts-1 Starting 
+ Container rayls-experiment-02-contracts-1 Started 
+ Container rayls-experiment-02-certs-init-1 Waiting 
+ Container rayls-experiment-02-contracts-1 Waiting 
+ Container rayls-experiment-02-postgres-1 Waiting 
+ Container rayls-experiment-02-postgres-1 Waiting 
+ Container rayls-experiment-02-certs-init-1 Waiting 
+ Container rayls-experiment-02-contracts-1 Waiting 
+ Container rayls-experiment-02-certs-init-1 Waiting 
+ Container rayls-experiment-02-contracts-1 Waiting 
+ Container rayls-experiment-02-nats-1 Waiting 
+ Container rayls-experiment-02-postgres-1 Waiting 
+ Container rayls-experiment-02-certs-init-1 Waiting 
+ Container rayls-experiment-02-contracts-1 Waiting 
+ Container rayls-experiment-02-postgres-1 Waiting 
+ Container rayls-experiment-02-nats-1 Waiting 
+ Container rayls-experiment-02-postgres-1 Waiting 
+ Container rayls-experiment-02-certs-init-1 Waiting 
+ Container rayls-experiment-02-contracts-1 Waiting 
+ Container rayls-experiment-02-postgres-1 Healthy 
+ Container rayls-experiment-02-postgres-1 Healthy 
+ Container rayls-experiment-02-certs-init-1 Exited 
+ Container rayls-experiment-02-certs-init-1 Exited 
+ Container rayls-experiment-02-postgres-1 Healthy 
+ Container rayls-experiment-02-certs-init-1 Exited 
+ Container rayls-experiment-02-certs-init-1 Exited 
+ Container rayls-experiment-02-nats-1 Healthy 
+ Container rayls-experiment-02-postgres-1 Healthy 
+ Container rayls-experiment-02-certs-init-1 Exited 
+ Container rayls-experiment-02-postgres-1 Healthy 
+ Container rayls-experiment-02-nats-1 Healthy 
+ Container rayls-experiment-02-contracts-1 Error dependency contracts failed to start
+ Container rayls-experiment-02-contracts-1 Error dependency contracts failed to start
+ Container rayls-experiment-02-contracts-1 Error dependency contracts failed to start
+ Container rayls-experiment-02-contracts-1 Error dependency contracts failed to start
+ Container rayls-experiment-02-contracts-1 Error dependency contracts failed to start
+dependency failed to start: container rayls-experiment-02-contracts-1 exited (3)
+Error: failed to start services: exit status 1
+Usage:
+  rayls start [SERVICE...] [flags]
+
+Flags:
+  -h, --help   help for start
+

@@ -1,0 +1,63 @@
+=== RAYLS CLI ===
+Error: unknown flag: --version
+Usage:
+  rayls [flags]
+  rayls [command]
+
+Available Commands:
+  completion  Generate the autocompletion script for the specified shell
+  dev         Hack on a component with hot reload (relayer, contracts)
+  down        Stop and remove containers and networks
+  help        Help about any command
+  info        Display system and environment information
+  init        Spin up a local Axyl privacy node bridged to a public chain
+  logs        View log output from services
+  ps          List containers for the Rayls stack
+  start       Start services
+  stats       Get docker stats
+  stop        Stop services
+  update      Manage CLI updates
+  verify      Verify the environment or execute a command in the contracts container
+  version     Show version information
+  watch       Hot reload: sync saves into dev-mode components (docker compose watch)
+
+Flags:
+  -h, --help     help for rayls
+  -t, --toggle   Help message for toggle
+
+Use "rayls [command] --help" for more information about a command.
+
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Usage:
+  rayls init [flags]
+
+Flags:
+      --blockscout string     Comma-separated list of nodes to enable Blockscout for (e.g. 'a,b,c'). Defaults to every participant; use this to narrow the set, or --no-blockscout to disable.
+      --full                  Bring up the full multi-participant demo stack (Private Network Hub, governance, multiple privacy nodes). Combine with --members and/or --public-chain.
+  -h, --help                  help for init
+      --local rayls dev       Dev mode: build Rayls components (kos/CTS, pubrelayer, contracts) from source inside Docker — pinned git contexts by default, local checkouts via rayls dev — instead of pulling images from ECR. Also defaults --public-chain to 'local', making the stack fully self-contained.
+      --members int           Number of privacy node participants: 2-6 with --full, 1-6 for the hub-less default (default 1 there). Ignored on hub-carrying lean stacks. (default 2)
+      --monitoring            Enable monitoring stack (Grafana, Loki, Tempo, Prometheus)
+      --no-blockscout         Disable the per-node Blockscout explorers (they run for every participant by default).
+      --no-pull up            Skip the image pull step; up fetches only missing images. Use to keep a locally-built image (e.g. a custom contracts build) instead of overwriting it from ECR.
+      --privacy-node-only     Run just a single Axyl privacy node, with no bridge or surrounding services. Ignores other flags.
+      --public-chain string   Public chain preset to bridge to: 'local' (an Axyl public chain inside the stack) or 'rayls-testnet'. Defaults: lean stacks get 'local' with --local and 'rayls-testnet' otherwise; --full --local gets 'local' (the 3.0.1 source deploy requires a public chain). Only --full with pulled images runs without one.
+      --with-hub              Include the Private Network Hub (PNH) in the default (lean) stack: PNH plus the private relayer and proofs-api (PN<->PNH messaging, Enygma). Hub-less is the default topology for both pulled-image and --local stacks; --full always includes the full hub (plus governance).
+
+
+=== EXISTING CONTAINERS ===
+NAMES                                                                                   STATUS                     PORTS
+rayls-experiment-01-dev                                                                 Exited (255) 8 hours ago   127.0.0.1:8546->8545/tcp
+independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1        Up 22 minutes (healthy)    127.0.0.1:8545->8545/tcp
+independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-init-1   Exited (0) 14 hours ago    
+
+=== DOCKER RESOURCE SUMMARY ===
+Docker server: 29.9.2-2

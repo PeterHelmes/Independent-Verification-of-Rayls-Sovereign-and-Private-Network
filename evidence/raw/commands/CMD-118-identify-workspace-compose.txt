@@ -1,0 +1,36 @@
+=== COMPOSE PROJECT AND SERVICES ===
+1:services:
+
+=== POSTGRES CONFIGURATION REFERENCES ===
+
+=== GIT WORKTREE STATUS ===
+?? evidence/raw/commands/CMD-101-focused-final-check.txt
+?? evidence/raw/commands/CMD-102-inspect-experiment-02-readiness.sh
+?? evidence/raw/commands/CMD-102-inspect-experiment-02-readiness.txt
+?? evidence/raw/commands/CMD-103-identify-existing-rayls-stack.sh
+?? evidence/raw/commands/CMD-103-identify-existing-rayls-stack.txt
+?? evidence/raw/commands/CMD-104-inspect-compose-topology.sh
+?? evidence/raw/commands/CMD-104-inspect-compose-topology.txt
+?? evidence/raw/commands/CMD-105-record-original-node-baseline.sh
+?? evidence/raw/commands/CMD-105-record-original-node-baseline.txt
+?? evidence/raw/commands/CMD-106-stop-original-node.sh
+?? evidence/raw/commands/CMD-106-stop-original-node.txt
+?? evidence/raw/commands/CMD-107-check-isolated-stack-readiness.sh
+?? evidence/raw/commands/CMD-107-check-isolated-stack-readiness.txt
+?? evidence/raw/commands/CMD-108-initialize-experiment-02.sh
+?? evidence/raw/commands/CMD-108-initialize-experiment-02.txt
+?? evidence/raw/commands/CMD-110-start-experiment-02.txt
+?? evidence/raw/commands/CMD-112-inspect-contracts-failure.sh
+?? evidence/raw/commands/CMD-112-inspect-contracts-failure.txt
+?? evidence/raw/commands/CMD-113-inspect-public-chain-config.sh
+?? evidence/raw/commands/CMD-113-inspect-public-chain-config.txt
+?? evidence/raw/commands/CMD-114-check-experiment-02-state.sh
+?? evidence/raw/commands/CMD-114-check-experiment-02-state.txt
+?? evidence/raw/commands/CMD-115-check-experiment-02-recovery.sh
+?? evidence/raw/commands/CMD-115-check-experiment-02-recovery.txt
+?? evidence/raw/commands/CMD-116-inspect-compose-recovery.sh
+?? evidence/raw/commands/CMD-116-inspect-compose-recovery.txt
+?? evidence/raw/commands/CMD-117-locate-compose-and-init-files.sh
+?? evidence/raw/commands/CMD-117-locate-compose-and-init-files.txt
+?? evidence/raw/commands/CMD-118-identify-workspace-compose.sh
+?? evidence/raw/commands/CMD-118-identify-workspace-compose.txt

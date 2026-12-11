@@ -1,0 +1,25 @@
+=== ORIGINAL NODE RPC BASELINE ===
+eth_chainId: 0x3039
+eth_blockNumber: 0x3ff4
+
+=== ORIGINAL CONTAINER AND VOLUME MOUNT ===
+Container=/independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 ID=f1f1c027253a4c45dcd60633609b0630a955ee754250d8008ae72158cb07b849 Status=running
+Mount: independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data -> /home/nonroot/data (type=volume)
+
+=== PERSISTENT VOLUME DETAILS ===
+[
+    {
+        "CreatedAt": "2026-12-09T16:27:15Z",
+        "Driver": "local",
+        "Labels": {
+            "com.docker.compose.config-hash": "f82265e15ab93ec39f292497f8a4cff87dddb1ce0a61ebee220c190c46f89b34",
+            "com.docker.compose.project": "independent-verification-of-rayls-sovereign-and-private-network",
+            "com.docker.compose.version": "5.6.1",
+            "com.docker.compose.volume": "privacy-node-a-data"
+        },
+        "Mountpoint": "/var/lib/docker/volumes/independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data/_data",
+        "Name": "independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

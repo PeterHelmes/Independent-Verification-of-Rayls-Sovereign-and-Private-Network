@@ -1,0 +1,2 @@
+=== VERIFY POSTGRES INIT PATH ===
+rmdir: failed to remove 'docker-init/postgres-init.sh': Permission denied

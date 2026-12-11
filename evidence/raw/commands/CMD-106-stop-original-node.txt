@@ -1,0 +1,10 @@
+=== STOP ORIGINAL PRIVACY NODE A ===
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Stopping 
+ Container independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Stopped 
+
+=== VERIFY ORIGINAL CONTAINER STATUS ===
+NAMES                                                                              STATUS                              PORTS
+independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1   Exited (0) Less than a second ago   
+
+=== VERIFY PERSISTENT VOLUME STILL EXISTS ===
+Volume=independent-verification-of-rayls-sovereign-and-private-network_privacy-node-a-data Driver=local

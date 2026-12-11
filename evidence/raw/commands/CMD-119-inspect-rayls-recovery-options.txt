@@ -1,0 +1,88 @@
+=== RAYLS CLI VERSION ===
+Error: unknown flag: --version
+Usage:
+  rayls [flags]
+  rayls [command]
+
+Available Commands:
+  completion  Generate the autocompletion script for the specified shell
+  dev         Hack on a component with hot reload (relayer, contracts)
+  down        Stop and remove containers and networks
+  help        Help about any command
+  info        Display system and environment information
+  init        Spin up a local Axyl privacy node bridged to a public chain
+  logs        View log output from services
+  ps          List containers for the Rayls stack
+  start       Start services
+  stats       Get docker stats
+  stop        Stop services
+  update      Manage CLI updates
+  verify      Verify the environment or execute a command in the contracts container
+  version     Show version information
+  watch       Hot reload: sync saves into dev-mode components (docker compose watch)
+
+Flags:
+  -h, --help     help for rayls
+  -t, --toggle   Help message for toggle
+
+Use "rayls [command] --help" for more information about a command.
+
+
+=== RAYLS CLI COMMANDS ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Usage:
+  rayls [flags]
+  rayls [command]
+
+Available Commands:
+  completion  Generate the autocompletion script for the specified shell
+  dev         Hack on a component with hot reload (relayer, contracts)
+  down        Stop and remove containers and networks
+  help        Help about any command
+  info        Display system and environment information
+  init        Spin up a local Axyl privacy node bridged to a public chain
+  logs        View log output from services
+  ps          List containers for the Rayls stack
+  start       Start services
+  stats       Get docker stats
+  stop        Stop services
+  update      Manage CLI updates
+  verify      Verify the environment or execute a command in the contracts container
+  version     Show version information
+  watch       Hot reload: sync saves into dev-mode components (docker compose watch)
+
+Flags:
+  -h, --help     help for rayls
+  -t, --toggle   Help message for toggle
+
+Use "rayls [command] --help" for more information about a command.
+
+
+=== RAYLS START HELP ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Usage:
+  rayls start [SERVICE...] [flags]
+
+Flags:
+  -h, --help   help for start
+
+
+=== SURVIVING EXPERIMENT INITIALIZATION FILES ===
+d /tmp/rayls-experiment-02/docker-init
+d /tmp/rayls-experiment-02/docker-init/postgres-init.sh

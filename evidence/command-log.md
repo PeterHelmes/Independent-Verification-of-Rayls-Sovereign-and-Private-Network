@@ -166,3 +166,30 @@ These checks are scoped to the files and patterns described in the individual au
 - CMD-082 verified CMD-075 syntax, found zero matching literal assignments in the scanned command archive scripts and text outputs, and reported zero syntax errors across 75 archived shell scripts.
 
 The CMD-080 through CMD-082 checks are limited to their documented command archive scope and matching pattern. They do not constitute a comprehensive repository-wide secrets audit.
+
+## Experiment 02 — Participant visibility investigation
+
+The following archived records document the Experiment 02 setup, execution,
+inspection and closeout activity:
+
+- CMD-101: focused final check.
+- CMD-102–CMD-104: readiness, existing stack and Compose topology inspection.
+- CMD-105: original node baseline.
+- CMD-106–CMD-107: original node stop and isolated-stack readiness check.
+- CMD-108: Experiment 02 initialization.
+- CMD-110: Experiment 02 start output; no matching script is archived.
+- CMD-112–CMD-113: deployment failure and public-chain configuration inspection.
+- CMD-114–CMD-120: state, recovery, Compose, file-location and environment inspections.
+- CMD-121: Compose regeneration attempt.
+
+CMD-109 and CMD-111 are not present in the supplied archive listing.
+CMD-110 has an output file but no matching script. These gaps are retained
+as archive limitations rather than reconstructed.
+
+CMD-112 records successful partial deployment followed by Batch 2 failure
+because `PUBLIC_CHAIN_ID` was not set. The deployment process exited with
+code 3. This did not establish a complete participant deployment.
+
+Experiment 02 was closed as incomplete. Its report records the observed
+transaction and RPC results, environment limitations and claim boundary.
+No further recovery or deployment is part of this experiment.

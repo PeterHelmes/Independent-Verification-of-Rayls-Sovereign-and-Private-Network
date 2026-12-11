@@ -1,0 +1,43 @@
+=== RAYLS VERSION ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Rayls CLI v2.1.0
+Commit: b6d190c
+Built: 2026-08-21T15:21:49Z
+
+=== RAYLS ENVIRONMENT INFO ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Docker Compose version detected: Compose v2
+
+=== RAYLS STACK STATUS ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+NAME                                                                               IMAGE                                                          COMMAND                  SERVICE          CREATED        STATUS                    PORTS
+independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1   public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest   "/usr/local/bin/rayl…"   privacy-node-a   14 hours ago   Up 22 minutes (healthy)   127.0.0.1:8545->8545/tcp
+
+
+=== EXISTING CONTAINER PROJECT IDENTITY ===
+Container=/independent-verification-of-rayls-sovereign-and-private-network-privacy-node-a-1 Project=independent-verification-of-rayls-sovereign-and-private-network WorkingDir=/workspaces/Independent-Verification-of-Rayls-Sovereign-and-Private-Network ComposeFiles=/workspaces/Independent-Verification-of-Rayls-Sovereign-and-Private-Network/docker-compose.yaml
+Container=/rayls-experiment-01-dev Project= WorkingDir= ComposeFiles=

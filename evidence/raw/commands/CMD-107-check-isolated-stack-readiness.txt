@@ -1,0 +1,27 @@
+=== PROPOSED EXPERIMENT DIRECTORY ===
+/tmp/rayls-experiment-02
+No existing Compose file
+
+=== AVAILABLE DISK ===
+Filesystem      Size  Used Avail Use% Mounted on
+overlay          32G   13G   18G  41% /
+/dev/sda1        44G  2.6G   40G   7% /tmp
+
+=== AVAILABLE MEMORY ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.8Gi       2.0Gi       258Mi        65Mi       5.8Gi       5.7Gi
+Swap:             0B          0B          0B
+
+=== RELEVANT PORT AVAILABILITY ===
+8545: available
+8546: available
+3445: available
+9000: available
+9001: available
+8080: available
+8081: available
+8090: available
+8091: available
+9100: available
+3003: available
+8181: available

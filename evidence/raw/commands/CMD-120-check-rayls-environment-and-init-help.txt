@@ -1,0 +1,52 @@
+=== RAYLS CLI VERSION ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Rayls CLI v2.1.0
+Commit: b6d190c
+Built: 2026-08-21T15:21:49Z
+
+=== RAYLS ENVIRONMENT INFORMATION ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Docker Compose version detected: Compose v2
+
+=== RAYLS INIT OPTIONS ===
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+Usage:
+  rayls init [flags]
+
+Flags:
+      --blockscout string     Comma-separated list of nodes to enable Blockscout for (e.g. 'a,b,c'). Defaults to every participant; use this to narrow the set, or --no-blockscout to disable.
+      --full                  Bring up the full multi-participant demo stack (Private Network Hub, governance, multiple privacy nodes). Combine with --members and/or --public-chain.
+  -h, --help                  help for init
+      --local rayls dev       Dev mode: build Rayls components (kos/CTS, pubrelayer, contracts) from source inside Docker — pinned git contexts by default, local checkouts via rayls dev — instead of pulling images from ECR. Also defaults --public-chain to 'local', making the stack fully self-contained.
+      --members int           Number of privacy node participants: 2-6 with --full, 1-6 for the hub-less default (default 1 there). Ignored on hub-carrying lean stacks. (default 2)
+      --monitoring            Enable monitoring stack (Grafana, Loki, Tempo, Prometheus)
+      --no-blockscout         Disable the per-node Blockscout explorers (they run for every participant by default).
+      --no-pull up            Skip the image pull step; up fetches only missing images. Use to keep a locally-built image (e.g. a custom contracts build) instead of overwriting it from ECR.
+      --privacy-node-only     Run just a single Axyl privacy node, with no bridge or surrounding services. Ignores other flags.
+      --public-chain string   Public chain preset to bridge to: 'local' (an Axyl public chain inside the stack) or 'rayls-testnet'. Defaults: lean stacks get 'local' with --local and 'rayls-testnet' otherwise; --full --local gets 'local' (the 3.0.1 source deploy requires a public chain). Only --full with pulled images runs without one.
+      --with-hub              Include the Private Network Hub (PNH) in the default (lean) stack: PNH plus the private relayer and proofs-api (PN<->PNH messaging, Enygma). Hub-less is the default topology for both pulled-image and --local stacks; --full always includes the full hub (plus governance).
+

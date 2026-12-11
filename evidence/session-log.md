@@ -70,3 +70,38 @@ The audit is limited to its documented file scope and patterns. The repository h
 
 ### Final sensitive-pattern audit
 CMD-080 through CMD-082 completed the final command-archive review. CMD-075 was rewritten to avoid embedding the complete sensitive assignment token. CMD-082 reported zero matches for the scanned assignment pattern and zero Bash syntax errors across 75 archived scripts. This remains a scoped check, not a comprehensive repository-wide secrets audit. Staging and commit review remain outstanding.
+
+## 2026-12-10 — Session 003: Participant visibility investigation
+
+### Objective and execution
+Experiment 02 compared transaction, receipt and block retrieval through
+Participant A and Participant B RPC interfaces. A 1 wei transaction was
+successfully executed on Participant A. Participant A returned the
+transaction, receipt and containing block. Participant B returned null
+for the transaction, receipt and corresponding block queries.
+
+### Environment limitations
+The preserved CMD-108 initialization transcript records a host RPC port
+conflict on `127.0.0.1:8545`, followed by a failed stack-start attempt.
+CMD-105 records chain ID `0x3039` for the original single-node baseline;
+it does not establish either Experiment 02 participant's chain ID. The
+preserved Experiment 02 evidence does not establish participant chain IDs
+or genesis-file hashes. Both nodes reported zero peers. Participant B was
+substantially behind Participant A and its logs recorded consensus/
+execution lag, failed gossip publication and isolation. The contracts
+deployment stopped during Batch 2 with `PUBLIC_CHAIN_ID not set`.
+
+### Disposition
+Cross-participant transaction visibility was not demonstrated. The result
+does not prove privacy or the absence of architectural privacy. The
+environment was not shown to be synchronized or fully operational.
+Experiment 02 is closed as incomplete at this evidence boundary. No
+further recovery work is planned.
+
+### Evidence preservation
+Experiment 02 command records CMD-101 through CMD-121 are present with
+documented numbering and pairing exceptions in the command archive.
+The Experiment 02 report is recorded in
+`experiments/02-participant-visibility.md`. RPC observations are based on
+archived command transcripts; a separately structured raw JSON-RPC
+capture bundle was not established.

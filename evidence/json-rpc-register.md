@@ -56,3 +56,38 @@ Transaction hash: `0xdc8b2e0d48ae6db0d4e6df2dd1fb433abd0af6346e6bb11eea0f9b563a2
 Block hash: `0x92625e0e479bb6f2f2136c23c29fccf90ae00c182b52b8da88ba9659271036dc`.
 
 These observations concern the local development instance only. A separate raw JSON-RPC capture with request, response, timestamp and endpoint identifier should be added if a formal capture bundle is required. No RPC credentials or private endpoint URLs should be committed.
+
+## Experiment 02 — Participant visibility observations
+
+The following observations are recorded from the archived command
+transcripts. They are not a separately structured raw JSON-RPC capture
+bundle. Individual request/response timestamps and endpoint identifiers
+must not be inferred where they are not preserved in the transcripts.
+
+| Observation | Participant A | Participant B | Interpretation |
+|---|---|---|---|
+| Chain ID | Not independently established in the preserved Experiment 02 RPC output | Not independently established in the preserved Experiment 02 RPC output | No participant-to-participant chain-ID comparison claimed |
+| Transaction lookup | Transaction returned | `null` | Not visible through B at observation time |
+| Receipt lookup | Receipt returned | `null` | Not visible through B at observation time |
+| Corresponding block lookup | Block returned | `null` | Not visible through B at observation time |
+| `eth_syncing` | `false` | `false` | Does not establish synchronization between participants |
+| `net_peerCount` | `0` | `0` | No connected peers reported by either participant |
+
+Transaction hash:
+`0x71bfb43265647f26db93519fb418f0c3b3f2e298e2f8b8fcc29263113aca002c`
+
+Block number: `14425` (`0x3859`).
+
+Block hash:
+`0x09f2705f766b072ab80703841af4509a5e211906912232235e8cb0cc6e4f9d06`
+
+The observations are inconclusive regarding architectural privacy because
+participant synchronization, peer connectivity and complete deployment
+were not established. See `../experiments/02-participant-visibility.md`.
+
+
+Chain-ID evidence qualification: `CMD-105` records `0x3039` for the
+original node baseline. The `unknown-12346.json` manifest filename in
+`CMD-112` is not treated as a substitute for a participant's direct
+`eth_chainId` response. The Experiment 02 participant chain IDs are
+therefore left unverified in this register.

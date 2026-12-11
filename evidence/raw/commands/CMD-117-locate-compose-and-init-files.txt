@@ -1,0 +1,13 @@
+=== COMPOSE FILES IN WORKSPACES ===
+/workspaces/Independent-Verification-of-Rayls-Sovereign-and-Private-Network/docker-compose.yaml
+
+=== COMPOSE FILES IN TEMPORARY AREA ===
+
+=== SURVIVING INITIALIZATION DIRECTORY ===
+total 12
+drwxr-xr-x+ 3 root root 4096 Dec 10 11:53 .
+drwxr-xr-x+ 3 root root 4096 Dec 10 11:53 ..
+drwxr-xr-x+ 2 root root 4096 Dec 10 11:53 postgres-init.sh
+
+=== POSTGRES MOUNT CONFIGURATION ===
+[{"Type":"bind","Source":"/tmp/rayls-experiment-02/docker-init/postgres-init.sh","Destination":"/docker-entrypoint-initdb.d/postgres-init.sh","Mode":"ro","RW":false,"Propagation":"rprivate"},{"Type":"volume","Name":"rayls-experiment-02_postgres-data","Source":"/var/lib/docker/volumes/rayls-experiment-02_postgres-data/_data","Destination":"/var/lib/postgresql/data","Driver":"local","Mode":"rw","RW":true,"Propagation":""}]

@@ -1,0 +1,26 @@
+=== EXPERIMENT DIRECTORY ===
+total 12
+drwxr-xr-x+ 3 root root 4096 Dec 10 11:53 .
+drwxr-xrwt+ 5 root root 4096 Dec 10 11:57 ..
+drwxr-xr-x+ 3 root root 4096 Dec 10 11:53 docker-init
+
+=== RETAINED EXPERIMENT 2 CONTAINERS ===
+NAMES                                       STATUS                       IMAGE
+rayls-experiment-02-relayer-b-1             Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest
+rayls-experiment-02-audit-explorer-1        Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-audit-explorer:latest
+rayls-experiment-02-relayer-a-1             Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-relayer:latest
+rayls-experiment-02-governance-flagger-1    Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-flagger:latest
+rayls-experiment-02-governance-listener-1   Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-listener:latest
+rayls-experiment-02-governance-api-1        Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-governance-api:latest
+rayls-experiment-02-kos-b-1                 Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest
+rayls-experiment-02-kos-a-1                 Created                      public.ecr.aws/w0k9o1t3/rayls-demo/rayls-kos:latest
+rayls-experiment-02-contracts-1             Exited (3) 5 hours ago       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-contracts:latest
+rayls-experiment-02-nats-1                  Up 4 minutes (healthy)       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-nats:latest
+rayls-experiment-02-privacy-node-b-1        Up 4 minutes (healthy)       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+rayls-experiment-02-privacy-node-a-1        Up 4 minutes (healthy)       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+rayls-experiment-02-postgres-1              Exited (127) 4 minutes ago   postgres:17.3-bookworm
+rayls-experiment-02-certs-init-1            Exited (0) 5 hours ago       alpine:3.20
+rayls-experiment-02-proofs-api-1            Up 4 minutes (healthy)       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-proof-api:latest
+rayls-experiment-02-privacy-node-a-init-1   Exited (0) 5 hours ago       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+rayls-experiment-02-privacy-node-b-init-1   Exited (0) 5 hours ago       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+rayls-experiment-02-private-network-hub-1   Up 4 minutes (healthy)       public.ecr.aws/w0k9o1t3/rayls-demo/rayls-private-network-hub:latest

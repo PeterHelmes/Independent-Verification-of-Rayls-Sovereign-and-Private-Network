@@ -1,0 +1,41 @@
+=== COMPOSE TOPOLOGY ===
+1: services:
+3:         image: public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+5:         volumes:
+6:             - privacy-node-a-data:/home/nonroot/data
+7:         networks:
+10:                     - pl-a
+11:                     - pn-a
+12:         ports:
+13:             - 127.0.0.1:8545:8545
+16:                 - CMD
+17:                 - bash
+18:                 - -c
+19:                 - echo > /dev/tcp/127.0.0.1/8545
+28:             - RUST_LOG=info
+29:             - RL_BLS_PASSPHRASE=local
+30:             - RAYLS_NETWORK=local
+31:             - PRIMARY_LISTENER_MULTIADDR=/ip4/0.0.0.0/udp/49590/quic-v1
+32:             - WORKER_LISTENER_MULTIADDR=/ip4/0.0.0.0/udp/49595/quic-v1
+36:         image: public.ecr.aws/w0k9o1t3/rayls-demo/rayls-privacy-axyl:latest
+37:         volumes:
+38:             - privacy-node-a-data:/home/nonroot/data
+40:             - bash
+41:             - -c
+42:             - |-
+55:             - RL_BLS_PASSPHRASE=local
+56:             - RL_DATADIR=/home/nonroot/data
+57:             - RL_CHAIN_ID=12345
+58:             - RL_DEV_FUNDED_ACCOUNT=0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+59:             - RL_EXTERNAL_PRIMARY_ADDR=/ip4/127.0.0.1/udp/49590/quic-v1
+60:             - RL_EXTERNAL_WORKER_ADDRS=/ip4/127.0.0.1/udp/49595/quic-v1
+62: volumes:
+
+=== REPOSITORY STATUS ===
+?? evidence/raw/commands/CMD-101-focused-final-check.txt
+?? evidence/raw/commands/CMD-102-inspect-experiment-02-readiness.sh
+?? evidence/raw/commands/CMD-102-inspect-experiment-02-readiness.txt
+?? evidence/raw/commands/CMD-103-identify-existing-rayls-stack.sh
+?? evidence/raw/commands/CMD-103-identify-existing-rayls-stack.txt
+?? evidence/raw/commands/CMD-104-inspect-compose-topology.sh
+?? evidence/raw/commands/CMD-104-inspect-compose-topology.txt

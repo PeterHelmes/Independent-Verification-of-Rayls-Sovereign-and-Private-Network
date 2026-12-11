@@ -1,0 +1,25 @@
+=== ORIGINAL COMPOSE METADATA ===
+
+--- rayls-experiment-02-privacy-node-a-1 ---
+Project=rayls-experiment-02
+WorkingDir=/tmp/rayls-experiment-02
+ConfigFiles=/tmp/rayls-experiment-02/docker-compose.yaml
+State=running
+ExitCode=0
+Error=
+
+--- rayls-experiment-02-postgres-1 ---
+Project=rayls-experiment-02
+WorkingDir=/tmp/rayls-experiment-02
+ConfigFiles=/tmp/rayls-experiment-02/docker-compose.yaml
+State=exited
+ExitCode=127
+Error=failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: error mounting "/tmp/rayls-experiment-02/docker-init/postgres-init.sh" to rootfs at "/docker-entrypoint-initdb.d/postgres-init.sh": mount src=/tmp/rayls-experiment-02/docker-init/postgres-init.sh, dst=/docker-entrypoint-initdb.d/postgres-init.sh, dstFd=/proc/thread-self/fd/14, flags=MS_BIND|MS_REC: not a directory: Are you trying to mount a directory onto a file (or vice-versa)? Check if the specified host path exists and is the expected type
+
+--- rayls-experiment-02-contracts-1 ---
+Project=rayls-experiment-02
+WorkingDir=/tmp/rayls-experiment-02
+ConfigFiles=/tmp/rayls-experiment-02/docker-compose.yaml
+State=exited
+ExitCode=3
+Error=
