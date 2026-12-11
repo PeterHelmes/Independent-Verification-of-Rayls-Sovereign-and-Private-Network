@@ -1,0 +1,23 @@
+Command output transcribed from the recorded terminal result.
+Execution date: 2026-12-11. Exact execution time not retained.
+
+🚀 Granting PRIVATE_NETWORK_OPERATOR to
+0x70997970C51812dc3A010C7d01b50e0d17dc79C8 on PNH...
+============================================================
+📍 Signer: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+📍 RaylsAccessManagerV1: 0x0165878A594ca255338adfa4d48449f69242Eb8F
+📍 Role: PRIVATE_NETWORK_OPERATOR (id=15)
+📍 Execution delay: 0s
+
+✅ Granted PRIVATE_NETWORK_OPERATOR to
+0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+TX: 0xfe3f8cd4d77dd601a99f7a36a2472f6f5ac63ce1fcc1e65606394e4233c6849d
+Verified: hasRole=true, executionDelay=0s
+
+Result:
+The role grant transaction was accepted by the PNH Hub.
+The task verified the recipient's role membership and zero-second
+execution delay.
+
+Reproduction note:
+The archived command script uses an environment variable for its signing key. Supply the corresponding local Anvil development key through that variable when reproducing. The literal key is intentionally not stored in this archive.

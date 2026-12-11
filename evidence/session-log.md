@@ -105,3 +105,37 @@ The Experiment 02 report is recorded in
 `experiments/02-participant-visibility.md`. RPC observations are based on
 archived command transcripts; a separately structured raw JSON-RPC
 capture bundle was not established.
+
+
+## 2026-12-11 — Experiment 03 permissioning execution and closeout
+
+Experiment 03 was executed against the local PNH Hub. The role query
+identified ADMIN_ROLE and the business-role hierarchy. The deployment
+administrator granted PRIVATE_NETWORK_OPERATOR to a second local
+development account, and the role grant was verified on-chain.
+
+An unauthorized static call to ParticipantStorageV1.updateStatus reverted
+with `RaylsAccessManaged__Unauthorized(address)`. Static calls by the
+administrator and the granted business-role account succeeded without
+changing state.
+
+The granted account then submitted two state-changing transactions for
+participant chain ID 12345: ACTIVE → INACTIVE at block 6507, followed by
+INACTIVE → ACTIVE at block 6511. Both receipts reported success, each
+used 225324 gas, and subsequent state reads verified the requested status.
+The participant was restored to ACTIVE.
+
+Full transaction hashes, block hashes, contract addresses, role IDs,
+participant baseline, receipt observations and limitations are recorded
+in `experiments/03-participant-permissioning.md` and
+`evidence/raw/json-rpc/experiment-03/observations.md`.
+
+CMD-122 through CMD-125 preserve four recoverable command invocations
+and their recorded outputs. The original complete invocations for three
+static-call checks and the malformed initial role-grant attempt were not
+available in the retained record; those gaps are explicitly disclosed.
+No commands or files from Experiment 02 were modified.
+
+Disposition: Experiment 03 complete for local PNH Hub permissioning.
+No conclusion is made about enforcement across both private nodes,
+cross-institution messaging, or production deployments.

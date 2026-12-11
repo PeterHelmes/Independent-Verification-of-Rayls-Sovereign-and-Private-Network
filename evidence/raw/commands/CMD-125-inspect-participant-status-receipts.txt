@@ -1,0 +1,24 @@
+Command output transcribed from the recorded terminal result.
+Execution date: 2026-12-11. Exact execution time not retained.
+
+TRANSACTION:
+0xdbd838db3bbfdb97659b3d62633d5b47df2608d15c5d25aa47f2791a10254bd2
+Block: 6507
+Block hash:
+0xad0bdf0b74e8b7a4abb99522c18b2e5967f59b5f268c170d4a96b5bb101dfb2a
+Transaction index: 0
+Receipt status: 1
+Gas used: 225324
+
+TRANSACTION:
+0xcb894dc83d06e0023f49e271fa456704cf7748fdc3521ed33a713679e93e527d
+Block: 6511
+Block hash:
+0x8d5c698af81166723d845af9ee073ff12b6ec2682a3695520aedf3e17f5bed3e
+Transaction index: 0
+Receipt status: 1
+Gas used: 225324
+
+No ParticipantStorageV1 proxy log was decoded by this inspection.
+This statement is limited to logs emitted by the proxy address and parsed
+using the supplied ParticipantStorageV1 ABI.

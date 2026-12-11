@@ -193,3 +193,47 @@ code 3. This did not establish a complete participant deployment.
 Experiment 02 was concluded with an evidence-limited finding. Its report records the observed
 transaction and RPC results, environment limitations and claim boundary.
 No further recovery or deployment is part of this experiment.
+
+
+## Experiment 03 — Private Network Participant Permissioning
+
+### CMD-122 — Query PNH role membership
+Purpose: Inspect registered PNH roles and the deployment signer's role membership.
+Classification: Read-only.
+Command: `evidence/raw/commands/CMD-122-query-pnh-roles.sh`.
+Output: `evidence/raw/commands/CMD-122-query-pnh-roles.txt`.
+Result: Deployment signer held ADMIN_ROLE (ID 0), but not the listed business roles.
+
+### CMD-123 — Grant PRIVATE_NETWORK_OPERATOR
+Purpose: Grant the participant-management business role to the second local development account.
+Classification: Modifying — PNH Hub access-control state.
+Command: `evidence/raw/commands/CMD-123-grant-private-network-operator.sh`.
+Output: `evidence/raw/commands/CMD-123-grant-private-network-operator.txt`.
+Result: Grant transaction `0xfe3f8cd4d77dd601a99f7a36a2472f6f5ac63ce1fcc1e65606394e4233c6849d`; role membership verified true, execution delay zero seconds.
+
+### CMD-124 — Submit participant-status transitions
+Purpose: Change participant 12345 from ACTIVE to INACTIVE and restore it to ACTIVE, verifying state after each transaction.
+Classification: Modifying — two PNH Hub transactions.
+Command: `evidence/raw/commands/CMD-124-submit-participant-status-transitions.sh`.
+Output: `evidence/raw/commands/CMD-124-submit-participant-status-transitions.txt`.
+Result: Both transactions confirmed; blocks 6507 and 6511; final status ACTIVE (1).
+
+### CMD-125 — Inspect participant-status receipts
+Purpose: Retrieve both transaction receipts and inspect logs emitted by the ParticipantStorageV1 proxy.
+Classification: Read-only.
+Command: `evidence/raw/commands/CMD-125-inspect-participant-status-receipts.sh`.
+Output: `evidence/raw/commands/CMD-125-inspect-participant-status-receipts.txt`.
+Result: Both receipts had status 1 and gas used 225324. No ParticipantStorageV1 proxy event was decoded by the supplied ABI inspection.
+
+### Additional Experiment 03 observations and archive qualifications
+
+- An unauthorized static call reverted with `RaylsAccessManaged__Unauthorized(address)`.
+- The deployment administrator's static call succeeded.
+- After the business-role grant, the recipient's static call succeeded.
+- These static-call outcomes are documented in `evidence/raw/json-rpc/experiment-03/observations.md`. Their complete original command invocations were not available for archival and have not been reconstructed.
+- A malformed private-key input during an earlier role-grant attempt produced Hardhat HH8 account-validation errors before task execution. The corrected invocation is archived as CMD-123. The complete failed invocation was not retained in the available record.
+- The command output files are transcriptions of the recorded terminal results. Original execution timestamps were not retained.
+
+Experiment 03 is complete for the tested local PNH Hub permissioning scope.
+The result does not establish permission enforcement on both private nodes,
+cross-institution messaging, or production deployment behavior.

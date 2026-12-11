@@ -1,0 +1,26 @@
+Command output transcribed from the recorded terminal result.
+Execution date: 2026-12-11. Exact execution time not retained.
+
+Caller: 0x70997970C51812dc3A010C7d01b50e0d17dc79C8
+Participant chain ID: 12345
+Initial status: 1
+
+Submitting: ACTIVE -> INACTIVE
+Transaction hash:
+0xdbd838db3bbfdb97659b3d62633d5b47df2608d15c5d25aa47f2791a10254bd2
+Block number: 6507
+Receipt status: 1
+Verified participant status: 2
+
+Submitting: INACTIVE -> ACTIVE
+Transaction hash:
+0xcb894dc83d06e0023f49e271fa456704cf7748fdc3521ed33a713679e93e527d
+Block number: 6511
+Receipt status: 1
+Verified participant status: 1
+
+FINAL RESULT: BOTH TRANSACTIONS CONFIRMED
+Final participant status: 1
+
+Reproduction note:
+The archived command script uses an environment variable for its signing key. Supply the corresponding local Anvil development key through that variable when reproducing. The literal key is intentionally not stored in this archive.

@@ -1,0 +1,31 @@
+Command output transcribed from the recorded terminal result.
+Execution date: 2026-12-11. Exact execution time not retained.
+
+Registered roles:
+ENDPOINT_SENDER id=6 admin=0
+ENYGMA_CREATOR id=3 admin=7
+FACTORY_ADMIN id=7 admin=0
+ENYGMA_V1 id=8 admin=7
+COIN_VAULT id=9 admin=7
+DVP_CONTRACT id=10 admin=7
+RELAYER id=11 admin=0
+PRIVATE_NETWORK_OPERATOR id=15 admin=0
+NETWORK_AUDITOR id=16 admin=15
+COMPLIANCE_OFFICER id=17 admin=15
+TOKEN_MANAGER id=18 admin=15
+
+Deployment signer:
+0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+
+ADMIN_ROLE (id=0): YES
+PRIVATE_NETWORK_OPERATOR: not held
+NETWORK_AUDITOR: not held
+COMPLIANCE_OFFICER: not held
+TOKEN_MANAGER: not held
+
+Interpretation:
+The deployment signer held the global administrator role but did not hold
+the listed business roles at the time of this query.
+
+Reproduction note:
+The archived command script uses an environment variable for its signing key. Supply the corresponding local Anvil development key through that variable when reproducing. The literal key is intentionally not stored in this archive.
