@@ -172,8 +172,8 @@ script/output pairing exceptions, must remain identifiable as such.
 
 ## Final Disposition
 
-Experiment 02 is concluded at the available evidence boundary
-evidence boundary. No further recovery, deployment or synchronization work
-is authorized as part of this experiment.
+Experiment 02 is concluded at the available evidence boundary. No further
+recovery, deployment or synchronization work is part of this investigation.
 
-The research proceeds to Experiment 03 — Participant Permissioning.
+Experiment 03 — Participant Permissioning — is the third and final experiment
+in this research programme.

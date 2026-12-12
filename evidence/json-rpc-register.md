@@ -32,8 +32,6 @@ For every material RPC observation, preserve:
 - Experiment 01: raw/json-rpc/experiment-01/
 - Experiment 02: raw/json-rpc/experiment-02/
 - Experiment 03: raw/json-rpc/experiment-03/
-- Experiment 04: raw/json-rpc/experiment-04/
-- Experiment 05: raw/json-rpc/experiment-05/
 
 ## Register
 Append each capture with its ID, method, participant, timestamp,

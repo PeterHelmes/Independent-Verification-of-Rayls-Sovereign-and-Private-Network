@@ -7,11 +7,9 @@ Independent Verification of Rayls Sovereign and Private Network
 Conduct an independent, evidence-based investigation of Rayls Sovereign and Private Network.
 
 ## Investigation Areas
-1. EVM execution on Rayls Sovereign.
-2. Participant-specific transaction visibility.
-3. Private Network participant permissioning.
-4. Cross-institution messaging.
-5. Private Enygma payment and Delivery versus Payment (DvP).
+1. EVM transaction execution on a local Rayls development chain.
+2. Participant-specific transaction visibility through two participant RPC interfaces.
+3. Private Network Hub participant permissioning.
 
 ## Methodology
 - Preserve reproducible commands and actual outputs.

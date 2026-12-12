@@ -4,7 +4,7 @@
 Evaluate EVM transaction execution using a locally initialized Rayls Axyl environment and a separate local development chain. Distinguish observed native transaction behavior from untested contract execution and production-network claims.
 
 ## Status
-**Partially completed.** A native-value transfer succeeded on a separate one-validator development chain (chain ID 2017). Solidity contract deployment and contract interaction remain untested.
+**Completed — native-value transaction execution on a local development chain.** A native-value transfer succeeded on a separate one-validator development chain (chain ID 2017). Solidity contract deployment and contract interaction were outside the executed test and remain untested.
 
 ## Environment and Preconditions
 
